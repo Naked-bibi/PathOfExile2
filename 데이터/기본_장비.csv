@@ -257,7 +257,7 @@
 지팡이,어둠의 지팡이,일반,61,108 지능,,스킬 부여: 어둠의 서약,https://poe2db.tw/kr/Dark_Staff
 지팡이,굶주린 지팡이,일반,65,114 지능,,스킬 부여: 육체의 연회,https://poe2db.tw/kr/Ravenous_Staff
 지팡이,만년설 지팡이,일반,75,114 지능,,스킬 부여: 얼음의 심장,https://poe2db.tw/kr/Permafrost_Staff
-지팡이,[DNT-UNUSED] Unused Staff,일반,65,114 지능,,스킬 부여: 화염 화살,https://poe2db.tw/kr/DNT-UNUSED_Unused_Staff
+지팡이,Unused Staff,일반,65,114 지능,,스킬 부여: 화염 화살,https://poe2db.tw/kr/DNT-UNUSED_Unused_Staff
 지팡이,투영하는 지팡이,일반,70,114 지능,,스킬 부여: 굴절의 거울,https://poe2db.tw/kr/Reflecting_Staff
 지팡이,홰 지팡이,일반,65,114 지능,,스킬 부여: 고조되는 음모,https://poe2db.tw/kr/Perching_Staff
 지팡이,썩은 나무 노,일반,65,114 지능,,스킬 부여: 심연의 맹약,https://poe2db.tw/kr/Rotwood_Oar
@@ -587,7 +587,7 @@
 타지,룬벼림 모자이크 타지,룬벼림,54,"42 힘, 42 민첩",막기 확률: 25% / 방어도: 94 / 회피: 85 / 기본 이동 속도: -0.015 / 룬 수호: 42,스킬 부여: 흘려보내기,https://poe2db.tw/kr/Runeforged_Mosaic_Targe
 타지,룬벼림 금빛 타지,룬벼림,57,"45 힘, 45 민첩",막기 확률: 25% / 방어도: 89 / 회피: 81 / 기본 이동 속도: -0.015 / 룬 수호: 63,스킬 부여: 흘려보내기,https://poe2db.tw/kr/Runeforged_Aureate_Targe
 타지,룬벼림 우수한 타지,룬벼림,61,"48 힘, 48 민첩",막기 확률: 25% / 방어도: 84 / 회피: 77 / 기본 이동 속도: -0.015 / 룬 수호: 83,스킬 부여: 흘려보내기,https://poe2db.tw/kr/Runeforged_Grand_Targe
-타지,[DNT-UNUSED] Venerable Defender,일반,62,"64 힘, 64 민첩",막기 확률: 25% / 방어도: 107 / 회피: 97 / 기본 이동 속도: -0.015 / 룬 수호: 51,스킬 부여: 흘려보내기,https://poe2db.tw/kr/DNT-UNUSED_Venerable_Defender
+타지,Venerable Defender,일반,62,"64 힘, 64 민첩",막기 확률: 25% / 방어도: 107 / 회피: 97 / 기본 이동 속도: -0.015 / 룬 수호: 51,스킬 부여: 흘려보내기,https://poe2db.tw/kr/DNT-UNUSED_Venerable_Defender
 타지,룬벼림 광택 나는 타지,룬벼림,54,"42 힘, 42 민첩",막기 확률: 25% / 방어도: 79 / 회피: 72 / 기본 이동 속도: -0.015 / 룬 수호: 53,스킬 부여: 흘려보내기,https://poe2db.tw/kr/Runeforged_Polished_Targe
 타지,룬벼림 돌 타지,룬벼림,59,"46 힘, 46 민첩",막기 확률: 25% / 방어도: 94 / 회피: 85 / 기본 이동 속도: -0.015 / 룬 수호: 41,스킬 부여: 흘려보내기,https://poe2db.tw/kr/Runeforged_Stone_Targe
 타지,룬벼림 새의 타지,룬벼림,62,"48 힘, 48 민첩",막기 확률: 25% / 방어도: 86 / 회피: 78 / 기본 이동 속도: -0.015 / 룬 수호: 59,스킬 부여: 흘려보내기,https://poe2db.tw/kr/Runeforged_Avian_Targe

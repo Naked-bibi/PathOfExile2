@@ -1,0 +1,476 @@
+﻿구분,이름,종류,지역,화염 저항,냉기 저항,번개 저항,카오스 저항,다른 형태의 저항(화염 냉기 번개 카오스),생명력 배율,피해 배율,피해 속성,그 밖의 특징,주소
+보스,불어 터진 방아꾼,언데드,"1장 강둑, 지도 최후의 보루",0%,0%,0%,0%,,105%,190%,,,https://poe2db.tw/kr/The_Bloated_Miller
+보스,썩은 무리의 베이라,인간형,1장 클리어펠,-15%,90%,0%,0%,,98%,133%,"물리, 냉기",플레이어가 유발하는 냉각의 강도 34% 감폭,https://poe2db.tw/kr/Beira_of_the_Rotten_Pack
+보스,끔찍한 노파,인간형,1장 클리어펠,-15%,45%,0%,0%,,200%,130%,화염,,https://poe2db.tw/kr/Vile_Hag
+보스,포식자,야수,1장 진흙 토굴,0%,0%,0%,0%,0% 0% 45% 0%,115%,220%,,밀려날 수 없음,https://poe2db.tw/kr/The_Devourer
+보스,가시나무망령,구조물,1장 그렐우드,-15%,45%,0%,0%,,110%,230%,"물리, 카오스",,https://poe2db.tw/kr/The_Brambleghast
+보스,늑대인간 배회자,야수,1장 그렐우드,-15%,45%,0%,0%,,140%,154%,,,https://poe2db.tw/kr/Werewolf_Prowler
+보스,성배단 사제,언데드,1장 사라진 지하 묘지,-15%,0%,90%,0%,,150%,150%,냉기,,https://poe2db.tw/kr/Priest_of_the_Chalice
+보스,룬 기사,언데드,1장 사라진 지하 묘지,0%,0%,0%,0%,,160%,160%,번개,,https://poe2db.tw/kr/Runed_Knight
+보스,발굴된 룬 시전자,구조물,1장 사라진 지하 묘지,0%,0%,0%,0%,,130%,130%,"화염, 냉기",,https://poe2db.tw/kr/Unearthed_Runecaster
+보스,곰팡이 확산자,언데드,"1장 사라진 지하 묘지, 1장 으스스한 덩굴",-15%,90%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Fungal_Proliferator
+보스,곰팡이 포병,야수,"1장 사라진 지하 묘지, 1장 으스스한 덩굴",0%,45%,0%,0%,,120%,120%,물리,,https://poe2db.tw/kr/Fungal_Artillery
+보스,녹왕,구조물,1장 붉은 계곡,45%,0%,-15%,0%,,138%,375%,"물리, 번개",,https://poe2db.tw/kr/The_Rust_King
+보스,썩은 드루이드,언데드,"1장 으스스한 덩굴, 1장 뿌리 동혈",0%,0%,0%,0%,,150%,200%,물리,,https://poe2db.tw/kr/The_Rotten_Druid
+보스,끝없는 한탄의 라클란,인간형,1장 영원한 자의 공동묘지,0%,0%,0%,0%,-15% 90% 0% 0%,168%,300%,"물리, 냉기",,https://poe2db.tw/kr/Lachlann_of_Endless_Lament
+보스,짐스러운 철면피,언데드,1장 영원한 자의 공동묘지,0%,0%,0%,0%,,125%,125%,,,https://poe2db.tw/kr/Burdened_Wretch
+보스,장의사,언데드,1장 영원한 자의 공동묘지,0%,45%,0%,0%,,125%,125%,,,https://poe2db.tw/kr/Undertaker
+보스,영원의 집정관 드레이븐,언데드,1장 집정관의 능묘,45%,0%,0%,0%,,163%,313%,"물리, 화염",,https://poe2db.tw/kr/Draven%2C_the_Eternal_Praetor
+보스,번개 악령,언데드,1장 집정관의 능묘,-15%,0%,90%,0%,,160%,160%,번개,,https://poe2db.tw/kr/Lightning_Wraith
+보스,영원의 기사,언데드,"1장 집정관의 능묘, 1장 배우자의 무덤",0%,0%,0%,0%,,225%,225%,"물리, 화염",100%의 확률로 공격 피해를 막아냄 / 최대 막기 확률 +25%,https://poe2db.tw/kr/Eternal_Knight
+보스,매춘부,언데드,"1장 집정관의 능묘, 1장 저택 성벽, 1장 오검 저택",0%,0%,0%,0%,,200%,200%,물리,,https://poe2db.tw/kr/Courtesan
+보스,구울 지휘관,악마,1장 집정관의 능묘,0%,0%,0%,0%,,135%,135%,물리,,https://poe2db.tw/kr/Ghoul_Commander
+보스,집정관의 배우자 아시니아,언데드,1장 배우자의 무덤,0%,45%,0%,0%,,175%,300%,"물리, 화염",,https://poe2db.tw/kr/Asinia%2C_the_Praetors_Consort
+보스,공포의 종복,언데드,1장 배우자의 무덤,-15%,0%,45%,0%,,150%,150%,"물리, 화염",,https://poe2db.tw/kr/Dread_Servant
+보스,까마귀종,야수,1장 사냥터,0%,0%,0%,0%,,250%,375%,,,https://poe2db.tw/kr/The_Crowbell
+보스,독성 게 어미,야수,1장 사냥터,0%,0%,0%,0%,,85%,85%,,,https://poe2db.tw/kr/Venomous_Crab_Matriarch
+보스,가시나무 거한,야수,1장 사냥터,0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Bramble_Hulk
+보스,해골 스프리건,구조물,"1장 프레이쏜, 3장 위협적인 의식의 장",-15%,45%,0%,0%,,130%,130%,물리,,https://poe2db.tw/kr/Skeleton_Spriggan
+보스,광신자 마녀,인간형,1장 프레이쏜,0%,0%,0%,0%,,200%,200%,카오스,,https://poe2db.tw/kr/Cultist_Witch
+보스,광신자 궁수,인간형,1장 프레이쏜,0%,0%,0%,0%,,130%,130%,카오스,,https://poe2db.tw/kr/Cultist_Archer
+보스,덜그럭늑골,언데드,1장 프레이쏜,0%,0%,0%,0%,,80%,80%,,,https://poe2db.tw/kr/Ribrattle
+보스,허수아비 야수,야수,1장 오검 농지,0%,0%,0%,0%,,225%,225%,,,https://poe2db.tw/kr/Scarecrow_Beast
+보스,사형 집행자,인간형,1장 오검 마을,45%,0%,0%,0%,,188%,400%,화염,,https://poe2db.tw/kr/The_Executioner
+보스,피 수집가,악마,1장 오검 마을,0%,0%,0%,0%,,135%,135%,,,https://poe2db.tw/kr/Blood_Collector
+보스,노후한 용병,언데드,"1장 오검 마을, 1장 저택 성벽",0%,0%,0%,0%,,120%,120%,,,https://poe2db.tw/kr/Decrepit_Mercenary
+보스,철 마석학자,인간형,"1장 저택 성벽, 1장 오검 저택, 1장 오검 감옥",45%,0%,0%,0%,90% 0% 0% 0%,150%,150%,화염,,https://poe2db.tw/kr/Iron_Thaumaturgist
+보스,철 창병,악마,1장 저택 성벽,0%,0%,0%,0%,,120%,102%,,,https://poe2db.tw/kr/Iron_Spearman
+보스,철 수호병,악마,1장 저택 성벽,0%,0%,0%,0%,,150%,150%,물리,,https://poe2db.tw/kr/Iron_Guard
+보스,살아있는 의례 양초덩어리,구조물,1장 오검 저택,45%,45%,0%,0%,,140%,260%,화염,,https://poe2db.tw/kr/Candlemass%2C_the_Living_Rite
+보스,지오너 백작,인간형,"1장 오검 저택, 지도 철의 성채, 지도 서쪽 수수께끼 석실",0%,45%,0%,0%,,237%,280%,냉기,,https://poe2db.tw/kr/Count_Geonor
+보스,황혼의 인도자 스테너,구조물,1장 진홍색 공동묘지,-15%,90%,0%,0%,,200%,313%,냉기,,https://poe2db.tw/kr/Stenor%2C_the_Dusk_Bringer
+보스,여명의 소환사 트리비안,구조물,1장 진홍색 공동묘지,90%,-15%,0%,0%,,200%,313%,화염,,https://poe2db.tw/kr/Trivian%2C_the_Dawn_Caller
+보스,가고일 악마,구조물,1장 진홍색 공동묘지,45%,45%,0%,0%,90% 45% 0% 0%,200%,270%,,25%의 확률로 공격 피해를 막아냄,https://poe2db.tw/kr/Gargoyle_Demon
+보스,가시 강령술사,언데드,"1장 진홍색 공동묘지, 1장 오검 감옥, 4장 버려진 감옥",15%,15%,15%,0%,,149%,175%,물리,,https://poe2db.tw/kr/Spined_Necromancer
+보스,타락한 간수 모리카르,언데드,1장 오검 감옥,45%,90%,0%,0%,,288%,300%,"화염, 냉기",,https://poe2db.tw/kr/Moricar%2C_the_Fell_Warden
+보스,토성파괴자,야수,2장 바스티리 외곽,-15%,45%,0%,0%,,203%,281%,,피해 30% 증가,https://poe2db.tw/kr/Rathbreaker
+보스,썩어가는 거한,언데드,2장 바스티리 외곽,0%,90%,0%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Rotting_Hulk
+보스,배반자 발바라,언데드,2장 배반자의 통로,45%,-15%,0%,0%,,188%,250%,"물리, 화염",,https://poe2db.tw/kr/Balbala%2C_the_Traitor
+보스,진동 골렘,구조물,"2장 배반자의 통로, 2장 거신의 계곡, 2장 거신의 두개골",90%,-30%,0%,0%,,180%,180%,,,https://poe2db.tw/kr/Quake_Golem
+보스,일어난 왕 자만라,인간형,2장 할라니 관문,45%,-15%,45%,0%,,333%,375%,"물리, 번개",,https://poe2db.tw/kr/Jamanra%2C_the_Risen_King
+보스,위압자 여왕 카발라,인간형,2장 케스,0%,90%,0%,0%,,266%,240%,물리,,https://poe2db.tw/kr/Kabala%2C_Constrictor_Queen
+보스,독사 주술사,인간형,"2장 케스, 2장 독사 혈족 요새",0%,45%,0%,0%,,200%,200%,물리,,https://poe2db.tw/kr/Serpent_Shaman
+보스,바싹 마른 리치,언데드,"2장 케스, 2장 거신의 계곡",-15%,0%,45%,0%,,150%,150%,물리,,https://poe2db.tw/kr/Desiccated_Lich
+보스,일어난 쇠뇌 사수,언데드,"2장 잃어버린 도시, 2장 묻힌 성소",0%,0%,0%,0%,,135%,135%,화염,,https://poe2db.tw/kr/Risen_Arbalest
+보스,일어난 마법사,언데드,2장 잃어버린 도시,45%,-15%,0%,0%,,200%,200%,화염,,https://poe2db.tw/kr/Risen_Magi
+보스,치장된 갑충석,야수,2장 잃어버린 도시,0%,-15%,45%,0%,,150%,150%,번개,,https://poe2db.tw/kr/Adorned_Scarab
+보스,버림받은 아들 아자리안,언데드,2장 묻힌 성소,90%,0%,0%,0%,,250%,300%,화염,,https://poe2db.tw/kr/Azarian%2C_the_Forsaken_Son
+보스,손상된 조수,인간형,2장 묻힌 성소,45%,-15%,0%,0%,,150%,150%,화염,,https://poe2db.tw/kr/Mar_Acolyte
+보스,잊힌 사람들의 맹신자,인간형,"2장 마스토돈 불모지, 2장 뼈 구덩이, 4장 잊힌 사람들의 의식의 장",0%,-15%,45%,0%,45% -15% 0% 0%,135%,135%,번개,,https://poe2db.tw/kr/Lost_Men_Zealot
+보스,잊힌 사람들의 강령술사,인간형,"2장 마스토돈 불모지, 2장 뼈 구덩이, 4장 잊힌 사람들의 의식의 장",0%,-15%,45%,0%,,120%,120%,번개,,https://poe2db.tw/kr/Lost_Men_Necromancer
+보스,고대의 군상 에크밥,구조물,2장 뼈 구덩이,0%,0%,0%,0%,,200%,270%,,,https://poe2db.tw/kr/Ekbab%2C_Ancient_Steed
+보스,태양 혈족의 청소부,야수,2장 뼈 구덩이,-15%,45%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Sun_Clan_Scavenger
+보스,노역자 오세오돈,야수,2장 뼈 구덩이,0%,45%,0%,0%,-15% 90% 0% 0%,250%,275%,,,https://poe2db.tw/kr/Drudge_Osseodon
+보스,잊힌 사람들의 돌격병,인간형,2장 무광의 통로,0%,0%,0%,0%,,180%,180%,,100%의 확률로 공격 피해를 막아냄 / 최대 막기 확률 +25%,https://poe2db.tw/kr/Lost_Men_Brute
+보스,거상 잘마라트,구조물,2장 거신 석굴,90%,-30%,0%,0%,,300%,313%,"화염, 번개",기절 한계치 100% 증가,https://poe2db.tw/kr/Zalmarath%2C_the_Colossus
+보스,쇳소리 청소부,야수,2장 데샤르,0%,-15%,0%,0%,,80%,80%,,,https://poe2db.tw/kr/Rasp_Scavenger
+보스,일어난 이야기꾼,언데드,2장 통곡의 길,0%,45%,0%,0%,,150%,150%,화염,,https://poe2db.tw/kr/Risen_Tale-woman
+보스,모독자 토르 굴,언데드,2장 데샤르의 첨탑,90%,0%,0%,0%,,300%,350%,화염,기절 한계치 100% 증가,https://poe2db.tw/kr/Tor_Gul%2C_the_Defiler
+보스,파리둔 창기병,인간형,"2장 데샤르의 첨탑, 2장 도적 카라반, 2장 메마른 저수지, 2장 견고한 관문",0%,0%,0%,0%,,230%,173%,,공격 시 34%의 확률로 출혈 유발,https://poe2db.tw/kr/Faridun_Impaler
+보스,역병 수확자,야수,2장 모둔 채석장,-15%,0%,0%,0%,,200%,200%,,물리 공격 피해의 125%를 생명력으로 흡수,https://poe2db.tw/kr/Plague_Harvester
+보스,공포의 기술자 룻자,인간형,2장 모둔 광산,90%,-30%,0%,0%,,225%,275%,"물리, 화염",,https://poe2db.tw/kr/Rudja%2C_the_Dread_Engineer
+보스,흉물 자만라,인간형,"2장 드레드노트, 지도 구리의 성채",45%,-15%,45%,0%,,600%,200%,번개,,https://poe2db.tw/kr/Jamanra%2C_the_Abomination
+보스,파리둔 역병운반자,인간형,"2장 드레드노트, 2장 견고한 관문",-15%,45%,0%,0%,,150%,150%,"물리, 화염",,https://poe2db.tw/kr/Faridun_Plaguebringer
+보스,검은 낫 석궁병,언데드,2장 거신의 두개골,0%,0%,0%,0%,,135%,135%,냉기,,https://poe2db.tw/kr/Black_Scythe_Arbalest
+보스,검은 낫 용병,언데드,2장 거신의 두개골,0%,0%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Black_Scythe_Mercenary
+보스,파리둔 왕자 아즈마디,인간형,2장 메마른 저수지,45%,0%,0%,0%,,345%,399%,,,https://poe2db.tw/kr/Azmadi%2C_the_Faridun_Prince
+보스,코브라 군주 엘자라,인간형,2장 독사 혈족 요새,0%,0%,45%,0%,,288%,283%,"물리, 화염, 번개",,https://poe2db.tw/kr/Elzarah%2C_the_Cobra_Lord
+보스,타락한 불길 보르나스,야수,2장 견고한 관문,90%,-15%,0%,0%,,313%,500%,화염,,https://poe2db.tw/kr/Vornas%2C_the_Fell_Flame
+보스,뿌리준설자,구조물,3장 모래에 휩쓸린 습지,-15%,90%,0%,0%,,240%,200%,"물리, 화염",,https://poe2db.tw/kr/Rootdredge
+보스,준설 마귀,구조물,3장 모래에 휩쓸린 습지,-15%,45%,0%,0%,,225%,225%,물리,,https://poe2db.tw/kr/Dredge_Fiend
+보스,피도둑 여왕,야수,3장 모래에 휩쓸린 습지,-15%,0%,0%,0%,,250%,200%,물리,,https://poe2db.tw/kr/Bloodthief_Queen
+보스,오로크 주술사,인간형,"3장 모래에 휩쓸린 습지, 3장 독액 지하실",0%,0%,0%,0%,,200%,200%,물리,,https://poe2db.tw/kr/Orok_Shaman
+보스,끊어진 원의 드루이드,언데드,3장 신비한 피난처,-15%,90%,0%,0%,,150%,150%,냉기,,https://poe2db.tw/kr/Druid_of_the_Broken_Circle
+보스,발굴된 병사,구조물,3장 신비한 피난처,0%,0%,0%,0%,,130%,143%,,,https://poe2db.tw/kr/Unearthed_Soldier
+보스,아자크 주술사,인간형,"3장 마틀란 수로, 3장 아자크 습지대, 3장 아자크 마을",45%,0%,0%,0%,,200%,200%,화염,,https://poe2db.tw/kr/Azak_Shaman
+보스,아자크 냉혈한,인간형,"3장 마틀란 수로, 3장 아자크 습지대",0%,0%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Azak_Brute
+보스,강력한 은빛주먹,야수,3장 밀림 유적,0%,0%,0%,0%,,250%,463%,,,https://poe2db.tw/kr/Mighty_Silverfist
+보스,우두머리 영장류,야수,3장 밀림 유적,0%,45%,0%,0%,,175%,175%,,,https://poe2db.tw/kr/Alpha_Primate
+보스,키메라 자이클루시언,야수,3장 키메랄 습지대,15%,15%,15%,0%,,288%,250%,"물리, 화염, 냉기, 번개, 카오스",,https://poe2db.tw/kr/Xyclucian%2C_the_Chimera
+보스,잔류하는 검은턱,구조물,3장 지콰니의 기계실,90%,-15%,0%,0%,,263%,281%,화염,,https://poe2db.tw/kr/Blackjaw%2C_the_Remnant
+보스,바알 해골 사제,언데드,"3장 지콰니의 기계실, 3장 지콰니의 지성소",0%,0%,0%,0%,,100%,100%,번개,,https://poe2db.tw/kr/Vaal_Skeletal_Priest
+보스,바알 해골 궁수,언데드,"3장 지콰니의 기계실, 3장 지콰니의 지성소",0%,0%,0%,0%,,100%,110%,화염,,https://poe2db.tw/kr/Vaal_Skeletal_Archer
+보스,핵의 간수 지코아틀,구조물,3장 지콰니의 지성소,45%,45%,-15%,0%,,288%,208%,"물리, 번개",,https://poe2db.tw/kr/Zicoatl%2C_Warden_of_the_Core
+보스,언데드 바알 수호병,언데드,3장 지콰니의 지성소,0%,0%,0%,0%,,125%,125%,화염,,https://poe2db.tw/kr/Undead_Vaal_Guard
+보스,습지대 마녀 이그나그두크,인간형,3장 아자크 습지대,90%,-15%,0%,0%,,288%,250%,"물리, 화염",동결될 수 없음 / 기절할 수 없음 / 전기 처형되지 않음,https://poe2db.tw/kr/Ignagduk%2C_the_Bog_Witch
+보스,아자크 망치꾼,인간형,3장 아자크 습지대,45%,0%,0%,0%,,225%,225%,,,https://poe2db.tw/kr/Azak_Mauler
+보스,아자크 횃불운반자,인간형,3장 아자크 습지대,45%,0%,0%,0%,,100%,110%,,,https://poe2db.tw/kr/Azak_Torchbearer
+보스,아자크 추적자,인간형,3장 아자크 습지대,0%,0%,0%,0%,,140%,140%,화염,,https://poe2db.tw/kr/Azak_Stalker
+보스,더러운 맏이,인간형,3장 물에 잠긴 도시,0%,45%,0%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Filthy_First-born
+보스,강 노파,인간형,3장 물에 잠긴 도시,0%,90%,-15%,0%,,200%,200%,,,https://poe2db.tw/kr/River_Hag
+보스,제련 장인 메크툴,인간형,3장 녹아내린 금고,90%,-15%,0%,0%,,300%,250%,화염,녹아내린 금으로 강화됨 / 밀려날 수 없음,https://poe2db.tw/kr/Mektul%2C_the_Forgemaster
+보스,녹은 금 대장장이,구조물,3장 녹아내린 금고,45%,-15%,0%,0%,,180%,180%,,,https://poe2db.tw/kr/Gold-melted_Blacksmith
+보스,바알 미라 궁수,언데드,3장 녹아내린 금고,0%,0%,0%,0%,,145%,145%,화염,,https://poe2db.tw/kr/Vaal_Embalmed_Archer
+보스,바알 미라 운반자,언데드,3장 녹아내린 금고,0%,0%,0%,0%,,120%,120%,,,https://poe2db.tw/kr/Vaal_Embalmed_Bearer
+보스,녹은 금 파수꾼,구조물,3장 녹아내린 금고,45%,45%,-15%,0%,,250%,250%,,,https://poe2db.tw/kr/Gold-Melted_Sentinel
+보스,야수군주 욱스말,야수,3장 혼돈의 시련 / 혼돈의 사원,15%,15%,15%,0%,,288%,250%,"물리, 화염, 냉기, 번개, 카오스",에너지 보호막 재충전 또는 재생 불가,https://poe2db.tw/kr/Uxmal%2C_the_Beastlord
+보스,깃털 달린 재앙 체차,야수,"3장 혼돈의 시련 / 혼돈의 사원, 지도 잃어버린 탑, 지도 군락지",-15%,45%,0%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Chetza%2C_the_Feathered_Plague
+보스,하늘 예견자 발라크,야수,"3장 혼돈의 시련 / 혼돈의 사원, 지도 세노테",-15%,0%,90%,0%,,250%,333%,"물리, 번개",,https://poe2db.tw/kr/Bahlak%2C_the_Sky_Seer
+보스,시련의 대가,인간형,3장 혼돈의 시련 / 혼돈의 사원,30%,30%,30%,0%,,750%,372%,"물리, 화염, 냉기, 번개",,https://poe2db.tw/kr/The_Trialmaster
+보스,오물의 여왕,인간형,"3장 오물의 정점, 지도 재의 땅",0%,0%,0%,0%,,288%,300%,"화염, 카오스",,https://poe2db.tw/kr/The_Queen_of_Filth
+보스,추악한 현자,인간형,3장 오물의 정점,0%,45%,0%,0%,,150%,128%,,,https://poe2db.tw/kr/Foul_Sage
+보스,방화버섯 배양가,인간형,3장 오물의 정점,0%,0%,0%,0%,,130%,130%,화염,,https://poe2db.tw/kr/Pyromushroom_Cultivator
+보스,추악한 대장장이,인간형,3장 오물의 정점,0%,45%,0%,0%,,130%,130%,"화염, 카오스",,https://poe2db.tw/kr/Foul_Blacksmith
+보스,추악한 망치꾼,인간형,3장 오물의 정점,0%,45%,0%,0%,,175%,175%,,,https://poe2db.tw/kr/Foul_Mauler
+보스,태양의 고위 사제 케출리,인간형,3장 코펙의 사원,90%,-30%,0%,0%,,288%,250%,화염,,https://poe2db.tw/kr/Ketzuli%2C_High_Priest_of_the_Sun
+보스,피의식 사제,인간형,3장 코펙의 사원,45%,0%,0%,0%,,170%,170%,물리,받는 피해 80% 감소,https://poe2db.tw/kr/Bloodrite_Priest
+보스,바이퍼 나푸앗지,인간형,"3장 웃자알, 지도 바알 도시, 지도 장터, 지도 조망지",15%,15%,15%,0%,,288%,250%,"물리, 화염, 번개, 카오스",,https://poe2db.tw/kr/Viper_Napuatzi
+보스,충신 재규어,야수,3장 웃자알,0%,0%,0%,0%,,125%,125%,,,https://poe2db.tw/kr/Loyal_Jaguar
+보스,바알 감독관,인간형,3장 웃자알,0%,0%,0%,0%,,180%,180%,,,https://poe2db.tw/kr/Vaal_Overseer
+보스,바알 골리앗,인간형,"3장 웃자알, 3장 아고라트",0%,0%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Vaal_Goliath
+보스,기수 맹신자,인간형,3장 아고라트,0%,45%,0%,0%,,100%,100%,,,https://poe2db.tw/kr/Bannerbearing_Zealot
+보스,바알 형태변형자,인간형,3장 아고라트,0%,0%,0%,0%,,150%,150%,물리,,https://poe2db.tw/kr/Vaal_Formshifter
+보스,피의 사제,인간형,3장 아고라트,0%,0%,0%,0%,,200%,200%,"물리, 화염",,https://poe2db.tw/kr/Blood_Priest
+보스,피의 여사제,인간형,3장 아고라트,0%,0%,0%,0%,,198%,300%,물리,,https://poe2db.tw/kr/Blood_Priestess
+보스,왕실 마석학자 도리아니,인간형,"3장 검은 내실, 지도 돌의 성채, 지도 동쪽 수수께끼 석실",45%,0%,45%,0%,,360%,300%,"화염, 번개",,https://poe2db.tw/kr/Doryani%2C_Royal_Thaumaturge
+보스,도리아니의 승리,구조물,"3장 검은 내실, 지도 돌의 성채, 지도 동쪽 수수께끼 석실",0%,0%,0%,0%,45% 0% 45% 0%,465%,450%,"화염, 냉기, 번개",밀려날 수 없음,https://poe2db.tw/kr/Doryanis_Triumph
+보스,잔인한 초월자,구조물,3장 검은 내실,45%,0%,45%,0%,,250%,250%,번개,,https://poe2db.tw/kr/Brutal_Transcendent
+보스,수술 실험주의자,인간형,3장 검은 내실,0%,0%,45%,0%,,200%,200%,번개,,https://poe2db.tw/kr/Surgical_Experimentalist
+보스,골리앗 초월자,구조물,3장 검은 내실,0%,0%,0%,0%,,200%,150%,,,https://poe2db.tw/kr/Goliath_Transcendent
+보스,방패 방어 초월자,구조물,3장 검은 내실,45%,0%,45%,0%,,150%,128%,번개,받는 카오스 피해가 에너지 보호막을 두 배로 상실시키지 않음 / 에너지 보호막 재충전 불가 / 에너지 보호막이 0에서 시작 / 기절할 수 없음,https://poe2db.tw/kr/Shielded_Transcendent
+보스,피를 마시는 자 익슬리치,인간형,3장 아자크 마을,0%,45%,0%,0%,,200%,300%,,,https://poe2db.tw/kr/Ixlitzi%2C_the_Blood_Drinker
+보스,살을 찢는 자 지탁지,인간형,3장 아자크 마을,0%,45%,0%,0%,,200%,300%,"물리, 화염, 번개",,https://poe2db.tw/kr/Jikatzi%2C_the_Flesh_Tearer
+보스,오로크 망치꾼,인간형,3장 아자크 마을,0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Orok_Mauler
+보스,얼어붙은 발톱 라카르,야수,3장 위협적인 의식의 장,-15%,90%,0%,0%,,288%,333%,냉기,,https://poe2db.tw/kr/Rakkar%2C_the_Frozen_Talon
+보스,쿼드릴라,야수,"3장 위협적인 의식의 장, 3장 불길한 마을",0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Quadrilla
+보스,방황하는 창 라이타라,인간형,3장 불길한 마을,15%,15%,15%,0%,0% 0% 0% 0%,250%,250%,"물리, 화염, 번개, 카오스",,https://poe2db.tw/kr/Lythara%2C_the_Wayward_Spear
+보스,뒤엉킨 거한,언데드,3장 불길한 마을,-15%,0%,0%,0%,,250%,200%,카오스,,https://poe2db.tw/kr/Entwined_Hulk
+보스,눈먼 짐승,야수,4장 혈족의 섬,0%,0%,90%,0%,,300%,250%,번개,,https://poe2db.tw/kr/The_Blind_Beast
+보스,전쟁북 혈족,인간형,"4장 혈족의 섬, 4장 화산 땅굴, 4장 혈족 야수 우리",0%,0%,0%,0%,,140%,140%,물리,,https://poe2db.tw/kr/Wardrum_Kin
+보스,주술사 혈족,인간형,"4장 혈족의 섬, 4장 화산 땅굴, 4장 혈족 야수 우리",0%,0%,45%,0%,,200%,200%,"물리, 번개",,https://poe2db.tw/kr/Shaman_Kin
+보스,혈족의 군주 크루톡,인간형,4장 화산 땅굴,0%,0%,45%,0%,,350%,250%,"물리, 번개",기절할 수 없음,https://poe2db.tw/kr/Krutog%2C_Lord_of_Kin
+보스,바다부패 저격수,언데드,4장 닻의 만,0%,0%,0%,0%,,100%,110%,냉기,,https://poe2db.tw/kr/Searot_Sniper
+보스,불어 터진 진행자,언데드,4장 닻의 만,0%,90%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Bloated_Anchorman
+보스,바다부패 작살꾼,언데드,4장 닻의 만,0%,0%,0%,0%,,100%,110%,,,https://poe2db.tw/kr/Searot_Harpooner
+보스,익사한 운반자,언데드,4장 닻의 만,45%,0%,0%,0%,,180%,180%,화염,,https://poe2db.tw/kr/Drowned_Bearer
+보스,하틀린 선장,언데드,4장 여정의 끝,0%,90%,0%,0%,,288%,283%,"물리, 화염, 냉기",,https://poe2db.tw/kr/Captain_Hartlin
+보스,썩어가는 영혼포획자,언데드,4장 여정의 끝,-15%,45%,0%,0%,,200%,200%,화염,,https://poe2db.tw/kr/Rotting_Soulcatcher
+보스,거대한 백색 괴수,야수,4장 와카파누 섬,0%,90%,-15%,0%,,288%,300%,,,https://poe2db.tw/kr/Great_White_One
+보스,화살 게,야수,4장 와카파누 섬,-15%,45%,0%,0%,,70%,70%,냉기,,https://poe2db.tw/kr/Quill_Crab
+보스,가시 종종발,야수,4장 와카파누 섬,0%,45%,0%,0%,,225%,225%,냉기,,https://poe2db.tw/kr/Spiked_Scuttler
+보스,죽음의 노래 디아모라,악마,"4장 노래하는 암굴, 지도 절벽길",0%,90%,-15%,0%,,288%,283%,"물리, 냉기",,https://poe2db.tw/kr/Diamora%2C_the_Song_of_Death
+보스,달리는 해파리게,야수,4장 노래하는 암굴,0%,0%,45%,0%,0% 0% 0% 0%,150%,150%,번개,,https://poe2db.tw/kr/Skittering_Jellycrab
+보스,염수 처녀,야수,4장 노래하는 암굴,0%,90%,0%,0%,,125%,125%,냉기,,https://poe2db.tw/kr/Brine_Maiden
+보스,하얀 야마,인간형,"4장 죽음의 전당, 지도 낙수혈",0%,0%,0%,0%,,263%,338%,카오스,,https://poe2db.tw/kr/Yama_The_White
+보스,선대의 주문사,인간형,4장 죽음의 전당,0%,45%,0%,0%,,125%,125%,냉기,,https://poe2db.tw/kr/Ancestral_Channeler
+보스,선대의 뿔운반자,인간형,4장 죽음의 전당,0%,0%,0%,0%,,165%,165%,화염,,https://poe2db.tw/kr/Ancestral_Hornbearer
+보스,선대의 궁수,인간형,4장 죽음의 전당,0%,0%,0%,0%,,150%,158%,,,https://poe2db.tw/kr/Ancestral_Archer
+보스,영혼지킴이 포라엘,언데드,4장 버려진 감옥,15%,15%,15%,0%,,149%,175%,물리,,https://poe2db.tw/kr/Forael%2C_the_Soulkeeper
+보스,먹힌 쥐,언데드,4장 버려진 감옥,0%,0%,0%,0%,,90%,90%,,,https://poe2db.tw/kr/Eaten_Rat
+보스,포로,언데드,4장 독방 감금실,0%,90%,0%,0%,,350%,288%,"물리, 냉기",,https://poe2db.tw/kr/The_Prisoner
+보스,창백한 유괴범,언데드,4장 독방 감금실,0%,45%,-15%,0%,,215%,215%,물리,,https://poe2db.tw/kr/Pale_Abductor
+보스,하늘의 재앙,야수,4장 때까치 섬,-15%,45%,0%,0%,,288%,250%,물리,,https://poe2db.tw/kr/Scourge_of_the_Skies
+보스,거인 때까치,야수,4장 때까치 섬,0%,45%,0%,0%,,200%,180%,,,https://poe2db.tw/kr/Goliath_Shrike
+보스,끔찍한 시체매,야수,4장 때까치 섬,0%,0%,0%,0%,,230%,173%,,,https://poe2db.tw/kr/Vile_Vulture
+보스,구원자의 손 토르비안,인간형,4장 아라스타스,0%,0%,0%,0%,,288%,250%,,,https://poe2db.tw/kr/Torvian%2C_Hand_of_the_Saviour
+보스,황혼의 교단 사제,인간형,"4장 아라스타스, 5장 아홉의 요람",15%,15%,15%,0%,,150%,150%,"물리, 화염, 번개",,https://poe2db.tw/kr/Twilight_Order_Priest
+보스,황혼의 교단 서약자,인간형,"4장 아라스타스, 4장 발굴터",0%,0%,0%,0%,,120%,120%,화염,,https://poe2db.tw/kr/Twilight_Order_Oathsworn
+보스,충실한 전사,인간형,4장 아라스타스,0%,0%,0%,0%,,115%,115%,,,https://poe2db.tw/kr/Faithful_Warrior
+보스,황혼의 교단 장교,인간형,"4장 아라스타스, 4장 발굴터, 5장 오리아스 항구, 5장 구원자의 광장, 5장 황혼의 감시탑, 5장 노예 채석장",0%,0%,0%,0%,,160%,160%,번개,,https://poe2db.tw/kr/Twilight_Order_Officer
+보스,"유토피아의 첫 번째 전령, 베네딕투스",인간형,4장 발굴터,0%,0%,90%,0%,,269%,250%,"물리, 번개",,https://poe2db.tw/kr/Benedictus%2C_First_Herald_of_Utopia
+보스,열띤 충격간수,인간형,"4장 발굴터, 5장 노예 채석장",0%,0%,0%,0%,,130%,130%,번개,,https://poe2db.tw/kr/Zealous_Shockwarden
+보스,열띤 기둥타쇄자,인간형,"4장 발굴터, 5장 노예 채석장",0%,0%,0%,0%,,150%,150%,"물리, 번개",,https://poe2db.tw/kr/Zealous_Pillarcrusher
+보스,열띤 추격자,인간형,"4장 발굴터, 5장 노예 채석장",0%,0%,0%,0%,,115%,115%,번개,,https://poe2db.tw/kr/Zealous_Courser
+보스,열띤 발굴자,인간형,"4장 발굴터, 5장 노예 채석장",0%,0%,0%,0%,,130%,130%,"물리, 번개",,https://poe2db.tw/kr/Zealous_Excavator
+보스,피의 열병에 걸린 술숨결,인간형,"4장 응가카누, 4장 부족의 심장부, 4장 레이더 마을",0%,0%,0%,0%,,160%,160%,물리,,https://poe2db.tw/kr/Blood-fevered_Brew-breather
+보스,피의 열병에 걸린 방화범,인간형,"4장 응가카누, 4장 부족의 심장부, 4장 레이더 마을",45%,0%,0%,0%,,150%,150%,"물리, 화염",,https://poe2db.tw/kr/Blood-fevered_Arsonist
+보스,피의 열병에 걸린 현자,인간형,"4장 응가카누, 4장 부족의 심장부, 4장 레이더 마을",90%,0%,-15%,0%,,220%,200%,물리,,https://poe2db.tw/kr/Blood-fevered_Wisewoman
+보스,부족장 타바카이,인간형,4장 부족의 심장부,45%,0%,0%,0%,,375%,285%,물리,,https://poe2db.tw/kr/Tavakai%2C_the_Chieftain
+보스,피의 열병에 걸린 역병전파자,인간형,"4장 부족의 심장부, 4장 레이더 마을",0%,0%,0%,0%,,250%,225%,"물리, 화염",,https://poe2db.tw/kr/Blood-fevered_Plaguespreader
+보스,모래 추적자 길가키어,야수,4장 혈족 야수 우리,45%,-15%,45%,0%,,250%,250%,,,https://poe2db.tw/kr/Gilgakire%2C_the_Sand_Stalker
+보스,골술사 테크 보르 구그,인간형,4장 잊힌 사람들의 의식의 장,0%,0%,45%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Tek_Bor_Gug%2C_the_Bonemancer
+보스,경계 담당관 오디그,인간형,5장 오리아스 항구,0%,0%,0%,0%,,268%,250%,화염,,https://poe2db.tw/kr/Odyg%2C_the_Watch_Sergeant
+보스,노후한 잡역부,언데드,5장 오리아스 항구,0%,0%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Decrepit_Roustabout
+보스,노후한 작살꾼,언데드,5장 오리아스 항구,0%,0%,0%,0%,,130%,130%,,,https://poe2db.tw/kr/Decrepit_Harpooner
+보스,썩어가는 포병,언데드,5장 오리아스 항구,-15%,45%,0%,0%,,150%,150%,"물리, 화염",,https://poe2db.tw/kr/Rotting_Cannoneer
+보스,썩어가는 척탄병,언데드,5장 오리아스 항구,-15%,45%,0%,0%,,150%,150%,"물리, 화염",,https://poe2db.tw/kr/Rotting_Grenadier
+보스,빈민층의 대모 우르시,인간형,5장 테오폴리스의 빈민가,0%,0%,0%,0%,,281%,250%,,,https://poe2db.tw/kr/Ursea%2C_Matron_of_the_Slumborn
+보스,냉담한 어머니,언데드,5장 테오폴리스의 빈민가,0%,0%,0%,0%,,150%,150%,화염,,https://poe2db.tw/kr/Callous_Mother
+보스,악의에 찬 짐꾼,인간형,5장 테오폴리스의 빈민가,0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Spiteful_Porter
+보스,울부짖는 과부,악마,5장 테오폴리스의 빈민가,0%,0%,0%,0%,,160%,192%,물리,,https://poe2db.tw/kr/Wailing_Widow
+보스,역병동물 군주,,5장 수로,0%,0%,0%,0%,,313%,313%,물리,,https://poe2db.tw/kr/The_Vermin_Lord
+보스,무시무시한 모방자,인간형,5장 수로,0%,0%,0%,0%,,200%,160%,물리,,https://poe2db.tw/kr/Ghastly_Imitator
+보스,흥행사 아르만도,인간형,5장 쾌락의 굴,45%,0%,0%,0%,,275%,250%,화염,,https://poe2db.tw/kr/Armando%2C_the_Showman
+보스,뒤틀린 여주인,인간형,5장 쾌락의 굴,0%,0%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Twisted_Mistress
+보스,육신에 얽매인 한 쌍,인간형,5장 쾌락의 굴,45%,0%,0%,0%,,200%,200%,화염,,https://poe2db.tw/kr/Fleshbound_Pair
+보스,부정한 거상,악마,5장 후원자들의 대광장,-15%,45%,0%,0%,,350%,250%,물리,,https://poe2db.tw/kr/The_Profane_Colossus
+보스,돌 라미아,악마,5장 후원자들의 대광장,-15%,45%,0%,0%,,160%,160%,,,https://poe2db.tw/kr/Stone_Lamia
+보스,판을 두른 포복자,악마,5장 후원자들의 대광장,-15%,45%,0%,0%,-15% 0% 0% 0%,110%,110%,,,https://poe2db.tw/kr/Slab-clotted_Crawler
+보스,트라투스의 키클롭스 스락스,인간형,5장 대 투기장,0%,0%,0%,0%,,300%,288%,화염,,https://poe2db.tw/kr/Thrax%2C_Cyclops_of_Trarthus
+보스,격노한 미노타우로스,야수,5장 대 투기장,0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Rageful_Minotaur
+보스,굶주린 케르베로스,야수,5장 대 투기장,0%,45%,0%,0%,,180%,180%,물리,,https://poe2db.tw/kr/Ravenous_Cerberus
+보스,아우리아의 마지막 신봉자 파노스,악마,5장 영원한 판테온,90%,0%,0%,0%,,325%,250%,화염,,https://poe2db.tw/kr/Phanos%2C_Last_Disciple_of_Auria
+보스,잊혀진 망치꾼,악마,5장 영원한 판테온,0%,0%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Forgotten_Mauler
+보스,잊혀진 수사슴,악마,5장 영원한 판테온,0%,0%,0%,0%,,225%,225%,,,https://poe2db.tw/kr/Forgotten_Stag
+보스,잊혀진 내장 제거자,악마,5장 영원한 판테온,90%,0%,0%,0%,,250%,250%,화염,,https://poe2db.tw/kr/Forgotten_Eviscerator
+보스,잊혀진 발굽 달린 자,악마,5장 영원한 판테온,0%,0%,0%,0%,,150%,143%,,,https://poe2db.tw/kr/Forgotten_Cloven
+보스,잊혀진 잔혹한 자,악마,5장 영원한 판테온,0%,0%,0%,0%,,175%,175%,,,https://poe2db.tw/kr/Forgotten_Brutaliser
+보스,역병 걸린 기사 카일루스,언데드,5장 거룩한 무덤,0%,0%,0%,0%,,100%,67%,"화염, 번개",,https://poe2db.tw/kr/Caelus%2C_Blighted_Knight
+보스,균사체 포복자,인간형,5장 거룩한 무덤,0%,0%,0%,0%,,175%,175%,"물리, 카오스",,https://poe2db.tw/kr/Mycelium_Crawler
+보스,곰팡이 강탈자,야수,5장 거룩한 무덤,0%,0%,0%,0%,,250%,250%,"물리, 번개",,https://poe2db.tw/kr/Fungal_Reaver
+보스,포자운반자,야수,5장 거룩한 무덤,0%,0%,0%,0%,,165%,165%,"물리, 화염",,https://poe2db.tw/kr/Sporebearer
+보스,감염된 사체,야수,5장 거룩한 무덤,0%,0%,45%,0%,,160%,160%,번개,,https://poe2db.tw/kr/Infested_Cadaver
+보스,역병의 심장,구조물,5장 역병 걸린 지하실,0%,0%,0%,0%,,100%,67%,,,https://poe2db.tw/kr/Heart_of_the_Blight
+보스,역병어미,야수,5장 역병 걸린 지하실,0%,0%,0%,0%,,175%,175%,,,https://poe2db.tw/kr/Blightmother
+보스,역병 걸린 시체집게,야수,5장 역병 걸린 지하실,0%,0%,0%,0%,,220%,220%,번개,,https://poe2db.tw/kr/Blighted_Corpsepincer
+보스,육식 가시,야수,"5장 세실리아의 정원, 5장 이단의 사원",-15%,0%,0%,0%,,265%,265%,화염,,https://poe2db.tw/kr/Carnivorous_Thorns
+보스,뿌리아귀 파괴자,야수,5장 세실리아의 정원,-15%,0%,0%,0%,,222%,185%,,,https://poe2db.tw/kr/Rootmaw_Mangler
+보스,기어가는 뿌리,구조물,5장 세실리아의 정원,0%,0%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Slithering_Roots
+보스,키타바의 후예,악마,5장 몰락한 영지,0%,0%,0%,0%,,135%,155%,,,https://poe2db.tw/kr/Scion_of_Kitava
+보스,키타바의 불평분자,악마,5장 몰락한 영지,0%,0%,0%,0%,,135%,155%,,,https://poe2db.tw/kr/Malcontent_of_Kitava
+보스,고통받는 야수 시로,야수,5장 고위 템플러의 영지,45%,0%,0%,0%,,300%,223%,물리,공격 시 34%의 확률로 출혈 유발 / 적에게 명중당하면 격노 1 획득,https://poe2db.tw/kr/Siro%2C_the_Tortured_Beast
+보스,검은 질주자,야수,5장 둥근 지하실,-15%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Black_Strider
+보스,아홉의 보호자 파울리우스,인간형,5장 아홉의 요람,0%,0%,0%,0%,,300%,400%,,,https://poe2db.tw/kr/Paulius%2C_Protector_of_the_Nine
+보스,황혼의 교단 수행원,인간형,5장 아홉의 요람,0%,0%,45%,0%,,150%,150%,"물리, 화염, 번개",,https://poe2db.tw/kr/Twilight_Order_Attendant
+보스,황혼의 교단 학자,인간형,5장 아홉의 요람,0%,0%,45%,0%,,150%,150%,"물리, 번개",,https://poe2db.tw/kr/Twilight_Order_Scholar
+보스,유토피아의 대제사장 네로,인간형,5장 행진의 전당,0%,0%,90%,0%,,325%,250%,"물리, 화염, 번개",,https://poe2db.tw/kr/Nero%2C_Pontifex_of_Utopia
+보스,혐오받는 중독자,인간형,5장 행진의 전당,0%,0%,0%,0%,,200%,200%,"물리, 번개",,https://poe2db.tw/kr/Execratus_Poisoner
+보스,황혼 감독관,인간형,5장 행진의 전당,0%,0%,0%,0%,,145%,145%,물리,,https://poe2db.tw/kr/Twilight_Overseer
+보스,구원자의 의사봉 마그누스,인간형,5장 고귀한 테라스,0%,45%,-15%,0%,,288%,250%,냉기,,https://poe2db.tw/kr/Magnus%2C_Gavel_of_the_Saviour
+보스,혐오받는 자루 도끼병,인간형,5장 고귀한 테라스,0%,0%,0%,0%,,165%,165%,,,https://poe2db.tw/kr/Execratus_Poleaxe
+보스,고문당한 이단자,인간형,5장 고귀한 테라스,0%,0%,0%,0%,,185%,185%,,,https://poe2db.tw/kr/Tortured_Heretic
+보스,구원자 루메리우스,인간형,5장 구원자의 광장,0%,0%,0%,-10%,,600%,399%,"물리, 화염, 번개",,https://poe2db.tw/kr/Lumerius%2C_the_Saviour
+보스,부서지지 않은 자 프루비우스,언데드,5장 황혼의 감시탑,0%,90%,0%,0%,,350%,288%,"물리, 화염",,https://poe2db.tw/kr/Pruvius%2C_the_Unbroken
+보스,불안의 처형자 발렌,인간형,5장 노예 채석장,0%,0%,0%,0%,,250%,325%,"물리, 번개",,https://poe2db.tw/kr/Valen%2C_the_Dread_Carnifex
+보스,파열된 자 카이로스,인간형,5장 이단의 사원,-15%,90%,0%,0%,,250%,300%,"화염, 번개",,https://poe2db.tw/kr/Kyros%2C_the_Ruptured
+보스,사악한 융합체,악마,6장 타락한 광야,0%,0%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Wicked_Amalgam
+보스,뒤틀린 냉혈한,악마,6장 타락한 광야,0%,0%,0%,0%,,180%,171%,,,https://poe2db.tw/kr/Twisted_Brute
+보스,뒤틀린 혈액술사,악마,6장 타락한 광야,45%,0%,0%,0%,,160%,160%,"물리, 화염",,https://poe2db.tw/kr/Twisted_Sanguimancer
+보스,기형적인 살덩어리,악마,6장 타락한 광야,0%,0%,0%,0%,,330%,314%,물리,,https://poe2db.tw/kr/Malformed_Fleshmass
+보스,신성의 세케마 아살라,인간형,6장 아살라의 꿈,0%,45%,-15%,0%,,300%,250%,"물리, 냉기",,https://poe2db.tw/kr/Asala%2C_the_Divine_Sekhema
+보스,비범한 자 도리아니,인간형,6장 도리아니의 꿈,45%,0%,45%,0%,,325%,250%,"물리, 화염, 번개",,https://poe2db.tw/kr/Doryani%2C_the_Prodigium
+보스,실현되지 못한 이상,악마,6장 도리아니의 꿈,0%,0%,0%,0%,,285%,285%,화염,,https://poe2db.tw/kr/Unrealised_Vision
+보스,초월한 마석학자,악마,6장 도리아니의 꿈,0%,0%,0%,0%,,285%,285%,"물리, 번개",,https://poe2db.tw/kr/Transcended_Thaumaturge
+보스,나쿠라마코이 타바카이,인간형,6장 타바카이의 꿈,0%,0%,0%,0%,,325%,313%,화염,,https://poe2db.tw/kr/Tavakai%2C_the_Ngakuramakoi
+보스,비취 여창병,인간형,6장 타바카이의 꿈,0%,0%,0%,0%,,200%,175%,냉기,,https://poe2db.tw/kr/Jade_Spearwoman
+보스,비취 전사,인간형,6장 타바카이의 꿈,0%,0%,0%,0%,,200%,190%,,,https://poe2db.tw/kr/Jade_Warrior
+보스,보존된 전쟁의 대가,인간형,6장 타바카이의 꿈,0%,0%,0%,0%,,275%,275%,,,https://poe2db.tw/kr/Preserved_Warmaster
+보스,족쇄 풀린 선조,인간형,6장 타바카이의 꿈,0%,45%,0%,0%,,165%,165%,"물리, 냉기",,https://poe2db.tw/kr/Unbound_Ancestor
+보스,분열된 자 오리아나,인간형,6장 오리아나의 꿈,0%,0%,0%,0%,,325%,313%,,,https://poe2db.tw/kr/Oriana%2C_the_Fractured
+보스,눈먼 믿음의 고위 천사,악마,6장 오리아나의 꿈,0%,0%,0%,0%,,300%,300%,물리,,https://poe2db.tw/kr/Seraph_of_Blind_Faith
+보스,교조의 잔류물,악마,6장 오리아나의 꿈,0%,0%,0%,0%,,145%,145%,카오스,,https://poe2db.tw/kr/Remnant_of_Dogma
+보스,열정의 허스크,악마,6장 오리아나의 꿈,0%,0%,0%,0%,,120%,120%,"냉기, 번개",,https://poe2db.tw/kr/Husk_of_Fervour
+보스,악몽의 구멍,악마,6장 짐승의 영역,0%,0%,0%,0%,,275%,275%,"물리, 화염",,https://poe2db.tw/kr/Aperture_of_Nightmare
+보스,공포스러운 흉물,악마,6장 짐승의 영역,0%,0%,0%,0%,,275%,275%,"물리, 화염",,https://poe2db.tw/kr/Dread_Abomination
+보스,의식 있는 등딱지,악마,6장 짐승의 영역,0%,0%,0%,0%,,275%,275%,,,https://poe2db.tw/kr/Sentient_Carapace
+보스,짐승,,6장 악몽의 연결부,0%,0%,0%,0%,,429%,360%,"물리, 화염, 냉기, 번개",,https://poe2db.tw/kr/The_Beast
+보스,실체화된 충동,악마,6장 악몽의 연결부,0%,0%,0%,0%,,275%,275%,물리,,https://poe2db.tw/kr/Tangible_Impulse
+보스,침몰한 함대의 토렉,언데드,지도 조난자,0%,90%,0%,0%,,250%,200%,"물리, 화염, 냉기",,https://poe2db.tw/kr/Torrek_of_the_Drowned_Fleet
+보스,검은 까마귀,야수,"지도 꽃피는 들판, 지도 절창",0%,0%,0%,0%,,250%,375%,,,https://poe2db.tw/kr/The_Black_Crow
+보스,하이에나 군주 캐드론,야수,"지도 사바나, 지도 습지대",-15%,45%,0%,0%,,250%,263%,,피해 30% 증가,https://poe2db.tw/kr/Caedron%2C_the_Hyena_Lord
+보스,잊혀진 포로 피라샤,언데드,"지도 요새, 지도 성역",45%,-15%,0%,0%,,250%,250%,"물리, 화염",,https://poe2db.tw/kr/Pirasha%2C_the_Forgotten_Prisoner
+보스,죽음의 화신,인간형,"지도 교도소, 지도 원형 극장",45%,0%,0%,0%,,250%,350%,화염,,https://poe2db.tw/kr/Incarnation_of_Death
+보스,모래질주자,야수,"지도 모래 구덩이, 지도 조난지",0%,90%,-15%,0%,,288%,300%,,,https://poe2db.tw/kr/The_Sandstrider
+보스,초대형 수호자 바스트웰드,구조물,"지도 대장간, 지도 벼랑",90%,-30%,0%,0%,,300%,313%,"화염, 번개",기절 한계치 100% 증가,https://poe2db.tw/kr/Vastweld%2C_the_Colossal_Guardian
+보스,뼈 거상,구조물,지도 유황 동굴,0%,0%,0%,0%,,188%,270%,,,https://poe2db.tw/kr/The_Bone_Colossus
+보스,구덩이의 군주,인간형,"지도 유황 동굴, 지도 인적 없는, 지도 다스리기 힘든 섬, 지도 왕국의 가장자리",0%,0%,45%,0%,,188%,208%,"물리, 화염, 번개",,https://poe2db.tw/kr/Lord_of_the_Pit
+보스,겨울의 수다 리오나,인간형,지도 진창,-15%,90%,0%,0%,,250%,200%,"물리, 냉기",,https://poe2db.tw/kr/Riona%2C_Winters_Cackle
+보스,부풀어오른 자 무르타그,언데드,지도 밀림,0%,0%,0%,0%,,313%,200%,,,https://poe2db.tw/kr/Murtagh%2C_the_Engorged
+보스,앙심을 품은 자 콜름,언데드,지도 밀림,0%,0%,0%,0%,,313%,200%,,,https://poe2db.tw/kr/Colm%2C_the_Rancorous
+보스,말라버린 노파 브라카,인간형,지도 웅덩이,90%,-15%,0%,0%,,250%,250%,"물리, 화염",동결될 수 없음 / 기절할 수 없음 / 전기 처형되지 않음,https://poe2db.tw/kr/Brakka%2C_the_Withered_Crone
+보스,고통받는 자 코날,인간형,지도 버드나무,-15%,90%,0%,0%,,250%,300%,"물리, 냉기",,https://poe2db.tw/kr/Connal%2C_the_Tormented
+보스,몰락한 아들 하스크,언데드,"지도 갑, 지도 물길",90%,0%,0%,0%,,250%,300%,화염,,https://poe2db.tw/kr/Hask%2C_the_Fallen_Son
+보스,가차 없는 자 올로톤,구조물,"지도 높은 정상, 지도 신성한 고원",90%,-15%,0%,0%,,263%,281%,화염,,https://poe2db.tw/kr/Oloton%2C_the_Remorseless
+보스,검은 집정관 타이초,언데드,"지도 매장지, 지도 지구",45%,0%,0%,0%,,250%,313%,"물리, 화염",,https://poe2db.tw/kr/Tycho%2C_the_Black_Praetor
+보스,신념의 조롱 멜트왁스,구조물,지도 묘실,45%,45%,0%,0%,,250%,260%,화염,,https://poe2db.tw/kr/Meltwax%2C_Mockery_of_Faith
+보스,독사의 여왕 마나사,인간형,"지도 증기 뿜는 샘, 지도 합류지, 지도 샘",0%,90%,0%,0%,,250%,240%,물리,,https://poe2db.tw/kr/Manassa%2C_the_Serpent_Queen
+보스,곰팡이 거대괴수,언데드,"지도 누수, 지도 부패, 지도 벌레집",0%,0%,0%,0%,,250%,200%,물리,,https://poe2db.tw/kr/The_Fungus_Behemoth
+보스,머리박살꾼 제코아,야수,"지도 강변, 지도 파열",0%,0%,0%,0%,,250%,463%,,,https://poe2db.tw/kr/Zekoa%2C_the_Headcrusher
+보스,반란의 녹군주 고젠,구조물,"지도 아열대 초원, 지도 녹그릇",45%,0%,-15%,0%,,250%,288%,"물리, 번개",,https://poe2db.tw/kr/Gozen%2C_Rebellious_Rustlord
+보스,지옥불 기술자 보리크,인간형,"지도 미끌, 지도 갱도",90%,-30%,0%,0%,,250%,275%,"물리, 화염",,https://poe2db.tw/kr/Vorrik%2C_The_Infernal_Engineer
+보스,증오에 찬 숲 뿌리손아귀,구조물,"지도 거미 숲, 지도 온실",-15%,45%,0%,0%,,250%,200%,"물리, 카오스",,https://poe2db.tw/kr/Rootgrasp%2C_the_Hateful_Forest
+보스,뼈 폭군 자르 왈리,언데드,"지도 골수, 지도 숨겨진 석굴",90%,0%,0%,0%,,300%,350%,화염,기절 한계치 100% 증가,https://poe2db.tw/kr/Zar_Wali%2C_the_Bone_Tyrant
+보스,움직이는 대지 고리안,야수,"지도 피숲, 지도 참호, 지도 무리",0%,0%,45%,0%,,313%,250%,,밀려날 수 없음,https://poe2db.tw/kr/Gorian%2C_the_Moving_Earth
+보스,불타는 수호자 테츠카틀,구조물,"지도 심곡, 지도 조립 시설, 지도 무성한 땅",45%,45%,-15%,0%,,250%,208%,"물리, 번개",,https://poe2db.tw/kr/Tetzcatl%2C_the_Blazing_Guardian
+보스,화염 서약의 이그나티아,인간형,지도 고산지대 산등성이,90%,-15%,0%,0%,,150%,270%,"물리, 화염",,https://poe2db.tw/kr/Ignatia%2C_the_Flame-Sworn
+보스,서리혀 겔리다,인간형,지도 고산지대 산등성이,-15%,90%,0%,0%,,150%,208%,"물리, 냉기",,https://poe2db.tw/kr/Gelida%2C_the_Frost-Tongue
+보스,정점의 그레소르쿨,야수,"지도 점술, 지도 절벽",15%,15%,15%,0%,,250%,250%,"물리, 화염, 냉기, 번개, 카오스",에너지 보호막 재충전 또는 재생 불가,https://poe2db.tw/kr/Gressor-Kul%2C_the_Apex
+보스,서리의 파멸 베이나,언데드,지도 방어탑,45%,90%,0%,0%,,288%,300%,"물리, 화염, 냉기",,https://poe2db.tw/kr/Veynar%2C_the_Frostbane
+보스,증오에 찬 자 티어니,언데드,"지도 개울, 지도 오솔길",0%,0%,0%,0%,,313%,200%,,,https://poe2db.tw/kr/Tierney%2C_the_Hateful
+보스,불씨붙이 볼크하르,구조물,지도 붉은 물가,90%,-30%,45%,0%,,250%,250%,화염,,https://poe2db.tw/kr/Volkhar%2C_the_Emberborn
+보스,공포의 배우자 사피라,언데드,"지도 그림헤이븐, 지도 비문, 지도 학술원",0%,45%,0%,0%,,250%,300%,"물리, 화염",,https://poe2db.tw/kr/Saphira%2C_The_Dread_Consort
+보스,영속의 이쉬타로트,인간형,지도 오아시스,0%,0%,45%,0%,,250%,375%,"물리, 번개",,https://poe2db.tw/kr/Ishtaroth%2C_the_Perennial
+보스,만족을 모르는 자 브루고,인간형,"지도 바위틈 웅덩이, 지도 유황화 균열",0%,0%,45%,0%,,350%,250%,"물리, 번개",기절할 수 없음,https://poe2db.tw/kr/Brughor%2C_the_Insatiable
+보스,수호자 폭풍선혈,구조물,지도 가라앉는 첨탑,0%,-15%,90%,0%,,250%,250%,번개,,https://poe2db.tw/kr/Stormgore%2C_the_Guardian
+보스,악취 나는 늑대 지오너,악마,"지도 철의 성채, 지도 서쪽 수수께끼 석실",0%,45%,0%,0%,,305%,280%,"물리, 냉기",,https://poe2db.tw/kr/Geonor%2C_the_Putrid_Wolf
+보스,혐오스러운 자 야오타,인간형,지도 역류,0%,0%,0%,0%,,250%,300%,"화염, 카오스",,https://poe2db.tw/kr/Yaota%2C_the_Loathsome
+보스,끔찍한 가시 그러지래시,구조물,"지도 매장용 습지대, 지도 저수지",-15%,90%,0%,0%,,250%,200%,"물리, 화염",,https://poe2db.tw/kr/Grudgelash%2C_Vile_Thorn
+보스,태양의 예견자 톤퀴,인간형,지도 태양의 사원,90%,-30%,0%,0%,,250%,250%,화염,,https://poe2db.tw/kr/Tonqui%2C_Seer_of_the_Sun
+보스,살아있는 용광로 굴잘,인간형,지도 녹아내린 금고실,90%,-15%,0%,0%,,350%,250%,화염,녹아내린 금으로 강화됨 / 밀려날 수 없음,https://poe2db.tw/kr/Gulzal%2C_the_Living_Furnace_
+보스,사구 거주자 카라쉬,야수,"지도 메사, 지도 선도자 탑, 지도 소란스러운 야수관",45%,-15%,45%,0%,,250%,250%,,,https://poe2db.tw/kr/Karash%2C_The_Dune_Dweller
+보스,동족 학살자 모르윈,인간형,"지도 아즈메리 산맥, 지도 벌채지",15%,15%,15%,0%,0% 0% 0% 0%,250%,250%,"물리, 화염, 번개, 카오스",,https://poe2db.tw/kr/Morwyn%2C_the_Kinslayer
+보스,겨울의 날개 스레이븐,야수,지도 얼어붙은 폭포,-15%,0%,90%,0%,,250%,333%,냉기,,https://poe2db.tw/kr/Thraeven%2C_Wing_of_Winter
+보스,선택받은 자 마노키,인간형,지도 비취 군도,45%,0%,0%,0%,,198%,285%,물리,,https://poe2db.tw/kr/Manoki%2C_the_Chosen
+보스,흥분한 자 마노키,인간형,지도 비취 군도,0%,0%,0%,0%,,150%,285%,"화염, 냉기, 번개",,https://poe2db.tw/kr/Manoki%2C_the_Fevered
+보스,더럽혀진 자 마노키,인간형,지도 비취 군도,0%,0%,0%,0%,,150%,285%,"물리, 화염, 냉기, 번개",,https://poe2db.tw/kr/Manoki%2C_the_Defiled
+보스,칼날의 주권자 자미르,인간형,지도 성스러운 저수지,45%,0%,0%,0%,,345%,399%,,,https://poe2db.tw/kr/Zahmir%2C_the_Blade_Sovereign
+보스,잿빛 군주 발로크,언데드,"지도 방치된 저택, 지도 플랜테이션",0%,0%,0%,0%,,240%,345%,물리,,https://poe2db.tw/kr/Varloch%2C_the_Ashen_Lord
+보스,말라버린 장미 아벨린,언데드,지도 방치된 저택,45%,0%,0%,0%,,248%,300%,"물리, 화염, 카오스",,https://poe2db.tw/kr/Avelyne%2C_the_Withered_Rose
+보스,피의 신탁자 잇자라,인간형,지도 봉인된 금고실,0%,45%,0%,0%,,240%,300%,,,https://poe2db.tw/kr/Ytzara%2C_Blood_Oracle
+보스,육체 형성자 마즈틀리,인간형,지도 봉인된 금고실,0%,45%,0%,0%,,240%,300%,"물리, 화염, 번개",,https://poe2db.tw/kr/Maztli%2C_Flesh-Shaper
+보스,족쇄 찬 공포,언데드,지도 요새,0%,90%,0%,0%,,350%,288%,"물리, 냉기",,https://poe2db.tw/kr/The_Shackled_Horror
+보스,거수 브라쿠스,인간형,"지도 낭떠러지, 지도 구덩이",0%,0%,0%,0%,,288%,250%,,,https://poe2db.tw/kr/Brakkus%2C_the_Juggernaut
+보스,탐욕스러운 송곳니,야수,지도 칼데라,0%,0%,90%,0%,,300%,250%,번개,,https://poe2db.tw/kr/The_Ravenous_Fang
+보스,항해군주 말고르,언데드,"지도 표류물, 지도 항만",0%,90%,0%,0%,,288%,283%,"물리, 화염, 냉기",,https://poe2db.tw/kr/Malgor%2C_the_Nautilord
+보스,툴이었던 그것,악마,지도 벌레집 군락지,0%,45%,0%,0%,,375%,300%,"물리, 냉기",,https://poe2db.tw/kr/It_That_Was_Tul
+보스,에쉬였던 그것,악마,지도 벌레집 군락지,0%,0%,45%,0%,,375%,300%,카오스,,https://poe2db.tw/kr/It_That_Was_Esh
+보스,선도자 분리자,구조물,지도 서쪽 관문,90%,-15%,0%,0%,,288%,250%,화염,,https://poe2db.tw/kr/Precursor_Separator
+보스,선도자 정제자,구조물,지도 동쪽 관문,-15%,90%,0%,0%,,313%,250%,냉기,,https://poe2db.tw/kr/Precursor_Refiner
+보스,신성의 중재자,악마,지도 기원의 탑,-15%,0%,45%,0%,,990%,320%,"물리, 번개",,https://poe2db.tw/kr/The_Arbiter_of_Divinity
+보스,전기불꽃의 파수꾼 픽스,구조물,지도 가부장의 전당,45%,-15%,0%,0%,,608%,200%,"물리, 카오스",,https://poe2db.tw/kr/Phyx%2C_Sentinel_of_the_Spark
+보스,요람의 파수꾼 피아,구조물,지도 가모장의 전당,-15%,45%,0%,0%,,608%,200%,"물리, 냉기",,https://poe2db.tw/kr/Phya%2C_Sentinel_of_the_Cradle
+보스,재의 중재자,악마,지도 불타는 거석,45%,-15%,0%,0%,,990%,450%,화염,,https://poe2db.tw/kr/The_Arbiter_of_Ash
+보스,그늘진 악령 사리엘,언데드,"지도 강설, 지도 강요새, 지도 도시 공원",-15%,0%,90%,0%,,263%,250%,"번개, 카오스",,https://poe2db.tw/kr/Thariel%2C_the_Umbral_Wraith
+보스,마지막 독침 아크티,야수,지도 메마른 평야,45%,-15%,45%,0%,,200%,250%,,,https://poe2db.tw/kr/Akthi%2C_the_Final_Sting
+보스,모래벌레 아눈드르,야수,지도 메마른 평야,0%,0%,45%,0%,,200%,250%,,,https://poe2db.tw/kr/Anundr%2C_the_Sandworm
+보스,비늘 덮힌 자 세라스,인간형,"지도 오발라의 교차로, 지도 화려한 석실",0%,0%,45%,0%,,288%,283%,"물리, 화염, 번개",,https://poe2db.tw/kr/Serath%2C_the_Scaled_One
+보스,변이,악마,지도 킹스마치의 폐허,45%,45%,0%,0%,,990%,320%,"물리, 냉기, 번개",밀려날 수 없음,https://poe2db.tw/kr/The_Aberration
+보스,보닥,악마,지도 캐어 타르스,0%,0%,0%,0%,,1820%,320%,물리,,https://poe2db.tw/kr/The_Bodach
+보스,큰까마귀 협잡꾼,인간형,지도 시든 버드나무,0%,0%,0%,0%,,990%,450%,"물리, 화염, 냉기, 번개, 카오스",,https://poe2db.tw/kr/The_Raven_Trickster
+보스,쿨레막의 그릇,악마,지도 영혼의 우물,0%,0%,0%,0%,,260%,532%,"물리, 냉기, 번개",,https://poe2db.tw/kr/Vessel_of_Kulemak
+보스,몰락한 예견자 메드베드,언데드,지도 뻗어 가는 밀림,0%,0%,0%,0%,,313%,288%,물리,,https://poe2db.tw/kr/Medved%2C_the_Fallen_Seer
+보스,최후의 보루 보라나,언데드,지도 음울한 낭떠러지,0%,0%,0%,0%,0% 45% 0% 0%,1600%,173%,,,https://poe2db.tw/kr/Vorana%2C_Last_to_Fall
+보스,별 흡수자 우트레드,악마,지도 외딴 사원,0%,45%,0%,0%,,375%,280%,냉기,,https://poe2db.tw/kr/Uhtred%2C_the_Stardrinker
+보스,몰락의 기원 올로스,언데드,지도 후미진 섬,0%,45%,0%,0%,,352%,300%,"물리, 냉기",,https://poe2db.tw/kr/Olroth%2C_Origin_of_the_Fall
+보스,선도자 치환자,구조물,지도 선도자 탑,0%,0%,45%,0%,,313%,250%,"물리, 카오스",,https://poe2db.tw/kr/Precursor_Displacer
+보스,선도자 추출자,구조물,지도 선도자 탑,0%,0%,45%,0%,,288%,250%,번개,,https://poe2db.tw/kr/Precursor_Extractor
+보스,연무 속의 왕,인간형,지도 허무의 핵심,0%,0%,0%,60%,0% 0% 0% 0%,175%,156%,"물리, 카오스",,https://poe2db.tw/kr/The_King_in_the_Mists
+보스,대재판관 아우렐리안,인간형,지도 발굴 현장,0%,0%,90%,0%,,269%,250%,"물리, 번개",,https://poe2db.tw/kr/Aurelian%2C_the_Grand_Adjudicator
+보스,서리 태생 마귀,야수,지도 얼음 동굴,0%,0%,0%,0%,,250%,463%,냉기,,https://poe2db.tw/kr/The_Frostborn_Fiend
+보스,야만의 불길 엘바라,인간형,지도 초토화된 들판,90%,-15%,0%,0%,,150%,270%,"물리, 화염",,https://poe2db.tw/kr/Elvara%2C_the_Savage_Flame
+보스,서리 손 라엘,인간형,지도 초토화된 들판,-15%,90%,0%,0%,,150%,208%,"물리, 냉기",,https://poe2db.tw/kr/Rael%2C_the_Frost_Hand
+보스,심해의 딸 시보라,악마,지도 루고사,0%,90%,-15%,0%,,288%,283%,"물리, 냉기",,https://poe2db.tw/kr/Syvora%2C_Daughter_of_the_Deep
+보스,다시 만들어진 미카타,인간형,지도 시체 안치소,0%,0%,90%,0%,,250%,300%,,,https://poe2db.tw/kr/Micata%2C_the_Remade
+보스,지옥불 모박,야수,지도 협곡,90%,-15%,0%,0%,,313%,500%,화염,,https://poe2db.tw/kr/Morvak%2C_the_Infernal
+보스,더럽혀진 서약의 시그버트,구조물,지도 고귀한 매장지,-15%,90%,0%,0%,,200%,313%,냉기,,https://poe2db.tw/kr/Sigbert_of_the_Sullied_Oath
+보스,산산이 조각난 신념의 고드윈,구조물,지도 고귀한 매장지,90%,-15%,0%,0%,,200%,313%,화염,,https://poe2db.tw/kr/Godwin_of_the_Shattered_Creed
+보스,죽음의 간수 오스윈,언데드,지도 견고한 교도소,45%,90%,0%,0%,,288%,300%,"물리, 화염, 냉기",,https://poe2db.tw/kr/Oswin%2C_the_Dread_Warden
+보스,시간에 맹세한 자 메슬라르,인간형,지도 말라붙은 수로,45%,0%,0%,0%,,288%,333%,,,https://poe2db.tw/kr/Meslar%2C_the_Time_Sworn
+보스,덜컹대는 왕 이헤모드,인간형,지도 독사 영토,0%,0%,45%,0%,,288%,283%,"물리, 화염, 번개",,https://poe2db.tw/kr/Ihemod%2C_the_Rattling_King
+보스,불을 뿜는 폭군 라이알돈,야수,지도 난공불락의 요새,90%,-15%,0%,0%,,313%,500%,화염,,https://poe2db.tw/kr/Ryaldon%2C_the_Flaming_Tyrant
+보스,피를 끓이는 자 아마틸리,인간형,지도 무자비한 부족,0%,45%,0%,0%,,200%,300%,,,https://poe2db.tw/kr/Amatili%2C_the_Blood_Boiler
+보스,살가죽을 벗기는 자 아포키토,인간형,지도 무자비한 부족,0%,45%,0%,0%,,200%,300%,"물리, 화염, 번개",,https://poe2db.tw/kr/Apokito%2C_the_Skin_Flayer
+보스,빙하의 비명 크리자르,야수,지도 불길한 제단,-15%,90%,0%,0%,,288%,333%,냉기,,https://poe2db.tw/kr/Crizar%2C_the_Glacial_Screech
+보스,안개에 속박된 자 바샤,인간형,지도 잊힌 자들의 공동체,0%,0%,0%,0%,,250%,250%,"물리, 화염, 번개, 카오스",,https://poe2db.tw/kr/Vasya%2C_the_Mistbound
+보스,독설가 레크 타크 포르,인간형,지도 강령술사의 모임터,0%,0%,45%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Rek_Tak_Por%2C_the_Vile_Tongued
+보스,믿음을 잃은 자 아발리우스,언데드,지도 방치된 등대,0%,90%,0%,0%,,350%,288%,"물리, 화염",,https://poe2db.tw/kr/Avalius%2C_the_Faithless
+보스,멸시받는 도끼 보돔,인간형,지도 변덕스러운 발굴 현장,0%,0%,0%,0%,,250%,325%,"물리, 번개",,https://poe2db.tw/kr/Bodom%2C_the_Scorned_Axe
+보스,고통받는 자 파론,인간형,지도 마석병 성지,-15%,90%,0%,0%,,250%,300%,"화염, 번개",,https://poe2db.tw/kr/Paron%2C_the_Suffering
+보스,라트마이어의 전쟁군주 엘드라,인간형,지도 라트마이어 성,0%,0%,0%,0%,,250%,400%,,,https://poe2db.tw/kr/Eldra%2C_Warlord_of_Rathmire
+보스,라자린의 전쟁군주 리트바,인간형,지도 라자린 성,0%,0%,0%,0%,,250%,250%,"물리, 냉기",,https://poe2db.tw/kr/Rithva%2C_Warlord_of_Lazarin
+보스,모루코아의 전쟁군주 라우코토,인간형,지도 모루코아 성,0%,0%,0%,0%,,250%,313%,화염,,https://poe2db.tw/kr/Laukoto%2C_Warlord_of_Morukoa
+보스,실라스의 군주 세비라,인간형,지도 혈귀의 성역,0%,0%,0%,0%,,400%,400%,물리,,https://poe2db.tw/kr/Sevira%2C_Sovereign_of_Silas
+보스,광포한 왕,,지도 감염지,0%,0%,0%,0%,,313%,313%,물리,밀려날 수 없음,https://poe2db.tw/kr/The_Rabid_King
+보스,아우리아의 선택받은 아들 레미우스,악마,"지도 교차로, 지도 회랑",90%,0%,0%,0%,,325%,250%,화염,,https://poe2db.tw/kr/Remius%2C_Aurias_Chosen_Son
+보스,역병의 핵,구조물,"지도 지하 묘지, 지도 능묘",0%,0%,0%,0%,,100%,67%,,,https://poe2db.tw/kr/Core_of_the_Blight
+보스,거세하는 자 마르고,인간형,"지도 보호소, 지도 게토",0%,0%,0%,0%,,281%,250%,,,https://poe2db.tw/kr/Margot%2C_the_Castrator
+보스,자유인 발렌티노,인간형,지도 카바레,45%,0%,0%,0%,,275%,250%,화염,,https://poe2db.tw/kr/Valentino%2C_the_Bohemian
+보스,심판의 망치 울토르,인간형,지도 항구,0%,45%,-15%,0%,,288%,250%,냉기,,https://poe2db.tw/kr/Ultor%2C_Reckonings_Hammer
+보스,외눈 트리비돈,인간형,지도 돔,0%,0%,0%,0%,,300%,288%,화염,,https://poe2db.tw/kr/Trividon%2C_the_One-Eyed
+보스,저주받은 자들의 사제 아케론,인간형,"지도 서고, 지도 중층",0%,0%,90%,0%,,325%,250%,"물리, 화염, 번개",,https://poe2db.tw/kr/Acheron%2C_Priest_of_the_Damned
+보스,마석으로 뒤덮인 네토르,야수,"지도 회로, 지도 주거지",45%,0%,0%,0%,,300%,223%,물리,공격 시 34%의 확률로 출혈 유발 / 적에게 명중당하면 격노 1 획득,https://poe2db.tw/kr/Netor%2C_the_Gem-Crusted
+보스,극악무도한 모독,악마,지도 대광장,-15%,45%,0%,0%,,350%,250%,물리,,https://poe2db.tw/kr/The_Heinous_Violation
+보스,토벌자 레이너,인간형,지도 부두,0%,0%,0%,0%,,268%,250%,화염,,https://poe2db.tw/kr/Raynor%2C_the_Subjugator
+보스,붉은 여왕 앗지리,악마,엔드게임,15%,15%,15%,0%,0% 0% 0% 0%,742%,380%,"물리, 화염, 번개",,https://poe2db.tw/kr/Atziri%2C_the_Red_Queen
+보스,빛을 삼키는 자 타스굴,악마,엔드게임,45%,0%,-15%,0%,,525%,330%,"물리, 화염, 카오스",,https://poe2db.tw/kr/Tasgul%2C_Swallower_of_Light
+보스,검은 피의 조종자 반드로트,악마,엔드게임,-15%,45%,0%,0%,,525%,330%,"물리, 냉기",,https://poe2db.tw/kr/Vandroth%2C_Blackblooded_Enslaver
+보스,부화기 여왕 이그룰로그,악마,엔드게임,0%,0%,0%,0%,,500%,500%,"물리, 냉기",,https://poe2db.tw/kr/Igrulog%2C_the_Incubator_Queen
+보스,제쉬트의 총사령관 브룬,악마,엔드게임,,,,,,225%,275%,물리,,https://poe2db.tw/kr/Vruun%2C_Marshal_of_Xesht
+보스,"하나인 우리, 제쉬트",악마,엔드게임,15%,15%,15%,0%,,1440%,300%,"물리, 화염",,https://poe2db.tw/kr/Xesht%2C_We_That_Are_One
+보스,계시자 코시스,악마,엔드게임,0%,0%,0%,0%,,125%,375%,"화염, 번개, 카오스",에너지 보호막 재충전 불가 / 에너지 보호막이 0에서 시작 / 받는 카오스 피해가 에너지 보호막을 두 배로 상실시키지 않음,https://poe2db.tw/kr/Kosis%2C_The_Revelation
+보스,두려움의 현신 옴니포비아,악마,엔드게임,0%,0%,0%,0%,,150%,300%,물리,,https://poe2db.tw/kr/Omniphobia%2C_Fear_Manifest
+보스,시간의 자로크,구조물,엔드게임,15%,15%,15%,0%,,750%,150%,물리,동결될 수 없음 / 전기 처형되지 않음,https://poe2db.tw/kr/Zarokh%2C_the_Temporal
+일반 몬스터,호저 게,야수,"강둑, 지구라트 피난처",30%,-30%,0%,0%,,70%,70%,화염,,https://poe2db.tw/kr/Porcupine_Crab
+일반 몬스터,진흙 복제,구조물,,30%,30%,-30%,0%,,165%,165%,,,https://poe2db.tw/kr/Mud_Simulacrum
+일반 몬스터,곰팡이 늑대,야수,"으스스한 덩굴, 사라진 지하 묘지, 지구라트 피난처",0%,0%,0%,0%,,100%,100%,,,https://poe2db.tw/kr/Fungal_Wolf
+일반 몬스터,서리 악령,언데드,"영원한 자의 공동묘지, 지구라트 피난처",-30%,75%,0%,0%,,160%,160%,냉기,,https://poe2db.tw/kr/Frost_Wraith
+일반 몬스터,참회의 운반자,언데드,"영원한 자의 공동묘지, 지구라트 피난처",0%,0%,0%,0%,,180%,180%,,,https://poe2db.tw/kr/Bearer_of_Penitence
+일반 몬스터,죽음의 기사,구조물,저택 성벽,0%,0%,0%,0%,,200%,220%,,,https://poe2db.tw/kr/Death_Knight
+일반 몬스터,수척한 기사,언데드,"배우자의 무덤, 지구라트 피난처",0%,0%,30%,0%,,200%,200%,,,https://poe2db.tw/kr/Knight-Gaunt
+일반 몬스터,뼈 추적자,구조물,"배우자의 무덤, 지구라트 피난처, 독사 혈족 요새",0%,0%,30%,0%,,150%,150%,,,https://poe2db.tw/kr/Bone_Stalker
+일반 몬스터,일군 숲,야수,,-50%,30%,0%,0%,,140%,154%,,,https://poe2db.tw/kr/Cultivated_Grove
+일반 몬스터,덩굴 배회자,야수,"오검 저택, 지구라트 피난처",-30%,30%,0%,0%,,140%,154%,,,https://poe2db.tw/kr/Tendril_Prowler
+일반 몬스터,덩굴 파수꾼,인간형,"오검 저택, 지구라트 피난처",0%,0%,0%,0%,,125%,125%,,,https://poe2db.tw/kr/Tendril_Sentinel
+일반 몬스터,가시나무 굴착자,야수,"사냥터, 때묻지 않은 낙원, 지구라트 피난처",-30%,30%,0%,0%,,250%,250%,,밀려날 수 없음,https://poe2db.tw/kr/Bramble_Burrower
+일반 몬스터,철 저격수,악마,"오검 저택, 지구라트 피난처",0%,0%,0%,0%,,140%,140%,카오스,,https://poe2db.tw/kr/Iron_Sharpshooter
+일반 몬스터,광포한 개,야수,지구라트 피난처,0%,0%,0%,0%,,115%,150%,,,https://poe2db.tw/kr/Rabid_Dog
+일반 몬스터,광신자 냉혈한,인간형,"프레이쏜, 지구라트 피난처",0%,0%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Cultist_Brute
+일반 몬스터,유황 게,야수,"바스티리 외곽, 지구라트 피난처",30%,0%,-30%,0%,,115%,115%,화염,,https://poe2db.tw/kr/Brimstone_Crab
+일반 몬스터,무덤비명자,야수,"배반자의 통로, 거신의 두개골, 지구라트 피난처, 가부장의 전당, 가모장의 전당, 서쪽 관문, 고대 관문, 동쪽 관문",0%,0%,-30%,0%,,135%,135%,"물리, 화염",,https://poe2db.tw/kr/Tombshrieker
+일반 몬스터,변색된 갑충석,야수,"케스, 지구라트 피난처, 독사 혈족 요새",0%,-30%,30%,0%,,150%,150%,번개,,https://poe2db.tw/kr/Tarnished_Scarab
+일반 몬스터,파리둔 창병,인간형,지구라트 피난처,0%,0%,0%,0%,,120%,120%,,,https://poe2db.tw/kr/Faridun_Spearman
+일반 몬스터,파리둔 투창병,인간형,지구라트 피난처,0%,0%,0%,0%,,105%,105%,,,https://poe2db.tw/kr/Faridun_Javelineer
+일반 몬스터,파리둔 보병,인간형,지구라트 피난처,0%,0%,0%,0%,,110%,110%,,50%의 확률로 공격 피해를 막아냄 / 피격을 막아낼 시 피해의 10%를 받음,https://poe2db.tw/kr/Faridun_Infantry
+일반 몬스터,사구 잠복자,야수,"거신의 계곡, 지구라트 피난처",0%,0%,30%,0%,,165%,165%,,,https://poe2db.tw/kr/Dune_Lurker
+일반 몬스터,날개 달린 공포,야수,"거신 석굴, 지구라트 피난처",0%,0%,-30%,0%,,135%,135%,번개,,https://poe2db.tw/kr/Winged_Horror
+일반 몬스터,골리앗,인간형,"거신 석굴, 지구라트 피난처",75%,-30%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Goliath
+일반 몬스터,호저 골리앗,야수,,0%,0%,0%,0%,,140%,140%,,사망 시 가시,https://poe2db.tw/kr/Porcupine_Goliath
+일반 몬스터,역병 님프,야수,"드레드노트의 바퀴 자국, 지구라트 피난처",-30%,0%,30%,0%,0% 30% -30% 0%,125%,125%,,공격 명중 시 25%의 확률로 힘줄 절단,https://poe2db.tw/kr/Plague_Nymph
+일반 몬스터,파리둔 도살자,인간형,"드레드노트, 지구라트 피난처, 메마른 저수지, 견고한 관문",0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Faridun_Butcher
+일반 몬스터,렉스,야수,"드레드노트의 바퀴 자국, 지구라트 피난처",0%,30%,0%,0%,,110%,110%,,,https://poe2db.tw/kr/Rhex
+일반 몬스터,장갑을 두른 렉스,야수,"모둔 채석장, 지구라트 피난처",0%,30%,-30%,0%,,110%,121%,,,https://poe2db.tw/kr/Armoured_Rhex
+일반 몬스터,버림받은 거한,인간형,"모둔 채석장, 지구라트 피난처",0%,0%,0%,0%,,250%,250%,,,https://poe2db.tw/kr/Forsaken_Hulk
+일반 몬스터,잊혀진 추적자,악마,"모둔 광산, 지구라트 피난처",0%,0%,0%,0%,,110%,110%,,,https://poe2db.tw/kr/Forgotten_Stalker
+일반 몬스터,잊혀진 사티루스,악마,"모둔 광산, 지구라트 피난처",0%,0%,0%,0%,,115%,115%,,,https://poe2db.tw/kr/Forgotten_Satyr
+일반 몬스터,수축된 뱉는 자,언데드,"밀림 유적, 독액 지하실, 신비한 피난처, 지구라트 피난처, 불길한 마을",-30%,30%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Constricted_Spitter
+일반 몬스터,썩은 쥐,언데드,"지콰니의 기계실, 지구라트 피난처",0%,0%,0%,0%,,75%,75%,,,https://poe2db.tw/kr/Rotted_Rat
+일반 몬스터,전갈 원숭이,야수,"독액 지하실, 지구라트 피난처, 위협적인 의식의 장, 불길한 마을",0%,0%,0%,0%,,80%,80%,,,https://poe2db.tw/kr/Scorpion_Monkey
+일반 몬스터,바알 수호병,인간형,"웃자알, 카마사의 도서관, 지구라트 피난처",0%,0%,0%,0%,,100%,100%,화염,,https://poe2db.tw/kr/Vaal_Guard
+일반 몬스터,납작머리 전사,인간형,"물에 잠긴 도시, 오물의 정점, 지구라트 피난처",0%,30%,0%,0%,,120%,120%,,,https://poe2db.tw/kr/Flathead_Warrior
+일반 몬스터,강 타니와,야수,"마틀란 수로, 키메랄 습지대, 물에 잠긴 도시",0%,30%,-30%,0%,,125%,125%,카오스,,https://poe2db.tw/kr/River_Drake
+일반 몬스터,납작머리 곤봉꾼,인간형,"물에 잠긴 도시, 오물의 정점, 지구라트 피난처",0%,30%,0%,0%,,95%,95%,,,https://poe2db.tw/kr/Flathead_Clubber
+일반 몬스터,독사 군단병,인간형,"웃자알, 지구라트 피난처",0%,0%,0%,0%,,160%,140%,화염,,https://poe2db.tw/kr/Viper_Legionnaire
+일반 몬스터,배회하는 그늘,언데드,"지콰니의 지성소, 지구라트 피난처",-30%,75%,0%,0%,,225%,225%,냉기,,https://poe2db.tw/kr/Prowling_Shade
+일반 몬스터,태양의 사제,언데드,"코펙의 사원, 지구라트 피난처",75%,-30%,0%,0%,,200%,200%,화염,,https://poe2db.tw/kr/Priest_of_the_Sun
+일반 몬스터,치장된 기형물,인간형,"코펙의 사원, 지구라트 피난처",0%,0%,0%,0%,,160%,160%,,,https://poe2db.tw/kr/Adorned_Miscreation
+일반 몬스터,더러운 노파,인간형,"물에 잠긴 도시, 오물의 정점, 지구라트 피난처",0%,0%,0%,0%,,230%,230%,"물리, 카오스",,https://poe2db.tw/kr/Filthy_Crone
+일반 몬스터,곱사등 곤봉꾼,인간형,"물에 잠긴 도시, 오물의 정점, 지구라트 피난처",0%,30%,0%,0%,,90%,90%,,,https://poe2db.tw/kr/Hunchback_Clubber
+일반 몬스터,수축된 도축자,언데드,"밀림 유적, 독액 지하실, 신비한 피난처, 지구라트 피난처",-30%,30%,0%,0%,,150%,150%,,,https://poe2db.tw/kr/Constricted_Shambler
+일반 몬스터,개미귀신 돌격자,야수,"들끓는 불모지, 밀림 유적, 지구라트 피난처",0%,0%,0%,0%,,200%,200%,,,https://poe2db.tw/kr/Antlion_Charger
+일반 몬스터,배회하는 키메랄,야수,"키메랄 습지대, 지구라트 피난처",0%,30%,0%,0%,,165%,132%,,,https://poe2db.tw/kr/Prowling_Chimeral
+일반 몬스터,거대엄니 멧돼지,야수,"들끓는 불모지, 키메랄 습지대, 지구라트 피난처",0%,30%,0%,0%,,170%,170%,,,https://poe2db.tw/kr/Diretusk_Boar
+일반 몬스터,창백한 봉합 추적자,인간형,"지콰니의 기계실, 지콰니의 지성소, 지구라트 피난처",0%,0%,0%,0%,,160%,160%,,,https://poe2db.tw/kr/Pale-stitched_Stalker
+일반 몬스터,녹슨 다이나 골렘,구조물,"지콰니의 기계실, 점술, 지구라트 피난처",0%,0%,-30%,0%,,115%,115%,번개,,https://poe2db.tw/kr/Rusted_Dyna_Golem
+일반 몬스터,언데드 바알 검의 무희,언데드,"지콰니의 지성소, 지구라트 피난처",0%,0%,0%,0%,,115%,115%,,,https://poe2db.tw/kr/Undead_Vaal_Bladedancer
+일반 몬스터,군함,언데드,"여정의 끝, 조난자, 지구라트 피난처",0%,0%,75%,0%,,175%,175%,,,https://poe2db.tw/kr/Man_o_War
+일반 몬스터,갈매기 때까치,악마,"닻의 만, 때까치 섬, 조난자, 지구라트 피난처",-30%,30%,0%,0%,,125%,125%,,,https://poe2db.tw/kr/Gull_Shrike
+일반 몬스터,끔찍한 타액 갈매기,야수,"때까치 섬, 외딴 사원, 지구라트 피난처, 혈족 야수 우리",0%,0%,0%,0%,,80%,80%,"물리, 화염",,https://poe2db.tw/kr/Vilespit_Gull
+일반 몬스터,썩어가는 폭파 전문가,언데드,"여정의 끝, 조난자, 지구라트 피난처",-30%,30%,0%,0%,,150%,150%,"물리, 화염",,https://poe2db.tw/kr/Rotting_Demolitionist
+일반 몬스터,덜컹대는 교수대,언데드,"버려진 감옥, 지구라트 피난처",0%,30%,30%,0%,,200%,230%,,,https://poe2db.tw/kr/Rattling_Gibbet
+일반 몬스터,코끼리 거북이,야수,"해안선 은신처, 와카파누 섬, 지구라트 피난처",-30%,0%,75%,0%,,350%,245%,,,https://poe2db.tw/kr/Elephant_Tortoise
+일반 몬스터,억제된 거대괴수,야수,"혈족의 섬, 지구라트 피난처, 혈족 야수 우리",-30%,75%,0%,0%,,300%,210%,,,https://poe2db.tw/kr/Subdued_Behemoth
+일반 몬스터,화산 골렘,구조물,"화산 땅굴, 지구라트 피난처",75%,-30%,0%,0%,,250%,213%,화염,,https://poe2db.tw/kr/Volcanic_Golem
+일반 몬스터,가시투성이 가오리,야수,"노래하는 암굴, 지구라트 피난처",0%,0%,30%,0%,,160%,160%,번개,,https://poe2db.tw/kr/Spiked_Ray
+일반 몬스터,거대 큰턱,야수,"노래하는 암굴, 지구라트 피난처",-30%,75%,0%,0%,,250%,250%,카오스,,https://poe2db.tw/kr/Giant_Maw
+일반 몬스터,양서류 배회자,야수,"노래하는 암굴, 후미진 섬, 지구라트 피난처",0%,30%,-30%,0%,,200%,180%,,,https://poe2db.tw/kr/Amphibious_Prowler
+일반 몬스터,원시 혼백,야수,"히네코라의 눈, 지구라트 피난처",0%,75%,-30%,0%,,220%,220%,냉기,,https://poe2db.tw/kr/Primal_Spirit
+일반 몬스터,수호자 거북이,야수,"히네코라의 눈, 지구라트 피난처",-30%,75%,0%,0%,,300%,240%,,,https://poe2db.tw/kr/Guardian_Turtle
+일반 몬스터,가르강튀아 말벌,야수,"아라스타스, 음울한 낭떠러지, 지구라트 피난처",-30%,0%,0%,0%,,200%,200%,,물리 공격 피해의 125%를 생명력으로 흡수,https://poe2db.tw/kr/Gargantuan_Wasp
+일반 몬스터,멸시받은 악령,언데드,"테오폴리스의 빈민가, 지구라트 피난처",-30%,75%,0%,0%,,225%,225%,냉기,,https://poe2db.tw/kr/Scorned_Wraith
+일반 몬스터,살점 먹는 빈민가 군주,인간형,"테오폴리스의 빈민가, 지구라트 피난처",0%,0%,0%,0%,,270%,243%,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
+일반 몬스터,벌레왕,,"수로, 지구라트 피난처",-30%,30%,0%,0%,,270%,230%,물리,,https://poe2db.tw/kr/Worm-King
+일반 몬스터,살점 갈퀴,인간형,"쾌락의 굴, 지구라트 피난처",30%,0%,30%,0%,,230%,230%,"물리, 화염",,https://poe2db.tw/kr/Flesh_Scrapers
+일반 몬스터,살점 종복,인간형,"쾌락의 굴, 지구라트 피난처",0%,0%,0%,0%,,185%,185%,,,https://poe2db.tw/kr/Flesh_Servant
+일반 몬스터,부패물,악마,"후원자들의 대광장, 지구라트 피난처",-30%,30%,0%,0%,,300%,300%,,,https://poe2db.tw/kr/Putrescence
+일반 몬스터,굳은 포복자,악마,"후원자들의 대광장, 지구라트 피난처",-30%,30%,0%,0%,,140%,140%,,,https://poe2db.tw/kr/Congealed_Crawler
+일반 몬스터,우는 도살자,야수,"대 투기장, 지구라트 피난처",0%,0%,0%,0%,,115%,109%,,,https://poe2db.tw/kr/Bleating_Butcher
+일반 몬스터,우는 파쇄자,야수,"대 투기장, 지구라트 피난처",0%,0%,0%,0%,,115%,127%,,,https://poe2db.tw/kr/Bleating_Smasher
+일반 몬스터,잊혀진 메두신,악마,"영원한 판테온, 지구라트 피난처",0%,0%,0%,0%,,135%,135%,"물리, 카오스",,https://poe2db.tw/kr/Forgotten_Medusine
+일반 몬스터,기생 괴수,야수,"세실리아의 정원, 지구라트 피난처, 이단의 사원",-30%,0%,30%,0%,,250%,250%,번개,,https://poe2db.tw/kr/Parasitic_Monstrosity
+일반 몬스터,마석병 마법사,인간형,"고위 템플러의 영지, 지구라트 피난처, 병력이 주둔한 영지, 이단의 사원",30%,30%,30%,0%,,225%,225%,"화염, 냉기, 번개",,https://poe2db.tw/kr/Gemling_Mage
+일반 몬스터,마석병 부관,인간형,"몰락한 영지, 지구라트 피난처, 병력이 주둔한 영지",0%,0%,0%,0%,,225%,225%,,20%의 확률로 공격 피해를 막아냄 / 피격을 막아낼 시 피해의 10%를 받음,https://poe2db.tw/kr/Gemling_Lieutenant
+일반 몬스터,마석병 숙주,인간형,"고위 템플러의 영지, 지구라트 피난처",0%,0%,0%,0%,,38%,150%,,,https://poe2db.tw/kr/Gemling_Host
+일반 몬스터,마석병 저격수,인간형,"몰락한 영지, 고위 템플러의 영지, 지구라트 피난처, 병력이 주둔한 영지, 이단의 사원",0%,30%,0%,0%,,170%,170%,냉기,,https://poe2db.tw/kr/Gemling_Sniper
+일반 몬스터,술통 포복자,야수,"둥근 지하실, 지구라트 피난처",-30%,0%,0%,0%,,150%,150%,냉기,,https://poe2db.tw/kr/Cask_Crawler
+일반 몬스터,혐오받는 처형자,인간형,"행진의 전당, 지구라트 피난처, 황혼의 감시탑",0%,0%,0%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Execratus_Executioner
+일반 몬스터,황혼의 교단 암살자,인간형,"행진의 전당, 고귀한 테라스, 구원자의 광장, 지구라트 피난처, 황혼의 감시탑",0%,0%,0%,0%,,115%,127%,,,https://poe2db.tw/kr/Twilight_Order_Assassin
+일반 몬스터,황혼 교조주의자,인간형,"고귀한 테라스, 지구라트 피난처",0%,0%,30%,0%,,250%,250%,물리,,https://poe2db.tw/kr/Twilight_Dogmatist
+일반 몬스터,마라케스 지정사수,인간형,"아살라의 꿈, 지구라트 피난처",0%,0%,0%,0%,,135%,135%,물리,,https://poe2db.tw/kr/Maraketh_Marksman
+일반 몬스터,마라케스 암살자,인간형,지구라트 피난처,0%,0%,0%,0%,,135%,135%,,,https://poe2db.tw/kr/Maraketh_Assassin
+일반 몬스터,무광의 헌신자,악마,지구라트 피난처,0%,0%,0%,0%,,250%,250%,냉기,,https://poe2db.tw/kr/Sightless_Devotee
+일반 몬스터,가련한 지지자,악마,지구라트 피난처,0%,0%,0%,0%,,200%,200%,냉기,,https://poe2db.tw/kr/Wretched_Adherent
+일반 몬스터,신앙에 미친 수호자,악마,지구라트 피난처,0%,0%,0%,0%,,185%,185%,냉기,,https://poe2db.tw/kr/Faith-crazed_Guardian
+일반 몬스터,불길한 거상,악마,"도리아니의 꿈, 지구라트 피난처",0%,0%,0%,0%,,325%,325%,,,https://poe2db.tw/kr/Foreboding_Colossus
+일반 몬스터,유토피아의 어미,악마,"오리아나의 꿈, 지구라트 피난처",0%,0%,0%,0%,,225%,225%,"물리, 화염",,https://poe2db.tw/kr/Mother_of_Utopia
+일반 몬스터,순교자의 자비,악마,"오리아나의 꿈, 지구라트 피난처",0%,0%,0%,0%,,165%,165%,"물리, 번개",,https://poe2db.tw/kr/Martyr_of_Mercy
+일반 몬스터,종양투성이 채찍질하는 자,악마,"악몽의 연결부, 지구라트 피난처",0%,0%,0%,0%,,140%,140%,,,https://poe2db.tw/kr/Tumourous_Lasher
