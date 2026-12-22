@@ -27,7 +27,7 @@
 
 ## 스킬 젬
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 젬&nbsp;수 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 젬&nbsp;수 |
 |---|---|
 | [비술](%EB%AC%B8%EC%84%9C/%EC%8A%A4%ED%82%AC_%EC%A0%AC/%EB%B9%84%EC%88%A0.md) | 25 |
 | [활](%EB%AC%B8%EC%84%9C/%EC%8A%A4%ED%82%AC_%EC%A0%AC/%ED%99%9C.md) | 24 |
@@ -49,7 +49,7 @@
 
 ## 보조 젬
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;젬&nbsp;수&nbsp; |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 젬&nbsp;수 |
 |---|---|
 | [도끼](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%A1%B0_%EC%A0%AC/%EB%8F%84%EB%81%BC.md) | 6 |
 | [철퇴](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%A1%B0_%EC%A0%AC/%EC%B2%A0%ED%87%B4.md) | 128 |
@@ -75,7 +75,7 @@
 
 ### 한손 무기
 
-| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
+| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Claws/Basetypes/Claw13.webp" height="48" loading="lazy" alt=""> | [클로](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%81%B4%EB%A1%9C.md) | 13 | 0 | 54 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05.webp" height="48" loading="lazy" alt=""> | [단검](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8B%A8%EA%B2%80.md) | 24 | 4 | 80 |
@@ -89,7 +89,7 @@
 
 ### 양손 무기
 
-| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
+| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow07.webp" height="48" loading="lazy" alt=""> | [활](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%99%9C.md) | 37 | 13 | 76 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff02.webp" height="48" loading="lazy" alt=""> | [지팡이](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%A7%80%ED%8C%A1%EC%9D%B4.md) | 19 | 13 | 85 |
@@ -103,7 +103,7 @@
 
 ### 보조 장비
 
-| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
+| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverVisceral.webp" height="48" loading="lazy" alt=""> | [화살통](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%ED%99%94%EC%82%B4%ED%86%B5.md) | 11 | 10 | 42 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower10.webp" height="48" loading="lazy" alt=""> | [거대 방패](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EA%B1%B0%EB%8C%80_%EB%B0%A9%ED%8C%A8.md) | 60 | 10 | 51 |
@@ -114,7 +114,7 @@
 
 ### 방어구
 
-| 그&#8288;림 | &nbsp;&nbsp;분&#8288;류&nbsp;&nbsp; | 기&#8288;본&nbsp;장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션&nbsp;종&#8288;류 |
+| 그&#8288;림 | &nbsp;분&#8288;류&nbsp; | 기&#8288;본&nbsp;장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션&nbsp;종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr07.webp" height="48" loading="lazy" alt=""> | [투구](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%ED%88%AC%EA%B5%AC.md) | 262 | 56 | 106 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr10.webp" height="48" loading="lazy" alt=""> | [갑옷](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EA%B0%91%EC%98%B7.md) | 371 | 79 | 113 |
@@ -123,7 +123,7 @@
 
 ### 장신구
 
-| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션&nbsp;종&#8288;류 |
+| 그&#8288;림 | &nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션&nbsp;종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/BloodstoneAmulet.webp" height="48" loading="lazy" alt=""> | [목걸이](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%EB%AA%A9%EA%B1%B8%EC%9D%B4.md) | 26 | 33 | 102 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Tul.webp" height="48" loading="lazy" alt=""> | [반지](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%EB%B0%98%EC%A7%80.md) | 29 | 43 | 114 |
@@ -131,7 +131,7 @@
 
 ### 플라스크·주얼·유물
 
-| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션&nbsp;종&#8288;류 |
+| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션&nbsp;종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Basetypes/FlaskLife09.webp" height="48" loading="lazy" alt=""> | [생명력 플라스크](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%83%9D%EB%AA%85%EB%A0%A5_%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC.md) | 9 | 3 | 12 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Basetypes/FlaskMana09.webp" height="48" loading="lazy" alt=""> | [마나 플라스크](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EB%A7%88%EB%82%98_%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC.md) | 10 | 4 | 12 |
@@ -141,7 +141,7 @@
 
 ### 엔드게임
 
-| 그&#8288;림 | &nbsp;&nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
+| 그&#8288;림 | &nbsp;&nbsp;&nbsp;분&#8288;류&nbsp;&nbsp;&nbsp; | 기&#8288;본 장&#8288;비 | 고&#8288;유 아&#8288;이&#8288;템 | 옵&#8288;션 종&#8288;류 |
 |---|---|---|---|---|
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap1.webp" height="48" loading="lazy" alt=""> | [경로석](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EA%B2%BD%EB%A1%9C%EC%84%9D.md) | 16 | 0 | 97 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach.webp" height="48" loading="lazy" alt=""> | [서판](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EC%84%9C%ED%8C%90.md) | 8 | 9 | 86 |
@@ -163,7 +163,7 @@
 
 ## 읽을 때 주의할 점
 
-- **티어**와 **물리 DPS**는 사이트 값이 아니라 계산값입니다. 티어는 같은 효과 중 필요 아이템 레벨이 가장 높은 것이 1티어입니다. 물리 DPS는 평균 물리 피해에 초당 공격 횟수를 곱한 값입니다.
+- **티어**와 **DPS**(물리)는 사이트 값이 아니라 계산값입니다. 티어는 같은 효과 중 필요 아이템 레벨이 가장 높은 것이 1티어입니다. 물리 DPS는 평균 물리 피해에 초당 공격 횟수를 곱한 값입니다.
 - 사이트에서 번역되지 않은 일부 옵션은 영어 그대로입니다. 게임 내부용 영어 수치는 제외했습니다.
 - 그림은 이 첫 화면과 `문서` 폴더에서만 보이며, PoE2DB 서버의 원본을 불러와 표시합니다. 인터넷 연결이 필요하고, 원본 주소가 바뀌면 보이지 않을 수 있습니다. 그림의 저작권은 Grinding Gear Games에 있어 파일은 저장소에 넣지 않았습니다.
 - 아직 없는 자료: 전직, 패시브, 퀘스트, 엔드게임 상세.
