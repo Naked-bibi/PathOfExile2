@@ -2907,196 +2907,501 @@
 시간의 자로크,22,Time Trap Explode 외 1개,주문,물리 70.2–85.8,,,https://poe2db.tw/kr/Zarokh%2C_the_Temporal
 시간의 자로크,22,Portal Ball Lightning Single,주문 · 투사체,물리 70.2–85.8,,,https://poe2db.tw/kr/Zarokh%2C_the_Temporal
 시간의 자로크,22,Chains Lightning,주문 · 투사체,물리 15.6–19.1,16초,,https://poe2db.tw/kr/Zarokh%2C_the_Temporal
-호저 게,65,Burst,공격 · 투사체,83.3–125,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Porcupine_Crab
-호저 게,65,Shrapnel Audio,공격 · 투사체,23.8–35.6,,물리 피해의 40%를 화염 피해로 전환 / 모든 대상 관통,https://poe2db.tw/kr/Porcupine_Crab
-호저 게,65,Shrapnel,공격 · 투사체,23.8–35.6,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Porcupine_Crab
-진흙 복제,68,Golem Slam,공격,370–554,4초,,https://poe2db.tw/kr/Mud_Simulacrum
-진흙 복제,68,Melee,공격,308–462,,,https://poe2db.tw/kr/Mud_Simulacrum
-곰팡이 늑대,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Fungal_Wolf
-서리 악령,65,Graveyard Spooky Ghost Explode,주문,냉기 489–733,5초,동결 축적 100% 증가,https://poe2db.tw/kr/Frost_Wraith
-서리 악령,65,Spooky Wraith Projectile Explosion Cold,주문,냉기 196–293,,,https://poe2db.tw/kr/Frost_Wraith
-서리 악령,65,Spooky Wraith Projectile Cold,주문 · 투사체,,,~ 냉기 피해,https://poe2db.tw/kr/Frost_Wraith
-참회의 운반자,65,Burdened Wretch Slam Unique,공격,"918–1,377",,근접 타격 범위 +4미터,https://poe2db.tw/kr/Bearer_of_Penitence
-참회의 운반자,65,Slam 외 7개,공격,612–918,,,https://poe2db.tw/kr/Bearer_of_Penitence
-죽음의 기사,14,Slam,공격,82–152,8초,공격 속도 20% 감폭,https://poe2db.tw/kr/Death_Knight
-죽음의 기사,14,Melee,공격,41–76,,,https://poe2db.tw/kr/Death_Knight
-수척한 기사,65,Skeletal Reaper Emerge Reap,공격,442–663,,출혈 유발,https://poe2db.tw/kr/Knight-Gaunt
-수척한 기사,65,Melee,공격,340–510,,,https://poe2db.tw/kr/Knight-Gaunt
-뼈 추적자,65,Tomb Stalker Leap Slam,공격 · 범위,459–688,8초,공중으로 도약 후 착지하면서 무기로 적들에게 피해를 주고 밀어냅니다. 착지 지점의 적은 / 바깥으로 밀려납니다.,https://poe2db.tw/kr/Bone_Stalker
-뼈 추적자,65,Tomb Stalker Cone Slam,공격,306–458,6초,근접 타격 범위 +2미터,https://poe2db.tw/kr/Bone_Stalker
-뼈 추적자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Bone_Stalker
-일군 숲,68,Melee,공격,287–431,,,https://poe2db.tw/kr/Cultivated_Grove
-덩굴 배회자,65,Melee 외 1개,공격,262–392,,,https://poe2db.tw/kr/Tendril_Prowler
-덩굴 파수꾼,65,Ossuary Witch Remote Hand Slam,공격 · 범위,360–542,6초,,https://poe2db.tw/kr/Tendril_Sentinel
-덩굴 파수꾼,65,Ossuary Witch Lance,공격,318–478,,40%의 확률로 출혈 유발,https://poe2db.tw/kr/Tendril_Sentinel
-덩굴 파수꾼,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Tendril_Sentinel
+고기 썰이 하라노,53,Melee,공격,230–345,,,https://poe2db.tw/kr/Harano%2C_the_Meat_Carver
+고기 썰이 하라노,53,Karui Blood Fever Butcher Leap,공격 · 돌진,230–345,6.75초,,https://poe2db.tw/kr/Harano%2C_the_Meat_Carver
+고기 썰이 하라노,53,Blood Fever Butcher Slam Impact,공격,230–345,5.5초,33%의 확률로 출혈 유발,https://poe2db.tw/kr/Harano%2C_the_Meat_Carver
+고기 썰이 하라노,53,Blood Fever Butcher Leap Slam Impact,공격,196–293,,명중 시 준 피해의 200%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Harano%2C_the_Meat_Carver
+고기 썰이 하라노,53,Bloodfever Karui Fast,주문 · 범위,,,1초마다 197.9의 물리 피해를 줌,https://poe2db.tw/kr/Harano%2C_the_Meat_Carver
+대장간의 손 코즈틱,68,Melee,공격,336–504,,,https://poe2db.tw/kr/Coztic%2C_the_Forgehand
+대장간의 손 코즈틱,68,4,공격,336–504,,효과 범위 70% 증폭,https://poe2db.tw/kr/Coztic%2C_the_Forgehand
+대장간의 손 코즈틱,68,3,공격,269–403,,효과 범위 35% 증폭,https://poe2db.tw/kr/Coztic%2C_the_Forgehand
+대장간의 손 코즈틱,68,2,공격,202–302,,효과 범위 15% 증폭,https://poe2db.tw/kr/Coztic%2C_the_Forgehand
+대장간의 손 코즈틱,68,1,공격,168–252,,,https://poe2db.tw/kr/Coztic%2C_the_Forgehand
+더럽혀진 사막 켈라리,68,Explosive Teleport Sand Djinn,주문 · 범위,"물리 4,214–6,321",5초,"켈라리에게 명령하여 목표 지점에 주문 피해를 주는 돌풍을 일으키고, 짧은 시간 동안 유지되는 분신을 남깁니다. 이 스킬은 여러 개의 충전을 저장할 수 있으며, 전에 사용했을 때 생긴 분신이 살아 있는 동안 다시 사용하면 분신이 폭발하며 더 많은 피해를 줍니다. / 폭발 반경 2.5미터 / 이전에 이 스킬을 연속으로 사용한 횟수 1회당 피해 50%씩, 최대 300%까지 증폭",https://poe2db.tw/kr/Kelari%2C_the_Tainted_Sands
+더럽혀진 사막 켈라리,68,Hand Slam Sand Djinn,주문 · 범위,"물리 4,122–6,182",12초,"집중을 유지하며 켈라리에게 함께 집중 유지하라고 명령하여, 목표 지점 위에 걸려 있는 칼날을 생성합니다. 집중 유지를 오래 할수록 켈라리가 칼날을 많이 생성합니다. 집중을 중단하면 켈라리의 칼날이 바닥에 내리꽂히며 주문 피해를 주는 충격파를 생성합니다. / 기절 축적 100% 증폭 / 충격파 길이 3.5미터 / 명중 시 추가 치명타 약화 4 유발 / 단계 하나당 효과 범위 25% 증폭 / 단계마다 명중 피해 125% 증폭 / 최대 4단계",https://poe2db.tw/kr/Kelari%2C_the_Tainted_Sands
+더럽혀진 사막 켈라리,68,Knife Throw Sand Djinn,주문 · 투사체,"물리 1,202–1,802",5초,켈라리에게 명령하여 목표 지점에 칼을 마구 던집니다. 칼은 바닥을 파고들었다가 잠시 후 공중으로 분출되며 주문 피해를 줍니다. / 모든 대상 관통 / 투사체 분할 불가 / 3미터 반경 내에 분출하는 칼날 생성 / 분출하는 칼날 12개 생성,https://poe2db.tw/kr/Kelari%2C_the_Tainted_Sands
+모래 어미 아샤르,22,Stab Tail Slam,공격,220–329,8초,명중이 중독 유발,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Tail Swipe,공격,166–248,8초,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Tail Slam,공격,166–248,30초,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Upright Dive 외 1개,공격,149–223,,,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Melee Unique,공격,83–124,,,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Poison Spray,공격 · 투사체,62.2–93,,명중이 중독 유발,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Poison Ground,주문 · 범위,,,1초마다 48.2의 카오스 피해를 줌,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래 어미 아샤르,22,Gas Trap,주문 · 범위,,,1초마다 72.2의 카오스 피해를 줌,https://poe2db.tw/kr/Ashar%2C_the_Sand_Mother
+모래의 용사 에리던,68,Headbutt,공격,378–567,6초,기절 축적 50% 증폭,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+모래의 용사 에리던,68,Melee 외 1개,공격,280–420,,,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+모래의 용사 에리던,68,Pitbull,공격 · 돌진,280–420,8초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 적을 밀어냄,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+모래의 용사 에리던,68,Lunge Slam,공격,280–420,8초,,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+모래의 용사 에리던,68,Combo Attack,공격,182–273,6초,,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+모래의 용사 에리던,68,Toss,공격,126–189,6초,명중하는 대상에게 66%의 확률로 실명 유발,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+모래의 용사 에리던,68,Dash Damage,공격,42–63,,,https://poe2db.tw/kr/Eridon%2C_Champion_of_Sand
+불타는 검 루잔,68,Flame Slice Fire Djinn,공격 · 범위,"1,174–1,764",4초,피해를 주는 스킬을 사용하면 루잔이 나타나 대상 근처에 있는 적들을 열광적으로 타격하여 노출을 유발합니다. / 물리 피해의 60%를 화염 피해로 전환 / 명중 시 노출 유발,https://poe2db.tw/kr/Ruzhan%2C_the_Blazing_Sword
+불타는 검 루잔,68,Meteor Fire Djinn,주문 · 범위,"화염 2,288–3,432",12초,"루잔에게 목표 지점으로 순간이동하라고 명령합니다. 목표 지점에 도착한 진은 주위 적들에게 주문 피해를 주고, 타오르는 검을 바닥에 꽂아 주문 피해를 주는 용암 파도를 일으킵니다. / 피해 반경 1.5미터",https://poe2db.tw/kr/Ruzhan%2C_the_Blazing_Sword
+불타는 검 루잔,68,Living Bomb Fire Djinn,주문 · 범위,"화염 1,766–2,648",,"루잔에게 명령하여 적에게 불길의 낙인을 찍습니다. 낙인은 잠시 후, 또는 기폭되면 폭발하여 돌풍에 휘말린 적들에게 주문 피해를 줍니다. / 기폭 시간 3초 / 화상 상태의 적에게 주는 명중 피해 50% 증폭 / 폭발 반경 2미터 / 활성화된 낙인 3개로 제한",https://poe2db.tw/kr/Ruzhan%2C_the_Blazing_Sword
+불타는 검 루잔,68,Rune Fire Djinn,주문 · 투사체,"화염 819–1,229",8초,"루잔에게 대검을 던지라고 명령하여, 대검이 떨어지는 바닥에 위해를 끼치는 룬을 퍼뜨립니다. 적이 룬을 밟으면 룬이 분출하며 주문 피해를 주는 불타는 회오리를 일으킵니다. / 모든 대상 관통 / 5미터 반경 내에 룬 생성 / 룬 21개로 제한 / 룬 8개 생성",https://poe2db.tw/kr/Ruzhan%2C_the_Blazing_Sword
+불타는 검 루잔,68,Mass Fusillade Fire Djinn,주문 · 투사체,화염 618–926,7초,루잔에게 명령하여 타오르는 불씨의 포화를 두 개 생성하여 전방으로 발사합니다. 불씨는 충돌 시 폭발하며 주문 피해를 줍니다. / 투사체 20개 발사 / 이동 불가 상태의 적에게 주는 피해 60% 증폭,https://poe2db.tw/kr/Ruzhan%2C_the_Blazing_Sword
+불타는 자매 이셀드,13,Geyser,공격,44–66,,,https://poe2db.tw/kr/Yseld%2C_the_Burning_Sister
+불타는 자매 이셀드,13,Spooky Ghost Fire Proj,주문 · 투사체,화염 84.2–126,,,https://poe2db.tw/kr/Yseld%2C_the_Burning_Sister
+불타는 자매 이셀드,13,Spooky Ghost Fire Proj,주문,화염 42.1–63.1,,,https://poe2db.tw/kr/Yseld%2C_the_Burning_Sister
+불타는 자매 이셀드,13,Dash Ground,주문 · 범위,,,1초마다 27.1의 화염 피해를 줌 / 유발하는 인화성 강도 33% 증폭,https://poe2db.tw/kr/Yseld%2C_the_Burning_Sister
+불타는 자매 이셀드,13,Geyser,주문 · 범위,,,1초마다 35.1의 화염 피해를 줌 / 유발하는 인화성 강도 33% 증폭,https://poe2db.tw/kr/Yseld%2C_the_Burning_Sister
+뼈의 용사 라다필크,68,Rare Cleave 외 1개,공격,310–467,8초,,https://poe2db.tw/kr/Radafilk%2C_Champion_of_Bone
+뼈의 용사 라다필크,68,Rare Lacerate,공격,310–467,,명중 시 출혈,https://poe2db.tw/kr/Radafilk%2C_Champion_of_Bone
+뼈의 용사 라다필크,68,Melee,공격,214–322,,,https://poe2db.tw/kr/Radafilk%2C_Champion_of_Bone
+뼈의 용사 라다필크,68,DATT Goatman Gladiator Leap Slam,공격 · 돌진,214–322,8초,,https://poe2db.tw/kr/Radafilk%2C_Champion_of_Bone
+살점 의사 파크테니,68,Melee,공격,336–504,,,https://poe2db.tw/kr/Pakteni%2C_Flesh_Surgeon
+살점 의사 파크테니,68,Incursion Doctor Blood Lightning,주문 · 투사체,번개 23.9–71.7,8초,"천천히 적 사이를 움직이는 투사체를 1개 발사합니다. 투사체 그 자체는 적을 명중하지 않지만, 주변의 적들에게 반복적으로 번개를 방출합니다. 가능하면 화염 주입을 소모하여 점점 느려지고, 이동하면서 점화 지대를 생성하고, 사라진 후에 폭발하며 범위 내에 화염 피해를 줍니다. / 0.2초마다 범위 내 적 명중 / 투사체 속도 50% 감소 / 번개가 +1.8미터 내의 적을 대상으로 지정",https://poe2db.tw/kr/Pakteni%2C_Flesh_Surgeon
+살점 의사 파크테니,68,Incursion Doctor Bounce Lightning,주문 · 투사체,번개 9.1–27.3,10초,투사체 27개 추가 발사,https://poe2db.tw/kr/Pakteni%2C_Flesh_Surgeon
+살점 포식자,68,Slam Nearby,공격,"859–1,290",9초,,https://poe2db.tw/kr/The_Eater_of_Flesh
+살점 포식자,68,Ranged Melee 1,공격,"725–1,088",9초,명중 시 출혈,https://poe2db.tw/kr/The_Eater_of_Flesh
+살점 포식자,68,Melee Boss 외 1개,공격,537–806,,,https://poe2db.tw/kr/The_Eater_of_Flesh
+살점 포식자,68,Ranged Melee 2,공격,161–242,9초,명중 시 출혈,https://poe2db.tw/kr/The_Eater_of_Flesh
+살점 포식자,68,Mortar,주문 · 투사체,물리 161–241,9초,투사체 8개 추가 발사,https://poe2db.tw/kr/The_Eater_of_Flesh
+살점 포식자,68,Mortar,주문,물리 153–230,,,https://poe2db.tw/kr/The_Eater_of_Flesh
+상처받은 자 카시우스,68,Melee,공격,233,,,https://poe2db.tw/kr/Cassius%2C_the_Wounded
+서리 발톱 울방,68,Melee 외 1개,공격,410–615,,,https://poe2db.tw/kr/Ulvang%2C_the_Frost_Claw
+아귀야수 자일로조마,68,Groundslam,공격,"1,165–1,748",10초,,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Leap Impact,공격,"769–1,153",,명중 시 힘줄 절단,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Melee Unique,공격,466–699,,,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wind Blast,공격,233–350,,명중하는 대상에게 실명 유발 / 기절 축적 300% 증폭,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Fireball Impact Ground 외 1개,주문,"화염 765–1,148",,,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Lightning Orb Explosion,주문,"번개 569–1,057",,20%의 확률로 적을 감전,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Chaos Spray Impact,주문,물리 306–459,,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Lightning Breath,주문,번개 120–359,,,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Lightning Breath,주문 · 투사체,번개 108–323,20초,감전 확률 200% 증폭 / 모든 대상 관통,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Frozen Halfpipe,주문,냉기 115–172,,명중 시 동결 유발 / 적에게 적용되는 동결 지속시간 50% 증가,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Lightning Orb Arc,주문,번개 47.8–144,,200%의 확률로 적을 감전,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Fire Spray,주문,화염 76.5–115,15초,점화 강도 300% 증폭,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Frost Breath Impact,주문,냉기 37.5–56.2,,유발하는 냉각의 강도 200% 증폭,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Chaos Spray,주문 · 투사체,카오스 14.6–21.8,20초,,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Wetlands Boss Fireball,주문 · 투사체,화염 14.6–21.8,15초,,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Poison Spray,주문 · 범위,,,1초마다 212.6의 카오스 피해를 줌,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Fire Spray,주문 · 범위,,,1초마다 57.1의 화염 피해를 줌,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+아귀야수 자일로조마,68,Dragon Breath,주문,,,1초마다 451.7의 화염 피해를 줌,https://poe2db.tw/kr/Xilozoma%2C_the_Maw-Beast
+애도하는 아내 이사벨,68,Slam,공격,"1,119–1,677",,,https://poe2db.tw/kr/Isabel%2C_Mourning_Wife
+애도하는 아내 이사벨,68,Damage 2,주문,물리 230–344,,물리 피해의 40%를 냉기 피해로 전환,https://poe2db.tw/kr/Isabel%2C_Mourning_Wife
+애도하는 아내 이사벨,68,Cold Ground Degen,주문 · 범위,,,1초마다 212.6의 냉기 피해를 줌,https://poe2db.tw/kr/Isabel%2C_Mourning_Wife
+야수 노예 상인 라시다,68,Bone Cultist Whip,공격,653–978,6초,근접 타격 범위 +3미터,https://poe2db.tw/kr/Rashida%2C_the_Beast_Slaver
+야수 노예 상인 라시다,68,Melee,공격,373–559,,,https://poe2db.tw/kr/Rashida%2C_the_Beast_Slaver
+야수 노예 상인 라시다,68,Bone Cultist Whip Rashida,공격,373–559,,공격 속도 7% 감폭 / 근접 타격 범위 +3미터,https://poe2db.tw/kr/Rashida%2C_the_Beast_Slaver
+여명 예술가 아나톨리아,57,Melee,공격,171–256,,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Tri Slam,주문,번개 112–335,,1초마다 62.1의 화염 피해를 줌,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Tri Element Projectile,주문 · 투사체,번개 84.7–254,6초,투사체 4개 추가 발사,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Basic Projectile Lightning,주문 · 투사체,번개 84.7–254,2초,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Trigger Projectile Cold,주문 · 투사체,냉기 136–203,,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Trigger Projectile Fire,주문 · 투사체,화염 136–203,,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Basic Projectile Cold,주문 · 투사체,냉기 136–203,2초,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Basic Projectile Fire,주문 · 투사체,화염 136–203,2초,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Tri Slam First Cascade,주문,화염 136–203,,1초마다 47.1의 화염 피해를 줌,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Tri Slam Second Cascade,주문,냉기 136–203,,1초마다 47.1의 화염 피해를 줌,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Lightning Proj Explode,주문,번개 42.3–127,,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Fire Proj Explode,주문,화염 67.8–102,,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+여명 예술가 아나톨리아,57,Cold Proj Explode,주문,냉기 67.8–102,,,https://poe2db.tw/kr/Anatolia%2C_the_Dawn_Artist
+오욕당한 수녀 콘스탄스,68,Slums Nun Basic,주문 · 투사체,화염 191–287,,,https://poe2db.tw/kr/Constance%2C_Disgraced_Nun
+우는 아이 토크콜,68,Bitter Guy Child Damage,주문,물리 172–258,,,https://poe2db.tw/kr/Torcall%2C_Sobbing_Child
+우는 아이 토크콜,68,Bitter Guy Cold Ground Degen,주문 · 범위,,,1초마다 212.6의 냉기 피해를 줌,https://poe2db.tw/kr/Torcall%2C_Sobbing_Child
+유폐된 광분,68,Melee Unique,공격,397–596,,,https://poe2db.tw/kr/The_Immured_Fury
+유폐된 광분,68,Beam Slam Sanctified,주문,"화염 765–1,148",,인화성 강도 100% 증가,https://poe2db.tw/kr/The_Immured_Fury
+유폐된 광분,68,Fire Slam Sanctified,주문,화염 536–804,18초,인화성 강도 100% 증가,https://poe2db.tw/kr/The_Immured_Fury
+유폐된 광분,68,Divine Proj Impact Sanctified,주문,화염 306–459,,인화성 강도 50% 증가,https://poe2db.tw/kr/The_Immured_Fury
+유폐된 광분,68,Fire Beam Sanctified,주문 · 범위,,,1초마다 526.1의 화염 피해를 줌,https://poe2db.tw/kr/The_Immured_Fury
+잽싼머리,68,Fissure Slam,공격,"1,208–1,814",,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Leap Slam Damage,공격,"752–1,128",,주는 피해 30% 감폭 / 물리 피해의 30%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Melee Fire,공격,537–806,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Fissure DMG,공격,537–806,,물리 피해의 80%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Melee,공격,537–806,,물리 피해의 30%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Melee 2,공격,537–806,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Siphon Proj AOE,주문,물리 337–505,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Volcano,주문 · 투사체,화염 245–367,,투사체가 무작위 방향으로 발사됨 / 물리 피해의 80%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Siphon Proj,주문 · 투사체,물리 153–230,,투사체 7개 추가 발사 / 물리 피해의 70%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Siphon Proj Slow,주문 · 투사체,물리 153–230,,물리 피해의 70%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+잽싼머리,68,Spray,주문 · 투사체,물리 53.6–80.3,,주는 피해 30% 감폭 / 투사체 7개 추가 발사 / 물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/The_Skittermind
+죄악의 성직자 세베리안,68,Meteor Impact,주문,"물리 765–1,148",,,https://poe2db.tw/kr/Severian%2C_Cleric_of_Sin
+죄악의 성직자 세베리안,68,Basic,주문 · 투사체,물리 191–287,,,https://poe2db.tw/kr/Severian%2C_Cleric_of_Sin
+죄악의 성직자 세베리안,68,Mortar Impact,주문,물리 191–287,,,https://poe2db.tw/kr/Severian%2C_Cleric_of_Sin
+지옥 조각가 그나이우스,68,End Rock Explode,공격,521–784,,,https://poe2db.tw/kr/Gnaeus%2C_the_Fell_Sculptor
+지옥 조각가 그나이우스,68,Strike,공격,372–560,10초,,https://poe2db.tw/kr/Gnaeus%2C_the_Fell_Sculptor
+지옥 조각가 그나이우스,68,Melee 외 4개,공격,186–280,,,https://poe2db.tw/kr/Gnaeus%2C_the_Fell_Sculptor
+진실의 손 시카리우스,68,Melee 외 2개,공격,186–280,,,https://poe2db.tw/kr/Sicarius%2C_Hand_of_Truth
+진실의 손 시카리우스,68,Teleport Attack,공격,186–280,6초,,https://poe2db.tw/kr/Sicarius%2C_Hand_of_Truth
+진실의 손 시카리우스,68,Teleport Slam,공격,186–280,18초,,https://poe2db.tw/kr/Sicarius%2C_Hand_of_Truth
+진실의 손 시카리우스,68,Barrage,공격,186–280,12초,,https://poe2db.tw/kr/Sicarius%2C_Hand_of_Truth
+진실의 손 시카리우스,68,MPA Procession Assassin Dagger Explode,공격 · 투사체,186–280,12초,투사체 7개 추가 발사,https://poe2db.tw/kr/Sicarius%2C_Hand_of_Truth
+진주의 수호자 아델리나,47,Melee,공격,117–175,,,https://poe2db.tw/kr/Adelina%2C_Guardian_of_the_Pearl
+진주의 수호자 아델리나,47,Ice Projectile,주문 · 투사체,냉기 116–174,,동결 축적 50% 증폭,https://poe2db.tw/kr/Adelina%2C_Guardian_of_the_Pearl
+진주의 수호자 아델리나,47,Screech,주문,냉기 23.2–34.8,,명중 시 20%의 확률로 동결 유발,https://poe2db.tw/kr/Adelina%2C_Guardian_of_the_Pearl
+진주의 수호자 아델리나,47,Ice Barage,,냉기 18.4–27.6,6초,명중 시 10%의 확률로 동결 유발,https://poe2db.tw/kr/Adelina%2C_Guardian_of_the_Pearl
+짓무르는 제독 코르반,68,Pirate Cannonball Ghostflame,공격 · 투사체,364–546,,투사체가 지형과 충돌 시 연쇄 / 연쇄 범위 150% 증가 / 3회 연쇄,https://poe2db.tw/kr/Admiral_Korvan%2C_the_Festering
+짓무르는 제독 코르반,68,Pirate Cannonball Impact Ghostflame,공격,364–546,,물리 피해의 50%를 화염 피해로 전환,https://poe2db.tw/kr/Admiral_Korvan%2C_the_Festering
+창백한 천사,68,Snipe Impact,공격,"2,255–3,385",,물리 피해의 66%를 번개 피해로 전환 / 감전 확률 100% 증폭,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Leap Delayed Impact,공격,"2,255–3,385",,물리 피해의 80%를 번개 피해로 전환,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Axe Slam Big,공격,"2,148–3,224",7.5초,60%의 확률로 출혈 유발,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Cleave,공격,"2,067–3,103",7.5초,,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Leap Impact,공격,"967–1,451",,,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Dash Stab,공격,"806–1,209",,물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Melee Boss 외 2개,공격,537–806,,,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Snipe,공격 · 투사체,537–806,15초,,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Axe Toss 외 1개,공격 · 투사체,537–806,,,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Axe Toss Impact,공격,537–806,,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Hellscapepale Boss Leap Lightning Nova,주문,번개 14.6–21.8,,적을 기절시킬 수 없음,https://poe2db.tw/kr/The_Pale_Angel
+창백한 천사,68,Lightning,주문 · 범위,,,감전 지대로 받는 피해 30% 증가,https://poe2db.tw/kr/The_Pale_Angel
+최후의 신기루 나비라,68,Chilled Ground Burst Water Djinn,주문 · 범위,"냉기 11,986–17,980",5초,"나비라에게 명령하여 위에 적이 서 있는 주변의 모든 얼음 지대를 파열시켜, 극한의 동결 잠재력으로 높은 주문 피해를 줍니다. / 200% 증폭된 피해를 준 것처럼 적을 냉각 / 동결 축적 200% 증폭 / 6미터 내의 얼음 지대 파열",https://poe2db.tw/kr/Navira%2C_the_Last_Mirage
+최후의 신기루 나비라,68,Bubble Water Djinn,주문 · 범위,,15초,"나비라에게 명령하여, 보호막 밖에 서 있는 적들이 가하는 피해의 일부를 흡수하는 거품 보호막을 생성합니다. 흡수되는 피해의 최대량은 최대 마나에 따라 결정됩니다. 피해를 받아 파괴된 보호막은 부서져서 얼음 지대가 됩니다. / 거품 반경 2.5미터 / 얼음 지대 지속시간 6초 / 거품 지속시간 11.77초 / 거품 밖의 적들이 주는 피해의 70% 흡수 / 플레이어 마나 최대치 100당 거품의 생명력 최대치 60",https://poe2db.tw/kr/Navira%2C_the_Last_Mirage
+최후의 신기루 나비라,68,ES Recharge Force Restart Water Djinn,주문,,12초,나비라에게 명령하여 에너지 보호막을 강화합니다. 에너지 보호막 재충전이 즉시 시작되고 일정 시간 동안 에너지 보호막 재충전 속도가 증가합니다. / 버프 지속시간 6초 / 버프 시 에너지 보호막 재충전 속도 77% 증가,https://poe2db.tw/kr/Navira%2C_the_Last_Mirage
+최후의 신기루 나비라,68,Chilled Ground Oasis Convert Water Djinn,주문 · 범위,,8초,나비라에게 명령하여 주변의 얼음 지대를 나비라의 오아시스로 바꿉니다. 나비라의 오아시스는 안에 있는 플레이어와 동료들에게 플라스크 충전을 부여하고 피해를 생명력과 마나로 회생하게 하는 신기루입니다. 범위 내의 식물은 과성장합니다. / 8미터 내의 얼음 지대 전환 / 오아시스 지속시간 15초 / 오아시스가 받는 피해의 63.84%를 생명력으로 회생 효과 부여 / 오아시스가 받는 피해의 40.3%를 마나로 회생 효과 부여 / 오아시스가 초당 플라스크 0.5 충전 제공,https://poe2db.tw/kr/Navira%2C_the_Last_Mirage
+최후의 신기루 나비라,68,Passive Triggered Mana Wave Water Djinn,주문 · 범위,,,"나비라에게 스킬을 사용하라고 명령할 때, 나비라가 회복의 파동을 내보내 파동에 닿는 플레이어와 동료들의 마나 재생을 짧은 시간 동안 증가시킵니다. / 파장 반경 2.5미터 / 버프 지속시간 4초",https://poe2db.tw/kr/Navira%2C_the_Last_Mirage
+파괴자 오그,21,Melee 외 1개,공격,63–94,,,https://poe2db.tw/kr/Og%2C_The_Mangler
+파괴자 오그,21,Bonewall Flame Charge,공격 · 돌진,63–94,12초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Og%2C_The_Mangler
+파괴자 오그,21,Bonewall Flame Charge Ground,주문 · 범위,,,1초마다 41.2의 화염 피해를 줌,https://poe2db.tw/kr/Og%2C_The_Mangler
+피의 용사 바록,68,Rare Donut Slam 외 1개,공격,560–840,,,https://poe2db.tw/kr/Barok%2C_Champion_of_Blood
+피의 용사 바록,68,Melee 외 2개,공격,280–420,,,https://poe2db.tw/kr/Barok%2C_Champion_of_Blood
+피의 용사 바록,68,Gladiator Leap Slam,공격 · 돌진,280–420,10초,,https://poe2db.tw/kr/Barok%2C_Champion_of_Blood
+허약한 고르베크,68,Storm,주문,물리 325–488,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Gorbek%2C_the_Frail
+허약한 고르베크,68,Shaman Basic Proj,주문 · 투사체,물리 230–344,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Gorbek%2C_the_Frail
+훈련 감독관 테목,68,Melee Combo 외 1개,공격,336–504,,,https://poe2db.tw/kr/Temoc%2C_Drill_Overseer
+흐느끼는 아이 케일럼,68,Bitter Guy Child Damage,주문,물리 172–258,,,https://poe2db.tw/kr/Calum%2C_Weeping_Child
+흐느끼는 아이 케일럼,68,Bitter Guy Cold Ground Degen,주문 · 범위,,,1초마다 212.6의 냉기 피해를 줌,https://poe2db.tw/kr/Calum%2C_Weeping_Child
+가련한 전율가,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Wretched_Rattler
+가련한 지지자,65,Sky Stab,공격,340–510,8초,,https://poe2db.tw/kr/Wretched_Adherent
+가련한 지지자,65,Sky Stab Forward,공격,340–510,,물리 피해의 70%를 냉기 피해로 전환,https://poe2db.tw/kr/Wretched_Adherent
+가련한 지지자,65,Melee,공격,340–510,,,https://poe2db.tw/kr/Wretched_Adherent
+가련한 지지자,65,Servent,공격,340–510,,물리 피해의 60%를 냉기 피해로 전환 / 공격 속도 8% 감폭,https://poe2db.tw/kr/Wretched_Adherent
+가련한 지지자,65,Water Form Explode,주문,냉기 69.8–105,,,https://poe2db.tw/kr/Wretched_Adherent
+가르강튀아 말벌,65,Melee 외 1개,공격,340–510,,,https://poe2db.tw/kr/Gargantuan_Wasp
+가르강튀아 유생,79,Melee,공격,259–389,,,https://poe2db.tw/kr/Gargantuan_Larva
+가르강튀아 유생,79,Huhu Grub Larvae Mortar,주문 · 투사체,물리 265–397,2.5초,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 명중이 중독 유발,https://poe2db.tw/kr/Gargantuan_Larva
 가시나무 굴착자,65,Melee 외 1개,공격,425–637,,,https://poe2db.tw/kr/Bramble_Burrower
 가시나무 굴착자,65,Root Spider Emerge,공격,425–637,,주는 피해 10% 감폭,https://poe2db.tw/kr/Bramble_Burrower
 가시나무 굴착자,65,Hunting Ground Burrower Spit,공격 · 투사체,425–637,,,https://poe2db.tw/kr/Bramble_Burrower
-철 저격수,65,Melee Combo,공격,238–357,,,https://poe2db.tw/kr/Iron_Sharpshooter
-철 저격수,65,MPA Counts Guard Spike,공격 · 투사체,202–303,7초,투사체 6개 추가 발사,https://poe2db.tw/kr/Iron_Sharpshooter
-철 저격수,65,Sniper Laser Damage,주문,카오스 140–209,,,https://poe2db.tw/kr/Iron_Sharpshooter
-광포한 개,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Rabid_Dog
-광신자 냉혈한,65,Azmeri Pict 2 H Fabrication Slam,공격,510–764,8초,근접 타격 범위 +0.4미터,https://poe2db.tw/kr/Cultist_Brute
-광신자 냉혈한,65,Melee Azmeri Big Pict Sweep,공격,332–497,,,https://poe2db.tw/kr/Cultist_Brute
-광신자 냉혈한,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Cultist_Brute
-유황 게,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Brimstone_Crab
-유황 게,65,Death Mortar,주문 · 투사체,화염 115–173,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다.,https://poe2db.tw/kr/Brimstone_Crab
-유황 게,65,Spray Mortar,주문 · 투사체,화염 115–173,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 투사체 개수 변경 불가,https://poe2db.tw/kr/Brimstone_Crab
-유황 게,65,Firehose,주문,화염 105–157,8초,적을 기절시킬 수 없음,https://poe2db.tw/kr/Brimstone_Crab
-유황 게,65,Flamethrower,주문,화염 105–157,4.75초,인화성 강도 100% 증가,https://poe2db.tw/kr/Brimstone_Crab
-무덤비명자,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Tombshrieker
-무덤비명자,65,Cave Dweller Super Projectile,주문,화염 436–654,,항상 점화 유발,https://poe2db.tw/kr/Tombshrieker
-무덤비명자,65,Cave Dweller Sonic Pulse,주문,물리 55.9–83.8,12초,,https://poe2db.tw/kr/Tombshrieker
-무덤비명자,65,Cave Dweller Super Projectile,주문,,8초,~ 화염 피해 / 관통 불가,https://poe2db.tw/kr/Tombshrieker
-변색된 갑충석,65,Medium Beetle Charged Sunder,공격,510–764,5.5초,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Tarnished_Scarab
-변색된 갑충석,65,Medium Beetle Sunder,공격,344–516,5.5초,,https://poe2db.tw/kr/Tarnished_Scarab
-변색된 갑충석,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Tarnished_Scarab
-파리둔 창병,65,Melee Combo,공격,204–306,,,https://poe2db.tw/kr/Faridun_Spearman
-파리둔 투창병,65,Melee,공격,178–268,,,https://poe2db.tw/kr/Faridun_Javelineer
-파리둔 투창병,65,Javelin Throw,공격 · 투사체,178–268,,,https://poe2db.tw/kr/Faridun_Javelineer
-파리둔 보병,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Faridun_Infantry
-사구 잠복자,65,Arm Stab 외 1개,공격,420–630,,,https://poe2db.tw/kr/Dune_Lurker
-사구 잠복자,65,Melee 외 1개,공격,280–420,,,https://poe2db.tw/kr/Dune_Lurker
-사구 잠복자,65,Shield Charge,공격 · 돌진,280–420,10초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 50% 증가,https://poe2db.tw/kr/Dune_Lurker
-사구 잠복자,65,Roll,공격,,8초,근접 타격 범위 +0.8미터,https://poe2db.tw/kr/Dune_Lurker
-날개 달린 공포,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Winged_Horror
-날개 달린 공포,65,Creature Ball Lightning,주문,번개 85.3–256,,감전 확률 20% 증가,https://poe2db.tw/kr/Winged_Horror
-날개 달린 공포,65,Creature Ball Lightning,주문,번개 8.8–26.3,8초,모든 대상 관통,https://poe2db.tw/kr/Winged_Horror
-골리앗,65,Melee 외 2개,공격,425–637,,,https://poe2db.tw/kr/Goliath
-호저 골리앗,65,Melee 외 1개,공격,238–357,,,https://poe2db.tw/kr/Porcupine_Goliath
-호저 골리앗,65,Spiker Death Spike,공격 · 투사체,238–357,,,https://poe2db.tw/kr/Porcupine_Goliath
-역병 님프,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Plague_Nymph
-파리둔 도살자,65,Dash Slam 외 1개,공격,"680–1,020",,,https://poe2db.tw/kr/Faridun_Butcher
-파리둔 도살자,65,Melee 외 2개,공격,340–510,,,https://poe2db.tw/kr/Faridun_Butcher
-파리둔 도살자,65,Sweep,공격,,5초,근접 타격 범위 +1.6미터,https://poe2db.tw/kr/Faridun_Butcher
-렉스,65,Faridun Lizard Tail Slam,공격,299–448,8초,근접 공격 시 출혈 유발,https://poe2db.tw/kr/Rhex
-렉스,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Rhex
-장갑을 두른 렉스,65,Faridun Lizard Tail Slam,공격,330–493,8초,근접 공격 시 출혈 유발,https://poe2db.tw/kr/Armoured_Rhex
-장갑을 두른 렉스,65,Melee,공격,206–308,,,https://poe2db.tw/kr/Armoured_Rhex
-버림받은 거한,65,Slam Impact 외 1개,공격,"850–1,274",,,https://poe2db.tw/kr/Forsaken_Hulk
-버림받은 거한,65,Stomp,공격,531–796,,,https://poe2db.tw/kr/Forsaken_Hulk
-버림받은 거한,65,Melee,공격,425–637,,,https://poe2db.tw/kr/Forsaken_Hulk
-버림받은 거한,65,Throw,공격 · 투사체,425–637,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다.,https://poe2db.tw/kr/Forsaken_Hulk
-잊혀진 추적자,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Forgotten_Stalker
-잊혀진 추적자,65,Fallen Stalker Flicker,공격,187–280,5초,명중하는 대상에게 33%의 확률로 실명 유발,https://poe2db.tw/kr/Forgotten_Stalker
-잊혀진 사티루스,65,Melee 외 2개,공격,195–293,,,https://poe2db.tw/kr/Forgotten_Satyr
-수축된 뱉는 자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Constricted_Spitter
-수축된 뱉는 자,65,Constrictor Corpse Mortar,공격 · 투사체,217–325,,투사체 1개 추가 발사,https://poe2db.tw/kr/Constricted_Spitter
-썩은 쥐,65,Melee 외 1개,공격,127–191,,,https://poe2db.tw/kr/Rotted_Rat
-전갈 원숭이,65,Melee Combo,공격,136–204,,,https://poe2db.tw/kr/Scorpion_Monkey
-전갈 원숭이,65,1 외 4개,주문,,,시전 속도 20% 감소,https://poe2db.tw/kr/Scorpion_Monkey
-바알 수호병,65,Grenade,공격 · 투사체,"748–1,122",2초,튕기는 유탄을 발사하여 퓨즈 지속시간이 만료되면 파괴적인 화염 폭발을 일으킵니다. / 기폭 시간 1.5초 / 물리 피해의 20%를 화염 피해로 전환 / 근접 타격 범위 +4미터 / 폭발 반경 1.8미터,https://poe2db.tw/kr/Vaal_Guard
-바알 수호병,65,Grenade Death,공격 · 투사체,"748–1,122",,튕기는 유탄을 발사하여 퓨즈 지속시간이 만료되면 파괴적인 화염 폭발을 일으킵니다. / 기폭 시간 1.5초 / 투사체 속도 60% 감소 / 물리 피해의 20%를 화염 피해로 전환 / 근접 타격 범위 +4미터 / 폭발 반경 1.8미터,https://poe2db.tw/kr/Vaal_Guard
-바알 수호병,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Vaal_Guard
-바알 수호병,65,Oil Trap,공격 · 투사체,170–255,11초,"튕기는 유탄을 발사하고, 퓨즈 지속시간이 만료되거나 적에게 충돌하면 기름을 뿌리며 폭발시켜 소량의 피해를 주고 지면과 주변의 적들을 기름으로 뒤덮습니다. 기폭 스킬 또는 점화 지대로 이렇게 만들어진 기름에 점화할 수 있습니다. / 기폭 시간 1.3초 / 근접 타격 범위 +4미터 / 기름이 적의 이동 속도를 25% 감속 / 기름이 노출을 적용하여, / 총 원소 저항을 10% 낮춤 / 피해 및 기름 뿌리기 반경 2미터 / 기름 지속시간 7초",https://poe2db.tw/kr/Vaal_Guard
-바알 수호병,65,Oil Trap Death,공격 · 투사체,170–255,,"튕기는 유탄을 발사하고, 퓨즈 지속시간이 만료되거나 적에게 충돌하면 기름을 뿌리며 폭발시켜 소량의 피해를 주고 지면과 주변의 적들을 기름으로 뒤덮습니다. 기폭 스킬 또는 점화 지대로 이렇게 만들어진 기름에 점화할 수 있습니다. / 기폭 시간 1.3초 / 투사체 속도 60% 감소 / 근접 타격 범위 +4미터 / 기름이 적의 이동 속도를 25% 감속 / 기름이 노출을 적용하여, / 총 원소 저항을 10% 낮춤 / 피해 및 기름 뿌리기 반경 2미터 / 기름 지속시간 7초",https://poe2db.tw/kr/Vaal_Guard
-납작머리 전사,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Flathead_Warrior
+가시나무 로아,65,Melee 외 1개,공격,221–331,,,https://poe2db.tw/kr/Bramble_Rhoa
+가시나무 로아,65,Table Charge,공격 · 돌진,221–331,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Bramble_Rhoa
+가시나무 유인원,65,Melee,공격,119–178,,,https://poe2db.tw/kr/Bramble_Ape
+가시아귀 공포,65,Scorpion Demon Tail Slam,공격,244–366,4.5초,물리 피해의 20%를 화염 피해로 전환,https://poe2db.tw/kr/Spinemaw_Terror
+가시아귀 공포,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Spinemaw_Terror
+가시투성이 가오리,65,Melee,공격,272–408,,,https://poe2db.tw/kr/Spiked_Ray
+가시투성이 가오리,65,Electric Sting Ray Projectile,주문 · 투사체,번개 174–524,,모든 대상 관통,https://poe2db.tw/kr/Spiked_Ray
+가죽 벗겨진 새끼 새,65,Beast Baby Bird Proj,주문 · 투사체,물리 69.8–105,,투사체 2개 추가 발사 / 명중 시 준 피해의 66%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Flayed_Fledgeling
+갈매기 때까치,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Gull_Shrike
+감염된 가오리,53,Melee,공격,115–172,,,https://poe2db.tw/kr/Infested_Manta
+감염된 가오리,53,Mantaray Beam,주문,번개 44.5–134,,,https://poe2db.tw/kr/Infested_Manta
+감염된 거북이,53,Melee,공격,115–172,,,https://poe2db.tw/kr/Infested_Turtle
+감염된 문어,53,Melee,공격,167–250,,,https://poe2db.tw/kr/Infested_Octopus
+감염된 문어,53,MPA Octopus Tongue Proj,공격 · 투사체,167–250,,,https://poe2db.tw/kr/Infested_Octopus
+감염된 문어,53,Parasite Ink Spray,주문,물리 71.2–107,,,https://poe2db.tw/kr/Infested_Octopus
+감염된 아귀,53,Melee,공격,115–172,,,https://poe2db.tw/kr/Infested_Anglerfish
 강 타니와,40,Melee Combo,공격,90–135,,,https://poe2db.tw/kr/River_Drake
 강 타니와,40,Taniwha Cloud Spray,주문,카오스 19.2–28.8,4.5초,,https://poe2db.tw/kr/River_Drake
 강 타니와,40,Taniwha Poison Ground,주문 · 범위,,,1초마다 83.2의 카오스 피해를 줌 / 효과 범위 75% 감폭,https://poe2db.tw/kr/River_Drake
-납작머리 곤봉꾼,65,Melee,공격,161–242,,,https://poe2db.tw/kr/Flathead_Clubber
-독사 군단병,65,Melee Bow,공격,238–357,,,https://poe2db.tw/kr/Viper_Legionnaire
-독사 군단병,65,Caustic Rain Of Arrows 외 1개,주문,화염 174–262,,,https://poe2db.tw/kr/Viper_Legionnaire
-독사 군단병,65,Legionaire Caustic Ground,주문 · 범위,,,1초마다 193.9의 카오스 피해를 줌,https://poe2db.tw/kr/Viper_Legionnaire
-배회하는 그늘,65,Melee Combo,공격,382–573,,,https://poe2db.tw/kr/Prowling_Shade
-배회하는 그늘,65,Ice Beam,주문,냉기 384–576,8초,동결 축적 250% 증폭,https://poe2db.tw/kr/Prowling_Shade
-태양의 사제,65,Vaal Sun Apparition Basic Proj,주문 · 투사체,화염 199–298,,,https://poe2db.tw/kr/Priest_of_the_Sun
-태양의 사제,65,Vaal Sun Apparition Laser,주문,화염 73.3–110,20초,적을 기절시킬 수 없음,https://poe2db.tw/kr/Priest_of_the_Sun
-치장된 기형물,65,Melee 3 외 1개,공격,272–408,,,https://poe2db.tw/kr/Adorned_Miscreation
-더러운 노파,65,Melee,공격,391–586,,,https://poe2db.tw/kr/Filthy_Crone
-더러운 노파,65,Chunk,주문 · 투사체,물리 192–288,,,https://poe2db.tw/kr/Filthy_Crone
-더러운 노파,65,Basic,주문 · 투사체,카오스 164–246,,,https://poe2db.tw/kr/Filthy_Crone
-더러운 노파,65,Chunklet,주문 · 투사체,물리 140–209,,투사체 2개 추가 발사,https://poe2db.tw/kr/Filthy_Crone
-곱사등 곤봉꾼,65,Melee,공격,153–229,,,https://poe2db.tw/kr/Hunchback_Clubber
-수축된 도축자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Constricted_Shambler
+강화된 맹신자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Powered_Zealot
+개미 바퀴,68,Melee,공격,84–126,,,https://poe2db.tw/kr/Ant_Roach
 개미귀신 돌격자,65,Melee,공격,340–510,,,https://poe2db.tw/kr/Antlion_Charger
 개미귀신 돌격자,65,Armadillo Demon Rolling,공격 · 돌진,340–510,6.3초,,https://poe2db.tw/kr/Antlion_Charger
 개미귀신 돌격자,65,Demon Armadillo Knockback,공격,95.2–143,,,https://poe2db.tw/kr/Antlion_Charger
-배회하는 키메랄,65,Melee 외 1개,공격,224–336,,,https://poe2db.tw/kr/Prowling_Chimeral
-거대엄니 멧돼지,65,Gore Charger Charge,공격 · 돌진,413–619,4.5초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 92% 증가,https://poe2db.tw/kr/Diretusk_Boar
-거대엄니 멧돼지,65,Melee,공격,289–433,,,https://poe2db.tw/kr/Diretusk_Boar
-창백한 봉합 추적자,65,Melee 3 외 1개,공격,272–408,,,https://poe2db.tw/kr/Pale-stitched_Stalker
-녹슨 다이나 골렘,65,Vaal Construct Golem Lightning Slam,공격,292–440,,주는 피해 39.4% 증폭 / 물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/Rusted_Dyna_Golem
-녹슨 다이나 골렘,65,Vaal Construct Golem Physical Slam,공격,254–381,6초,,https://poe2db.tw/kr/Rusted_Dyna_Golem
-녹슨 다이나 골렘,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Rusted_Dyna_Golem
-언데드 바알 검의 무희,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Undead_Vaal_Bladedancer
-군함,65,Melee,공격,297–446,,,https://poe2db.tw/kr/Man_o_War
-군함,65,Left 외 1개,공격,297–446,,~ 번개 피해 / 감전 확률 10% 증폭,https://poe2db.tw/kr/Man_o_War
-갈매기 때까치,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Gull_Shrike
-끔찍한 타액 갈매기,65,Melee,공격,136–204,,,https://poe2db.tw/kr/Vilespit_Gull
-끔찍한 타액 갈매기,65,Craw Gull Spit,주문 · 투사체,물리 185–278,,물리 피해의 25%를 화염 피해로 전환,https://poe2db.tw/kr/Vilespit_Gull
-썩어가는 폭파 전문가,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Rotting_Demolitionist
-썩어가는 폭파 전문가,65,Toss,공격 · 투사체,255–382,,,https://poe2db.tw/kr/Rotting_Demolitionist
-썩어가는 폭파 전문가,65,Toss Impact,주문,물리 297–445,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Rotting_Demolitionist
-덜컹대는 교수대,65,Melee Combo,공격,391–586,,,https://poe2db.tw/kr/Rattling_Gibbet
-코끼리 거북이,65,Stomp,공격,562–842,,,https://poe2db.tw/kr/Elephant_Tortoise
-코끼리 거북이,65,Cascade,공격,520–780,,,https://poe2db.tw/kr/Elephant_Tortoise
-코끼리 거북이,65,Melee 외 1개,공격,416–624,,,https://poe2db.tw/kr/Elephant_Tortoise
-코끼리 거북이,65,180 Right Slam,공격,,,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Elephant_Tortoise
-코끼리 거북이,65,90 Left Attack 외 7개,공격,,3.25초,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Elephant_Tortoise
-코끼리 거북이,65,45 Left Attack 외 3개,주문,,,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Elephant_Tortoise
-억제된 거대괴수,65,Goblin Beast Sunder,공격,625–936,,,https://poe2db.tw/kr/Subdued_Behemoth
-억제된 거대괴수,65,Melee,공격,357–535,,,https://poe2db.tw/kr/Subdued_Behemoth
-억제된 거대괴수,65,Tamed Goblin Beast Goblin Release,공격 · 돌진,357–535,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Subdued_Behemoth
-화산 골렘,65,EQ Large,공격,"905–1,358",,주는 피해 30% 감폭 / 물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
-화산 골렘,65,Quake Slam,공격,579–869,,주는 피해 30% 감폭 / 물리 피해의 50%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
-화산 골렘,65,Melee,공격,362–543,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
-화산 골렘,65,EQ Small,공격,362–543,,주는 피해 30% 감폭 / 물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
-화산 골렘,65,Pulse,공격,,12초,근접 타격 범위 +1.2미터,https://poe2db.tw/kr/Volcanic_Golem
-화산 골렘,65,Death Explode,주문,화염 558–838,,항상 점화 유발,https://poe2db.tw/kr/Volcanic_Golem
-화산 골렘,65,Quake Pulse,주문,화염 314–471,,,https://poe2db.tw/kr/Volcanic_Golem
-가시투성이 가오리,65,Melee,공격,272–408,,,https://poe2db.tw/kr/Spiked_Ray
-가시투성이 가오리,65,Electric Sting Ray Projectile,주문 · 투사체,번개 174–524,,모든 대상 관통,https://poe2db.tw/kr/Spiked_Ray
+거대 눈알,68,Doryani Colossus Eye Beam,공격,186–280,,,https://poe2db.tw/kr/Colossal_Eyeball
+거대 눈알,68,Doryani Colossus Eye Beam Impact,주문,물리 47.8–144,,물리 피해의 90%를 번개 피해로 획득,https://poe2db.tw/kr/Colossal_Eyeball
+거대 바퀴벌레,65,Melee Chaos,공격,119–178,,물리 피해의 40%를 카오스 피해로 전환,https://poe2db.tw/kr/Giant_Cockroach
+거대 주머니쥐,65,Melee,공격,306–459,,,https://poe2db.tw/kr/Giant_Opossum
 거대 큰턱,65,1 외 9개,공격,510–764,,,https://poe2db.tw/kr/Giant_Maw
 거대 큰턱,65,Mortar 1 외 4개,공격,425–637,8초,,https://poe2db.tw/kr/Giant_Maw
 거대 큰턱,65,Star Fish Spit Impact,주문,카오스 192–288,,,https://poe2db.tw/kr/Giant_Maw
 거대 큰턱,65,Vomit,주문 · 투사체,카오스 105–157,,,https://poe2db.tw/kr/Giant_Maw
 거대 큰턱,65,Star Fish Spit Caustic Ground,주문 · 범위,,,1초마다 242.4의 카오스 피해를 줌 / 이동 속도 15% 감소,https://poe2db.tw/kr/Giant_Maw
-양서류 배회자,65,Melee,공격,306–459,,,https://poe2db.tw/kr/Amphibious_Prowler
-원시 혼백,65,Karui Hulk Slam,공격,"748–1,122",4초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Primal_Spirit
-원시 혼백,65,Melee,공격,374–561,,,https://poe2db.tw/kr/Primal_Spirit
-수호자 거북이,65,Karui Spirit Turtle Slam,공격,"816–1,224",7초,,https://poe2db.tw/kr/Guardian_Turtle
-수호자 거북이,65,Melee Combo,공격,408–612,,,https://poe2db.tw/kr/Guardian_Turtle
-수호자 거북이,65,Fire Spray Left 외 1개,주문,,6.5초,~ 냉기 피해,https://poe2db.tw/kr/Guardian_Turtle
-가르강튀아 말벌,65,Melee 외 1개,공격,340–510,,,https://poe2db.tw/kr/Gargantuan_Wasp
-멸시받은 악령,65,Melee,공격,382–573,,,https://poe2db.tw/kr/Scorned_Wraith
-멸시받은 악령,65,Curse,주문,냉기 419–628,10초,동결 축적 200% 증폭,https://poe2db.tw/kr/Scorned_Wraith
-멸시받은 악령,65,Projectile,주문 · 투사체,냉기 209–314,,동결 축적 50% 증폭,https://poe2db.tw/kr/Scorned_Wraith
-살점 먹는 빈민가 군주,65,Slam,공격,475–712,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
-살점 먹는 빈민가 군주,65,Melee 외 1개,공격,413–619,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
-살점 먹는 빈민가 군주,65,Minor,공격,310–464,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
-벌레왕,65,Melee 외 1개,공격,391–586,,,https://poe2db.tw/kr/Worm-King
-벌레왕,65,Worms Maggot Spray Impact,주문,물리 119–178,,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Worm-King
-벌레왕,65,Worms Maggot Pool,주문 · 범위,,,1초마다 242.4의 물리 피해를 줌 / 효과 범위 60% 감폭,https://poe2db.tw/kr/Worm-King
-살점 갈퀴,65,Melee,공격,391–586,,,https://poe2db.tw/kr/Flesh_Scrapers
-살점 갈퀴,65,Tongue Caster Cross Slash Blood,주문,물리 209–314,12초,명중 시 준 피해의 67%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Flesh_Scrapers
-살점 갈퀴,65,Tongue Caster Cross Slash Lightning,주문,화염 209–314,,,https://poe2db.tw/kr/Flesh_Scrapers
-살점 갈퀴,65,Tongue Caster Proj,주문 · 투사체,화염 185–278,,,https://poe2db.tw/kr/Flesh_Scrapers
-살점 종복,65,Melee 외 1개,공격,314–471,,,https://poe2db.tw/kr/Flesh_Servant
-부패물,65,Tumour Statue Railgun,공격 · 투사체,638–955,15초,,https://poe2db.tw/kr/Putrescence
-부패물,65,Melee,공격,510–764,,,https://poe2db.tw/kr/Putrescence
+거대엄니 멧돼지,65,Gore Charger Charge,공격 · 돌진,413–619,4.5초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 92% 증가,https://poe2db.tw/kr/Diretusk_Boar
+거대엄니 멧돼지,65,Melee,공격,289–433,,,https://poe2db.tw/kr/Diretusk_Boar
+거머쥐는 그것,79,Melee Combo,공격,285–428,,,https://poe2db.tw/kr/It_That_Grasps
+걷는 골리앗,65,Titan Walker Stomp,공격,604–906,,,https://poe2db.tw/kr/Walking_Goliath
+걷는 골리앗,65,Titan Walker Slam,공격,564–846,,,https://poe2db.tw/kr/Walking_Goliath
+걷는 골리앗,65,Melee 외 1개,공격,403–604,,,https://poe2db.tw/kr/Walking_Goliath
+검댕 직공,58,Melee Spider Viper Strike,공격,183–274,,이 스킬로 유발되는 중독이 스킬 효과 지속시간 속성의 영향을 받음 / 명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/Soot_Weaver
+검댕 직공,58,Melee,공격,122–183,,,https://poe2db.tw/kr/Soot_Weaver
+검댕 직공,58,Melee Spider Web Attach,공격 · 투사체,122–183,3.5초,"마지막 대상 후방 지면에 머무는 화살을 발사하여 해당 적을 옭아맵니다. 올가미에 걸린 적은 항상 이동하는 것으로 간주되며, 올가미에서 벗어나려 하는 동안 이동 속도가 감폭됩니다. 적이 효과 범위를 벗어나면 올가미는 파괴됩니다. / 투사체 속도 10% 감소 / 적 하나당 올가미 최대 4개",https://poe2db.tw/kr/Soot_Weaver
+검은 피의 고름물집,79,Melee,공격,285–428,,,https://poe2db.tw/kr/Blackblooded_Blisterboil
+검은 피의 백치,79,Melee,공격,207–311,,,https://poe2db.tw/kr/Blackblooded_Cretin
+검은 피의 정예병,79,Beam,주문,냉기 662–992,6초,,https://poe2db.tw/kr/Blackblooded_Elite
+검은 피의 정예병,79,Snow Ball Impact,주문,냉기 265–397,,,https://poe2db.tw/kr/Blackblooded_Elite
+검은 피의 정예병,79,Beam Long,주문,냉기 127–190,,,https://poe2db.tw/kr/Blackblooded_Elite
+검은 피의 주둥이충,79,Melee,공격,298–447,,,https://poe2db.tw/kr/Blackblooded_Proboscite
+검은 피의 주둥이충,79,Abyss Collector Explode On Death,주문,물리 265–397,,,https://poe2db.tw/kr/Blackblooded_Proboscite
+검은 피의 주둥이충,79,Abyss Living Blood Ground,주문 · 범위,,,1초마다 404.3의 물리 피해를 줌,https://poe2db.tw/kr/Blackblooded_Proboscite
+검은 피의 타르거한,79,Melee,공격,571–856,,,https://poe2db.tw/kr/Blackblooded_Tarhulk
+검은 피의 타르거한,79,Abyss Hulk Ice Shatter,주문 · 투사체,냉기 423–635,15초,투사체 10개 발사,https://poe2db.tw/kr/Blackblooded_Tarhulk
+검은 피의 타르거한,79,Abyss Hulk Ice Explode,주문,냉기 265–397,,,https://poe2db.tw/kr/Blackblooded_Tarhulk
+검은껍질 철거자,68,Fire Slam,공격,388–582,12초,물리 피해의 60%를 화염 피해로 전환 / 근접 타격 범위 +2.5미터,https://poe2db.tw/kr/Blackbark_Demolisher
+검은껍질 철거자,68,Melee Fire,공격,185–277,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Blackbark_Demolisher
+검은껍질 철거자,68,Burning Nova,주문,화염 115–172,15초,1초마다 69.8의 화염 피해를 줌,https://poe2db.tw/kr/Blackbark_Demolisher
+검은피 잔류물,68,Explode,주문,물리 612–918,,,https://poe2db.tw/kr/Blackblood_Remnant
+게워낸 시체매,28,Regurgitate Impact,공격,76.7–116,,중독 확률 50% 증가,https://poe2db.tw/kr/Regurgitating_Vulture
+게워낸 시체매,28,Melee,공격,59–89,,,https://poe2db.tw/kr/Regurgitating_Vulture
+게워낸 시체매,28,Regurgitator Mortar,공격 · 투사체,59–89,2초,,https://poe2db.tw/kr/Regurgitating_Vulture
+게워낸 시체매,28,Regurg Decompose, · 범위,물리 36.7–55.1,,폭발로 시신 최대 생명력의 1% 와 동일한 기본 화염 피해를 줌,https://poe2db.tw/kr/Regurgitating_Vulture
+게워낸 시체매,28,Regurg Gas Cloud,주문 · 범위,,,1초마다 79.7의 카오스 피해를 줌,https://poe2db.tw/kr/Regurgitating_Vulture
+격노,68,Delirium Minion Leap Slam,공격 · 범위,181–272,15초,공중으로 도약 후 착지하면서 무기로 적들에게 피해를 주고 밀어냅니다. 착지 지점의 적은 / 바깥으로 밀려납니다.,https://poe2db.tw/kr/Rage
+격노,68,Melee,공격,145–218,,,https://poe2db.tw/kr/Rage
+결사단 수문관,65,Melee,공격,374–561,,,https://poe2db.tw/kr/Order_Ostiary
+결사단 수문관,65,Expedition Mega Skeleton Heavy Melee,공격,374–561,10초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Order_Ostiary
+결사단 수문관,65,Expedition Mega Skeleton Cleave,공격,374–561,8초,물리 피해의 30%를 냉기 피해로 전환,https://poe2db.tw/kr/Order_Ostiary
+고대 에조미어인,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Ancient_Ezomyte
+골리앗,65,Melee 외 2개,공격,425–637,,,https://poe2db.tw/kr/Goliath
+골육 포복자,65,Melee 외 1개,공격,195–293,,,https://poe2db.tw/kr/Boneflesh_Crawler
+골육 포복자,65,Tumour Spider Leap,공격 · 돌진,195–293,8초,,https://poe2db.tw/kr/Boneflesh_Crawler
+곰치 혈족,53,Serpent Clan Tail Whip,공격,196–292,8초,,https://poe2db.tw/kr/Moray_Clan
+곰치 혈족,53,Melee,공격,115–172,,,https://poe2db.tw/kr/Moray_Clan
+곰치 혈족,53,Serpent Clan Acid Spit,주문,물리 83.1–125,1.5초,명중이 중독 유발,https://poe2db.tw/kr/Moray_Clan
+곰팡이 늑대,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Fungal_Wolf
+곰팡이 전율가,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Fungal_Rattler
+곰팡이 좀비,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Fungal_Zombie
+곰팡이 좀비,65,Fungus Zombie Explode On Death Medium,주문,물리 589–884,,,https://poe2db.tw/kr/Fungal_Zombie
+곰팡이 좀비,65,Fungus Zombie Caustic On Death Medium,주문 · 범위,,,1초마다 218.2의 카오스 피해를 줌 / 이동 속도 15% 감소,https://poe2db.tw/kr/Fungal_Zombie
+곱사등 곤봉꾼,65,Melee,공격,153–229,,,https://poe2db.tw/kr/Hunchback_Clubber
+공물 가시,68,Bone Offering Explosion Minion,주문 · 범위,"물리 4,727–7,091",,소환수의 뼈 방패가 폭발하여 주변의 적들에게 물리 피해를 줍니다. / 명중 시 꿰뚫기 3회 유발 / 기절 축적 100% 증폭,https://poe2db.tw/kr/Offering_Spike
+과대한 유충,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Overgrown_Grub
+과대한 유충,65,Plant Worm Bouncing Fire,주문,물리 419–628,4초,명중의 화염 피해가 중독 강도에도 반영 / 물리 피해의 75%를 화염 피해로 전환 / 명중 시 50%의 확률로 중독 유발,https://poe2db.tw/kr/Overgrown_Grub
+광분,68,Phys Slam Circle Rectangle,공격,402–605,,,https://poe2db.tw/kr/Fury
+광분,68,Phys Slam Circle Big,공격,343–515,,,https://poe2db.tw/kr/Fury
+광분,68,Melee,공격,298–448,,,https://poe2db.tw/kr/Fury
+광분,68,Phys Slam Circle Small,공격,268–403,,,https://poe2db.tw/kr/Fury
+광신자 냉혈한,65,Azmeri Pict 2 H Fabrication Slam,공격,510–764,8초,근접 타격 범위 +0.4미터,https://poe2db.tw/kr/Cultist_Brute
+광신자 냉혈한,65,Melee Azmeri Big Pict Sweep,공격,332–497,,,https://poe2db.tw/kr/Cultist_Brute
+광신자 냉혈한,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Cultist_Brute
+광신자 단검춤꾼,65,Melee Combo,공격,170–255,,,https://poe2db.tw/kr/Cultist_Daggerdancer
+광신자 전사,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Cultist_Warrior
+광포한 개,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Rabid_Dog
+구덩이 사냥개,65,Headbutt,공격,298–447,6초,기절 축적 50% 증폭,https://poe2db.tw/kr/Pit_Hound
+구덩이 사냥개,65,Melee 외 1개,공격,221–331,,,https://poe2db.tw/kr/Pit_Hound
+구덩이 사냥개,65,Pitbull,공격 · 돌진,221–331,8초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 적을 밀어냄,https://poe2db.tw/kr/Pit_Hound
+구덩이 사냥개,65,Lunge Slam,공격,221–331,8초,,https://poe2db.tw/kr/Pit_Hound
+구덩이 사냥개,65,Combo Attack,공격,144–215,6초,,https://poe2db.tw/kr/Pit_Hound
+구덩이 사냥개,65,Sand Toss,공격,99.5–149,6초,명중하는 대상에게 66%의 확률로 실명 유발,https://poe2db.tw/kr/Pit_Hound
+구덩이 사냥개,65,Dash Damage,공격,33.1–49.6,,,https://poe2db.tw/kr/Pit_Hound
+구덩이의 사냥개,22,Melee,공격,20–30,,,https://poe2db.tw/kr/Hound_of_the_Pit
+구덩이의 원시세포,22,Melee,공격,26–39,,,https://poe2db.tw/kr/Primordium_of_the_Pit
+구덩이의 원시세포,22,Primordial Monster 3 Leap,공격,9.9–14.8,,,https://poe2db.tw/kr/Primordium_of_the_Pit
+구덩이의 원시세포,22,Abyss Primordial Monster Screech,주문,번개 16.5–49.4,,,https://poe2db.tw/kr/Primordium_of_the_Pit
+구덩이의 진균종,22,Abyss Pit Artillery Mortar Impact,주문,번개 21.7–65,,,https://poe2db.tw/kr/Fungoid_of_the_Pit
+구덩이의 진균종,22,Abyss Pit Artillery,주문 · 투사체,번개 13–39,,명중이 중독 유발,https://poe2db.tw/kr/Fungoid_of_the_Pit
+구덩이의 질주자,22,Melee,공격,73–109,,,https://poe2db.tw/kr/Strider_of_the_Pit
+구덩이의 질주자,22,Stride Slams 외 1개,공격,36.5–54.5,,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Strider_of_the_Pit
+구덩이의 질주자,22,Lighting,주문,번개 26–78,,,https://poe2db.tw/kr/Strider_of_the_Pit
+구불거리는 사역수,68,Melee,공격,149–224,,,https://poe2db.tw/kr/Serpentine_Familiar
+군함,65,Melee,공격,297–446,,,https://poe2db.tw/kr/Man_o_War
+군함,65,Left 외 1개,공격,297–446,,~ 번개 피해 / 감전 확률 10% 증폭,https://poe2db.tw/kr/Man_o_War
 굳은 포복자,65,Tumour Spider Leap Impact,공격,357–536,,,https://poe2db.tw/kr/Congealed_Crawler
 굳은 포복자,65,Melee,공격,238–357,,,https://poe2db.tw/kr/Congealed_Crawler
 굳은 포복자,65,Tumour Spider Leap,공격 · 돌진,238–357,8초,,https://poe2db.tw/kr/Congealed_Crawler
-우는 도살자,65,Goatman Gladiator Leap Slam,공격,213–320,,,https://poe2db.tw/kr/Bleating_Butcher
-우는 도살자,65,Melee 외 1개,공격,185–278,,,https://poe2db.tw/kr/Bleating_Butcher
-우는 도살자,65,DATT Goatman Gladiator Leap Slam,공격 · 돌진,185–278,8초,,https://poe2db.tw/kr/Bleating_Butcher
-우는 파쇄자,65,Goatman Gladiator Leap Slam,공격,248–373,,,https://poe2db.tw/kr/Bleating_Smasher
-우는 파쇄자,65,Melee,공격,216–324,,,https://poe2db.tw/kr/Bleating_Smasher
-우는 파쇄자,65,DATT Goatman Gladiator Leap Slam,공격 · 돌진,216–324,8초,,https://poe2db.tw/kr/Bleating_Smasher
-잊혀진 메두신,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Forgotten_Medusine
-잊혀진 메두신,65,Fallen Solaris Vomit Impact,주문,물리 122–183,,명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/Forgotten_Medusine
-잊혀진 메두신,65,Solaris Monster Vomit,주문 · 투사체,카오스 14.1–21.1,,,https://poe2db.tw/kr/Forgotten_Medusine
+굶주린 늑대,80,Melee,공격,267–401,,,https://poe2db.tw/kr/Hungry_Wolf
+굶주린 돌격병,68,Melee 외 1개,공격,317–476,,,https://poe2db.tw/kr/Ravenous_Brute
+굶주린 무리,68,Attack,공격 · 범위,137–255,,명중 시 방어구 1 파괴 / 명중이 중독 유발,https://poe2db.tw/kr/Ravenous_Swarm
+굶주린 소화자,68,Melee Combo,공격,205–308,,,https://poe2db.tw/kr/Ravenous_Digester
+굶주린 소화자,68,Fodder 3 Mortar Impact,주문,물리 203–304,,,https://poe2db.tw/kr/Ravenous_Digester
+굶주린 소화자,68,Pustule,주문 · 투사체,물리 14.6–21.8,10초,투사체가 무작위 방향으로 발사됨 / 투사체 4개 추가 발사,https://poe2db.tw/kr/Ravenous_Digester
+굶주린 이형,68,Melee Lightning,공격,214–322,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Ravenous_Misshapen
+굶주린 이형,68,Hellscape Flesh Fodder Arc,주문 · 범위,번개 120–359,,시전자로부터 대상 적에게 원호 형태로 번개가 뻗어 나가 주변의 다른 적들에게 연쇄됩니다. 감전된 적 명중 시 피해를 주는 파동이 방출됩니다. / 감전 확률 100% 증폭,https://poe2db.tw/kr/Ravenous_Misshapen
+굶주린 침연자,68,Melee 외 3개,공격,420–629,,,https://poe2db.tw/kr/Ravenous_Macerator
+굶주린 침연자,68,2 Combo 1,공격,420–629,8초,,https://poe2db.tw/kr/Ravenous_Macerator
+굶주린 피형성자,68,Basic Proj,주문 · 투사체,물리 218–327,,,https://poe2db.tw/kr/Ravenous_Bloodshaper
+굶주린 피형성자,68,Blood Orb Explosion,주문,물리 218–327,,,https://poe2db.tw/kr/Ravenous_Bloodshaper
+굶주린 피형성자,68,Barrage 외 3개,주문 · 투사체,물리 218–327,,명중 시 50%의 확률로 출혈 유발,https://poe2db.tw/kr/Ravenous_Bloodshaper
+굶주린 피형성자,68,5,주문 · 투사체,,,~ 물리 피해 / 명중 시 50%의 확률로 출혈 유발,https://poe2db.tw/kr/Ravenous_Bloodshaper
+굶주린 호문쿨루스,68,Hellscape Flesh Leap Impact,공격,278–419,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Ravenous_Homunculus
+굶주린 호문쿨루스,68,Melee Fire Combo 35,공격,242–364,,물리 피해의 35%를 화염 피해로 전환,https://poe2db.tw/kr/Ravenous_Homunculus
+굶주린 흉내쟁이,68,Melee 외 1개,공격,345–518,,,https://poe2db.tw/kr/Ravenous_Mimic
+굶주린 흉내쟁이,68,Cockroach Man Charge,공격 · 돌진,207–311,7초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Ravenous_Mimic
+굶주린 흉내쟁이,68,Cockroach Man Bug Release,주문,물리 306–459,8초,,https://poe2db.tw/kr/Ravenous_Mimic
+굼뜬 시체,2,Melee,공격,10–15,,,https://poe2db.tw/kr/Lumbering_Dead
+궁정 늑대인간,68,Melee,공격,196–294,,,https://poe2db.tw/kr/Court_Werewolf
+궁정 늑대인간,68,Baron Endgame Basic,공격,196–294,,50%의 확률로 출혈 유발 / 명중 시 30%의 확률로 힘줄 절단,https://poe2db.tw/kr/Court_Werewolf
+궁정 늑대인간,68,Baron Wolf Summon Death Explode,주문,냉기 612–918,,,https://poe2db.tw/kr/Court_Werewolf
+극한의 맹신자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Gelid_Zealot
+금고 잠복자,65,Melee Spider Viper Strike,공격,230–344,,이 스킬로 유발되는 중독이 스킬 효과 지속시간 속성의 영향을 받음 / 명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/Vault_Lurker
+금고 잠복자,65,Melee,공격,153–229,,,https://poe2db.tw/kr/Vault_Lurker
+금고 잠복자,65,Melee Spider Web Attach,공격 · 투사체,153–229,3.5초,"마지막 대상 후방 지면에 머무는 화살을 발사하여 해당 적을 옭아맵니다. 올가미에 걸린 적은 항상 이동하는 것으로 간주되며, 올가미에서 벗어나려 하는 동안 이동 속도가 감폭됩니다. 적이 효과 범위를 벗어나면 올가미는 파괴됩니다. / 투사체 속도 10% 감소 / 적 하나당 올가미 최대 4개",https://poe2db.tw/kr/Vault_Lurker
+기동된 무기,68,Animate Weapon Mace Slam,공격,630,6초,,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,Animate Weapon Spear Dash Stab Impact,공격,630,,,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,Talisman Rake,공격,560,3초,,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,EDA Manifest Weapon Sword Swing 1 H 외 1개,공격,420,,출혈 중인 대상 명중 시 준 물리 명중 피해의 140%와 동일한 출혈 파열,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,Dagger Corruption Stab,공격,420,4초,명중 시 준 피해의 150%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,Minion Melee,공격,350,,,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,Animate Weapon Spear Dash Stab,공격 · 돌진,350,3초,,https://poe2db.tw/kr/Animated_Weapon
+기동된 무기,68,Animate Weapon Quarterstaff Sweep,공격,315,6초,,https://poe2db.tw/kr/Animated_Weapon
 기생 괴수,65,Slam Lightning,공격,425–637,12.5초,,https://poe2db.tw/kr/Parasitic_Monstrosity
 기생 괴수,65,Spore Thrower Damage Lightning,주문,번개 109–327,,,https://poe2db.tw/kr/Parasitic_Monstrosity
 기생 괴수,65,Spore Thrower Lightning,주문 · 투사체,번개 65.5–196,,,https://poe2db.tw/kr/Parasitic_Monstrosity
+기생 선인장,65,Melee,공격,144–217,,,https://poe2db.tw/kr/Parasitic_Cacti
+기생 선인장,65,Proj Front 외 3개,공격 · 투사체,144–217,,투사체 3개 추가 발사 / 명중 시 100%의 확률로 중독 유발 / 유발하는 중독의 강도 100% 증폭,https://poe2db.tw/kr/Parasitic_Cacti
+기생 선인장,65,Spike Shots,공격,144–217,,근접 타격 범위 +4미터,https://poe2db.tw/kr/Parasitic_Cacti
+기어다니는 그것,79,Melee Combo,공격,259–389,,,https://poe2db.tw/kr/It_That_Crawls
+기형적인 거리 배회자,54,Melee,공격,149–223,,,https://poe2db.tw/kr/Malformed_Streetcrawler
+꽃 독사,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Bloom_Serpent
+꽃 독사,65,Snake Flower Man Projectile,공격 · 투사체,170–255,,명중이 중독 유발,https://poe2db.tw/kr/Bloom_Serpent
+꿈틀거리는 공포,68,Big Tumour Spider,공격,261–392,,공격 속도 20% 감소,https://poe2db.tw/kr/Writhing_Terror
+꿈틀거리는 공포,68,Big Tumour Spider Flicker,공격,261–392,10초,,https://poe2db.tw/kr/Writhing_Terror
+꿈틀거리는 공포,68,Big Tumour Spider Spit,주문,물리 91.8–138,,,https://poe2db.tw/kr/Writhing_Terror
+꿈틀거리는 공포,68,Undercroft Spider Caustic,주문 · 범위,,,1초마다 5.1의 카오스 피해를 줌,https://poe2db.tw/kr/Writhing_Terror
+끔찍한 임프,65,Urchin Sling Projectile,공격 · 투사체,110–166,,,https://poe2db.tw/kr/Vile_Imp
+끔찍한 임프,65,Melee Combo,공격,110–166,,,https://poe2db.tw/kr/Vile_Imp
+끔찍한 임프,65,Urchin Leap Geometry Attack,공격,88–133,,근접 타격 범위 +2.2미터,https://poe2db.tw/kr/Vile_Imp
+끔찍한 타액 갈매기,65,Melee,공격,136–204,,,https://poe2db.tw/kr/Vilespit_Gull
+끔찍한 타액 갈매기,65,Craw Gull Spit,주문 · 투사체,물리 185–278,,물리 피해의 25%를 화염 피해로 전환,https://poe2db.tw/kr/Vilespit_Gull
+나무인간,68,Melee 외 1개,공격,373–559,,,https://poe2db.tw/kr/Treant
+나무인간,68,Twig Monster Vine Pod,주문,물리 191–287,,명중이 중독 유발,https://poe2db.tw/kr/Treant
+나무인간 갈고리괴물,68,Melee 외 1개,공격,214–322,,,https://poe2db.tw/kr/Treant_Hookhorror
+나무인간 갈고리괴물,68,Fallen Hook Dash Ritual,공격,214–322,,명중 시 탐욕스러운 덩굴 2개 유발,https://poe2db.tw/kr/Treant_Hookhorror
+나무인간 곰팡이강탈자,68,Melee,공격,466–699,,,https://poe2db.tw/kr/Treant_Fungalreaver
+나무인간 곰팡이강탈자,68,Guy Explode,주문,물리 306–459,,,https://poe2db.tw/kr/Treant_Fungalreaver
+나무인간 곰팡이강탈자,68,Guy 4 Proj,주문,물리 168–252,,,https://poe2db.tw/kr/Treant_Fungalreaver
+나무인간 곰팡이강탈자,68,Spore Projectile Impact,주문,물리 168–252,,물리 피해의 30%를 번개 피해로 전환,https://poe2db.tw/kr/Treant_Fungalreaver
+나무인간 분할야수,68,Melee 외 1개,공격,267–400,,,https://poe2db.tw/kr/Treant_Splitbeast
+나무인간 삿것,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Treant_Foulspawn
+나무인간 삿것,68,Fungus Zombie Explode On Death Medium,주문,물리 639–959,,,https://poe2db.tw/kr/Treant_Foulspawn
+나무인간 삿것,68,Fungus Zombie Caustic On Death Medium,주문 · 범위,,,1초마다 239.1의 카오스 피해를 줌 / 이동 속도 15% 감소,https://poe2db.tw/kr/Treant_Foulspawn
+나무인간 스프리건,68,Melee 외 1개,공격,242–364,,,https://poe2db.tw/kr/Treant_Spriggan
+나무인간 스프리건,68,Twig Monster Vine Pod,주문,물리 191–287,,명중이 중독 유발,https://poe2db.tw/kr/Treant_Spriggan
+나무인간 신비학자,68,Melee 외 1개,공격,242–364,,,https://poe2db.tw/kr/Treant_Mystic
+나무인간 신비학자,68,Twig Monster Vine Pod,주문,물리 191–287,,명중이 중독 유발,https://poe2db.tw/kr/Treant_Mystic
+나무인간 현자,68,Melee 외 1개,공격,242–364,,,https://poe2db.tw/kr/Treant_Sage
+나무인간 현자,68,Vine Pod,주문,물리 191–287,,명중이 중독 유발,https://poe2db.tw/kr/Treant_Sage
+나타난 악마,68,Delirium Demon Cold Spear,공격 · 투사체,372–560,,물리 피해의 75%를 냉기 피해로 전환 / 공격 속도 72% 감폭 / 모든 대상 관통,https://poe2db.tw/kr/Manifested_Demon
+나타난 악마,68,Delirium Demon Cold Ice Ground,주문,냉기 76.5–115,,,https://poe2db.tw/kr/Manifested_Demon
+나타난 악마,68,Ice Spear Ground,주문,,,동결 축적 200% 증가,https://poe2db.tw/kr/Manifested_Demon
+낚시꾼 큰턱,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Angler_Maw
+날개 달린 공포,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Winged_Horror
+날개 달린 공포,65,Creature Ball Lightning,주문,번개 85.3–256,,감전 확률 20% 증가,https://poe2db.tw/kr/Winged_Horror
+날개 달린 공포,65,Creature Ball Lightning,주문,번개 8.8–26.3,8초,모든 대상 관통,https://poe2db.tw/kr/Winged_Horror
+날개 달린 마귀,65,Melee,공격,136–204,,,https://poe2db.tw/kr/Winged_Fiend
+날개 달린 마귀,65,Spit,주문 · 투사체,물리 185–278,,주문 피해 명중 시 25%의 확률로 중독 유발,https://poe2db.tw/kr/Winged_Fiend
+납작머리 곤봉꾼,65,Melee,공격,161–242,,,https://poe2db.tw/kr/Flathead_Clubber
+납작머리 전사,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Flathead_Warrior
+내장집 도축자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Entrailhome_Shambler
+노후한 해적,65,Oriath Pirate Cleave,공격,306–459,,명중 시 항상 출혈 유발,https://poe2db.tw/kr/Decrepit_Corsair
+노후한 해적,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Decrepit_Corsair
+녹슨 다이나 골렘,65,Vaal Construct Golem Lightning Slam,공격,292–440,,주는 피해 39.4% 증폭 / 물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/Rusted_Dyna_Golem
+녹슨 다이나 골렘,65,Vaal Construct Golem Physical Slam,공격,254–381,6초,,https://poe2db.tw/kr/Rusted_Dyna_Golem
+녹슨 다이나 골렘,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Rusted_Dyna_Golem
+녹슨 재건자,37,Attack,공격,70–106 + 번개 45.9–138,,감전 확률 15% 증폭,https://poe2db.tw/kr/Rusted_Reconstructor
+녹슨 재건자,37,Beam 외 1개,공격,70–106 + 번개 37.5–113,,감전 확률 15% 증폭,https://poe2db.tw/kr/Rusted_Reconstructor
+녹아내린 임프,65,Melee Combo,공격,212–319,,,https://poe2db.tw/kr/Molten_Imp
+녹아내린 임프,65,Magma Harpy Fire Impact,주문,화염 209–314,,인화성 강도 100% 증가,https://poe2db.tw/kr/Molten_Imp
+녹아내린 임프,65,Magma Harpy Fire Toss,주문 · 투사체,화염 69.8–105,,3회 연쇄,https://poe2db.tw/kr/Molten_Imp
+녹은 금 도축자,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Gold-Melted_Shambler
+녹은 금 뼈 덩어리,68,Melee,공격,302–453,,,https://poe2db.tw/kr/Gold-melted_Bonemass
+녹의 해골,68,Melee,공격,180–333,,,https://poe2db.tw/kr/Rust_Skeleton
+느릿느릿한 작은 뿌리,65,Scythe Cleave,공격,212–319,,,https://poe2db.tw/kr/Ambling_Rootlet
+느릿느릿한 작은 뿌리,65,Whip,공격,178–268,,,https://poe2db.tw/kr/Ambling_Rootlet
+느릿느릿한 작은 뿌리,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Ambling_Rootlet
+느릿느릿한 작은 뿌리,65,Root Cascade,주문,물리 227–340,,,https://poe2db.tw/kr/Ambling_Rootlet
+늑대인간 반려수,68,Melee,공격,196–294,,,https://poe2db.tw/kr/Werewolf_Companion
+늑대인간 반려수,68,Baron Endgame Basic,공격,196–294,,50%의 확률로 출혈 유발 / 명중 시 30%의 확률로 힘줄 절단,https://poe2db.tw/kr/Werewolf_Companion
+늑대인간 반려수,68,Baron Wolf Summon Death Explode Minion,주문,"냉기 3,061–4,591",,효과 범위 25% 증폭,https://poe2db.tw/kr/Werewolf_Companion
+늪 골렘,65,Melee,공격,306–459,,,https://poe2db.tw/kr/Swamp_Golem
+님프 말벌,68,Melee,공격,233–350,,,https://poe2db.tw/kr/Nymph_Wasp
+님프 말벌,68,Twilight Order Plague Nymph Laser,주문,물리 494–741,,,https://poe2db.tw/kr/Nymph_Wasp
+님프 말벌,68,Twilight Order Plague Nymph Rail Gun,주문 · 투사체,물리 325–488,8초,물리 피해의 60%를 번개 피해로 전환 / 모든 대상 관통,https://poe2db.tw/kr/Nymph_Wasp
+다산의 성장체,68,Eye Spawner Nova,주문,물리 612–918,4초,,https://poe2db.tw/kr/Fecund_Growth
+다이몬,68,Barrel Cast Ground Effect Burning Ground Small,주문 · 범위,,,1초마다 177.1의 화염 피해를 줌,https://poe2db.tw/kr/Daemon
+단지보행자,29,Melee,공격,78–117,,,https://poe2db.tw/kr/Urnwalker
+단지보행자,29,Summon Scarabs,주문 · 투사체,,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다.,https://poe2db.tw/kr/Urnwalker
+달리는 돌,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Skittering_Stone
+대포 초월자,68,MPA Vaal Humanoid Cannon,공격 · 투사체,261–392,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Cannon_Transcendent
+대포 초월자,68,Impact 외 1개,주문,물리 268–402,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Cannon_Transcendent
+대포 초월자,68,Napalm,주문 · 투사체,화염 249–373,,근접 타격 범위 -4미터,https://poe2db.tw/kr/Cannon_Transcendent
+대포 초월자,68,Impact,주문,화염 191–287,,,https://poe2db.tw/kr/Cannon_Transcendent
+대포 초월자,68,Mini Blob,주문 · 투사체,화염 115–172,,투사체 2개 추가 발사 / 1회 연쇄,https://poe2db.tw/kr/Cannon_Transcendent
+대포 초월자,68,Napalm,주문 · 범위,,,1초마다 129.5의 화염 피해를 줌,https://poe2db.tw/kr/Cannon_Transcendent
+대포 초월자,68,Small,주문 · 범위,,,1초마다 78.9의 화염 피해를 줌,https://poe2db.tw/kr/Cannon_Transcendent
+더러운 노파,65,Melee,공격,391–586,,,https://poe2db.tw/kr/Filthy_Crone
+더러운 노파,65,Chunk,주문 · 투사체,물리 192–288,,,https://poe2db.tw/kr/Filthy_Crone
+더러운 노파,65,Basic,주문 · 투사체,카오스 164–246,,,https://poe2db.tw/kr/Filthy_Crone
+더러운 노파,65,Chunklet,주문 · 투사체,물리 140–209,,투사체 2개 추가 발사,https://poe2db.tw/kr/Filthy_Crone
+더러운 투척자,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Filthy_Lobber
+더러운 투척자,65,Throw,공격 · 투사체,156–234,,,https://poe2db.tw/kr/Filthy_Lobber
+덜컹대는 교수대,65,Melee Combo,공격,391–586,,,https://poe2db.tw/kr/Rattling_Gibbet
+덩굴 배회자,65,Melee 외 1개,공격,262–392,,,https://poe2db.tw/kr/Tendril_Prowler
+덩굴 파수꾼,65,Ossuary Witch Remote Hand Slam,공격 · 범위,360–542,6초,,https://poe2db.tw/kr/Tendril_Sentinel
+덩굴 파수꾼,65,Ossuary Witch Lance,공격,318–478,,40%의 확률로 출혈 유발,https://poe2db.tw/kr/Tendril_Sentinel
+덩굴 파수꾼,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Tendril_Sentinel
+데직 격발벌레,68,Melee,공격,149–224,,,https://poe2db.tw/kr/Dezzic_Burstbug
+데직 격발벌레,68,Expedition Ant Honey Explode,주문,물리 111–166,,물리 피해의 20%를 카오스 피해로 전환,https://poe2db.tw/kr/Dezzic_Burstbug
+데직 격발벌레,68,Expedition Honey Ant Honey,주문 · 범위,,,이동 속도 50% 감소,https://poe2db.tw/kr/Dezzic_Burstbug
+데직 병사,68,Charge,공격,630–944,,,https://poe2db.tw/kr/Dezzic_Soldier
+데직 병사,68,Leap Impact,공격,525–786,,,https://poe2db.tw/kr/Dezzic_Soldier
+데직 병사,68,Melee,공격,420–629,,,https://poe2db.tw/kr/Dezzic_Soldier
+데직 병사,68,Charge,공격 · 돌진,84–126,14초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Dezzic_Soldier
+데직 병사,68,Pounce,주문 · 범위,,,1초마다 239.1의 물리 피해를 줌,https://poe2db.tw/kr/Dezzic_Soldier
+데직 쐐기개미,68,Melee,공격,149–224,,,https://poe2db.tw/kr/Dezzic_Nettler
+데직 포격수,68,Expedition Bane Sapling Impact Midair 외 1개,주문,물리 153–230,,물리 피해의 25%를 카오스 피해로 전환,https://poe2db.tw/kr/Dezzic_Bombardier
+데직 포격수,68,Expedition Bane Sapling,주문 · 투사체,물리 14.6–21.8,,,https://poe2db.tw/kr/Dezzic_Bombardier
+도금된 코브라,65,Puncture,공격,204–306,,"적들에게 구멍을 뚫어 출혈 디버프를 일으키며, 이는 스킬 지속시간 관련 속성 부여에 영향을 받습니다. 관통상은 활과 단검, 클로, 검으로 사용할 수 있습니다. / 유발하는 출혈의 강도 20% 증폭 / 출혈 유발",https://poe2db.tw/kr/Gilded_Cobra
+도금된 코브라,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Gilded_Cobra
+도리아니의 정예병,65,MPA Vaal Humanoid Cannon,공격 · 투사체,238–357,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Doryanis_Elite
+도리아니의 정예병,65,Impact 외 1개,주문,물리 244–366,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Doryanis_Elite
+도리아니의 정예병,65,Napalm,주문 · 투사체,화염 227–340,,근접 타격 범위 -4미터,https://poe2db.tw/kr/Doryanis_Elite
+도리아니의 정예병,65,Impact,주문,화염 174–262,,,https://poe2db.tw/kr/Doryanis_Elite
+도리아니의 정예병,65,Mini Blob,주문 · 투사체,화염 105–157,,투사체 2개 추가 발사 / 1회 연쇄,https://poe2db.tw/kr/Doryanis_Elite
+도리아니의 정예병,65,Napalm,주문 · 범위,,,1초마다 118.2의 화염 피해를 줌,https://poe2db.tw/kr/Doryanis_Elite
+도리아니의 정예병,65,Small,주문 · 범위,,,1초마다 72의 화염 피해를 줌,https://poe2db.tw/kr/Doryanis_Elite
+독사 군단병,65,Melee Bow,공격,238–357,,,https://poe2db.tw/kr/Viper_Legionnaire
+독사 군단병,65,Caustic Rain Of Arrows 외 1개,주문,화염 174–262,,,https://poe2db.tw/kr/Viper_Legionnaire
+독사 군단병,65,Legionaire Caustic Ground,주문 · 범위,,,1초마다 193.9의 카오스 피해를 줌,https://poe2db.tw/kr/Viper_Legionnaire
+독사 종복,68,Melee Chaos,공격,125–187,,물리 피해의 40%를 카오스 피해로 전환,https://poe2db.tw/kr/Viper_Servant
+독사 종복,68,Napuatzi Snake Ground Degen,주문 · 범위,,,1초마다 186의 카오스 피해를 줌 / 사망 시 100%의 확률로 이 주문 발동,https://poe2db.tw/kr/Viper_Servant
+독사 혈족,65,Tail Whip,공격,434–649,8초,,https://poe2db.tw/kr/Serpent_Clan
+독사 혈족,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Serpent_Clan
+독사 혈족,65,Acid Spit,주문,물리 122–183,1.5초,명중이 중독 유발,https://poe2db.tw/kr/Serpent_Clan
+독성 게,65,Burst Poison,공격 · 투사체,83.3–125,,명중이 중독 유발,https://poe2db.tw/kr/Venomous_Crab
+독성 게,65,Shrapnel Audio Poison 외 1개,공격 · 투사체,23.8–35.6,,명중이 중독 유발,https://poe2db.tw/kr/Venomous_Crab
+돌 파수꾼,37,Melee,공격,160–240,,,https://poe2db.tw/kr/Stone_Sentinel
+돌 파수꾼,37,Vaal Construct Sentinel Ground Slam,공격,160–240,10초,,https://poe2db.tw/kr/Stone_Sentinel
+돌 파수꾼,37,Vaal Construct Sentinel Foot Slam,공격,160–240,4초,,https://poe2db.tw/kr/Stone_Sentinel
+돌 파수꾼,37,Vaal Construct Sentinel Impact,공격,160–240,6초,,https://poe2db.tw/kr/Stone_Sentinel
+돌배후 로아,65,Melee 외 1개,공격,221–331,,,https://poe2db.tw/kr/Stoneback_Rhoa
+돌배후 로아,65,Table Charge,공격 · 돌진,221–331,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Stoneback_Rhoa
+두개골머리 혈족,65,Melee Combo,공격,119–178,,,https://poe2db.tw/kr/Skulltop_Kin
+뒤를 밟는 그것,79,Pale Elite Sky Stab,공격,"700–1,050",,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/It_That_Stalks
+뒤를 밟는 그것,79,Web 외 1개,공격,584–875,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/It_That_Stalks
+뒤를 밟는 그것,79,Melee Lightning,공격,467–700,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/It_That_Stalks
+뒤를 밟는 그것,79,Pale Elite 2 Lightning Stabs,공격,163–245,,물리 피해의 70%를 번개 피해로 전환,https://poe2db.tw/kr/It_That_Stalks
+뒤틀린 열성 신자,65,Melee 외 2개,공격,177–265,,,https://poe2db.tw/kr/Twisted_Faithful
+뒤틀린 열성 신자,65,Count Guard Spear Combo,공격,177–265,4초,,https://poe2db.tw/kr/Twisted_Faithful
+뒤틀린 열성 신자,65,Attack,공격,177–265,8초,,https://poe2db.tw/kr/Twisted_Faithful
+드루이드의 사역수,68,Melee Combo,공격,242–364,,,https://poe2db.tw/kr/Druidic_Familiar
+등딱지 도마뱀,68,Melee 외 1개,공격,280–420,,,https://poe2db.tw/kr/Scute_Lizard
+땅거미 박쥐,23,Melee,공격,42–63,,,https://poe2db.tw/kr/Vesper_Bat
+땅거미 박쥐,23,Desert Bat Zap,공격,42–63,6초,~ 번개 피해,https://poe2db.tw/kr/Vesper_Bat
+땅거미 박쥐,23,Desert Bat Zap,주문,번개 30.8–92.4,,,https://poe2db.tw/kr/Vesper_Bat
+라시다의 오세오돈,68,Cultist Beast Sunder,공격,"718–1,077",,명중 시 방어구 10000 파괴 / 명중 시 50%의 확률로 힘줄 절단,https://poe2db.tw/kr/Rashidas_Osseodon
+라시다의 오세오돈,68,Melee Combo,공격,513–769,,,https://poe2db.tw/kr/Rashidas_Osseodon
+렉스,65,Faridun Lizard Tail Slam,공격,299–448,8초,근접 공격 시 출혈 유발,https://poe2db.tw/kr/Rhex
+렉스,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Rhex
+렉토르 아우스테루스,68,Headmaster Hammer,공격,521–784,15초,,https://poe2db.tw/kr/Rector_Austerus
+렉토르 아우스테루스,68,Headmaster Book Beam,주문,화염 467–700,8초,,https://poe2db.tw/kr/Rector_Austerus
+렉토르 아우스테루스,68,Headmaster Holy Projectile,주문,화염 191–287,,투사체 2개 추가 발사,https://poe2db.tw/kr/Rector_Austerus
+로아 반려수,68,Minion Melee,공격,373–559,,,https://poe2db.tw/kr/Rhoa_Companion
+릴래그 렝의 메뚜기 조종자,68,Bug Bomb Impact,주문,물리 536–804,,,https://poe2db.tw/kr/Locustmaster_of_Lelag_Leng
+릴래그 렝의 메뚜기 조종자,68,Swarm,주문,물리 48.5–72.7,,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Locustmaster_of_Lelag_Leng
+릴래그 렝의 메뚜기 조종자,68,Bug Rend,주문 · 투사체,,,1초마다 106.3의 물리 피해를 줌 / 투사체 2개 추가 발사,https://poe2db.tw/kr/Locustmaster_of_Lelag_Leng
+릴래그 렝의 질주자,68,Melee,공격,410–615,,,https://poe2db.tw/kr/Strider_of_Lelag_Leng
+릴래그 렝의 질주자,68,Stride Slams 외 1개,공격,205–308,,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Strider_of_Lelag_Leng
+릴래그 렝의 질주자,68,Lighting,주문,번개 144–430,,,https://poe2db.tw/kr/Strider_of_Lelag_Leng
+마라케스 암살자,65,Melee Combo,공격,229–344,,,https://poe2db.tw/kr/Maraketh_Assassin
+마라케스 언데드,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Maraketh_Undead
+마라케스 언데드,65,Zombie Death Ground,주문 · 범위,,,1초마다 193.9의 카오스 피해를 줌,https://poe2db.tw/kr/Maraketh_Undead
+마라케스 전사,68,Melee Combo,공격,252–378,,,https://poe2db.tw/kr/Maraketh_Warrior
+마라케스 전사,68,Bow Attack,공격 · 투사체,252–378,,,https://poe2db.tw/kr/Maraketh_Warrior
+마라케스 지정사수,65,Tornado Shot Impact,공격,344–516,,,https://poe2db.tw/kr/Maraketh_Marksman
+마라케스 지정사수,65,Basic Shot,공격 · 투사체,229–344,,,https://poe2db.tw/kr/Maraketh_Marksman
+마라케스 지정사수,65,Tornado Shot,공격 · 투사체,229–344,8초,,https://poe2db.tw/kr/Maraketh_Marksman
+마라케스 지정사수,65,Tornado,주문 · 투사체,물리 279–419,,모든 대상 관통,https://poe2db.tw/kr/Maraketh_Marksman
+마라케스 칼날,65,Melee Combo,공격,229–344,,,https://poe2db.tw/kr/Maraketh_Blade
+마라케스 칼날,65,Whirling Blades,공격 · 돌진,183–275,5초,나선형으로 돌진하여 무기 피해를 줍니다. 단검과 클로 한손 검으로만 사용할 수 있습니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Maraketh_Blade
 마석병 마법사,65,Lightning Slam,주문,번개 220–661,8초,,https://poe2db.tw/kr/Gemling_Mage
 마석병 마법사,65,Armageddon Brand Trigger,주문,화염 174–262,,,https://poe2db.tw/kr/Gemling_Mage
 마석병 마법사,65,Frostbolt,주문 · 투사체,냉기 174–262,,투사체 2개 추가 발사,https://poe2db.tw/kr/Gemling_Mage
 마석병 마법사,65,Lieutenant Mage Fire Storm,주문,화염 122–183,,,https://poe2db.tw/kr/Gemling_Mage
 마석병 마법사,65,Elemental Weakness,주문 · 범위,,8초,잠시 후 범위 내 모든 대상에게 저주를 걸어 원소 저항을 낮춥니다. / 1.5초 지연 후 저주 적용 / 저주 반경 2.6미터 / 저주가 원소 저항 -30% 유발 / 저주 지속시간 8초,https://poe2db.tw/kr/Gemling_Mage
 마석병 마법사,65,Soul Rend,주문 · 투사체,,5초,1초마다 224.2의 카오스 피해를 줌 / 투사체 2개 추가 발사,https://poe2db.tw/kr/Gemling_Mage
+마석병 방패운반자,65,Melee,공격,289–433,,,https://poe2db.tw/kr/Gemling_Shieldbearer
+마석병 방패운반자,65,Scientist 5 Sword Burst,공격,289–433,12초,,https://poe2db.tw/kr/Gemling_Shieldbearer
+마석병 방패운반자,65,Scientist 5 Shield Burst,주문,물리 14.1–21.1,12초,물리 피해의 100%를 화염 피해로 전환,https://poe2db.tw/kr/Gemling_Shieldbearer
 마석병 부관,65,Main,공격,516–774,6초,,https://poe2db.tw/kr/Gemling_Lieutenant
 마석병 부관,65,Secondary Left 외 1개,공격,458–688,,,https://poe2db.tw/kr/Gemling_Lieutenant
 마석병 부관,65,Long,공격,458–688,6초,,https://poe2db.tw/kr/Gemling_Lieutenant
@@ -3104,16 +3409,874 @@
 마석병 부관,65,Sunder,공격,134–201,,,https://poe2db.tw/kr/Gemling_Lieutenant
 마석병 부관,65,Charge,공격 · 돌진,95.5–143,7초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 225% 증가,https://poe2db.tw/kr/Gemling_Lieutenant
 마석병 숙주,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Gemling_Host
+마석병 연금술사,65,Melee,공격,289–433,,,https://poe2db.tw/kr/Gemling_Alchemist
+마석병 연금술사,65,1 Flask Proj,주문 · 투사체,번개 113–340,,,https://poe2db.tw/kr/Gemling_Alchemist
+마석병 연금술사,65,1 Lightning Nova,주문,번개 96.9–291,,,https://poe2db.tw/kr/Gemling_Alchemist
+마석병 연금술사,65,1 Spark,주문 · 투사체,,,투사체 5개 추가 발사 / 원형으로 투사체 발사,https://poe2db.tw/kr/Gemling_Alchemist
+마석병 장창병,65,3 Ice Spear,공격 · 투사체,357–536,8초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Pikeman
+마석병 장창병,65,Melee Cold,공격,238–357,,물리 피해의 40%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Pikeman
+마석병 장창병,65,3 Dash,공격,238–357,,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Pikeman
+마석병 장창병,65,Melee Cold Combo 35,공격,238–357,,물리 피해의 35%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Pikeman
+마석병 장창병,65,3 Lightning Spear Nova,주문,냉기 332–497,,,https://poe2db.tw/kr/Gemling_Pikeman
 마석병 저격수,65,4 Snipe,공격 · 투사체,332–498,,모든 대상 관통,https://poe2db.tw/kr/Gemling_Sniper
 마석병 저격수,65,4 Ice Shot,공격 · 투사체,289–433,,물리 피해 15% 증가 / 물리 피해의 66%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Sniper
 마석병 저격수,65,4 Ice Wall,공격,289–433,,물리 피해의 66%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Sniper
 마석병 저격수,65,4 Ice Wall Shatter 외 2개,공격,246–368,,물리 피해의 66%를 냉기 피해로 전환,https://poe2db.tw/kr/Gemling_Sniper
+마석병 투사,65,Puncture,공격,298–446,,명중 시 20%의 확률로 출혈 유발,https://poe2db.tw/kr/Gemling_Militant
+마석병 투사,65,Sword Slash 외 2개,공격,238–357,,,https://poe2db.tw/kr/Gemling_Militant
+마석병 투사,65,Cleave,공격,183–275,,플레이어가 유발하는 출혈의 강도 100% 증가 / 명중 시 20%의 확률로 출혈 유발,https://poe2db.tw/kr/Gemling_Militant
+만들어진 원숭이 머리,68,Construct Fire,주문,화염 14.6–21.8,,,https://poe2db.tw/kr/Constructed_Monkey_Head
+멸시받은 악령,65,Melee,공격,382–573,,,https://poe2db.tw/kr/Scorned_Wraith
+멸시받은 악령,65,Curse,주문,냉기 419–628,10초,동결 축적 200% 증폭,https://poe2db.tw/kr/Scorned_Wraith
+멸시받은 악령,65,Projectile,주문 · 투사체,냉기 209–314,,동결 축적 50% 증폭,https://poe2db.tw/kr/Scorned_Wraith
+모래 혼백,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Sand_Spirit
+모래 혼백,65,Desert Phantasm Bolt,주문 · 투사체,물리 200–300,1.25초,,https://poe2db.tw/kr/Sand_Spirit
+모래살점 마법사,65,Red Skeleton Caster,주문 · 투사체,냉기 230–346,,,https://poe2db.tw/kr/Sandflesh_Mage
+모래살점 전사,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Sandflesh_Warrior
+모래살점 해골,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Sandflesh_Skeleton
+모래에 휩쓸린 시체,65,Melee,공격,178–331,,,https://poe2db.tw/kr/Sandscoured_Dead
+몰락한 병참 담당,46,Stalker Teleport Strike,공격,245–368,,명중 시 힘줄 절단,https://poe2db.tw/kr/Fallen_Quartermaster
+몰락한 병참 담당,46,Melee Combo,공격,98–147,,,https://poe2db.tw/kr/Fallen_Quartermaster
+몰려드는 말벌,65,Melee,공격,119–178,,,https://poe2db.tw/kr/Swarming_Wasp
+몸부림치는 복사판,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Thrashing_Facsimile
+몸부림치는 복사판,65,Tumour Statue 2 Flurry,공격,97.5–146,,,https://poe2db.tw/kr/Thrashing_Facsimile
+무광의 곰치,79,Tail Swipe Detonation,공격,560–840,,,https://poe2db.tw/kr/Lightless_Moray
+무광의 곰치,79,Melee,공격,415–622,,,https://poe2db.tw/kr/Lightless_Moray
+무광의 곰치,79,Shade Form Erupt,주문,화염 635–953,,유발하는 인화성 강도 33% 증폭,https://poe2db.tw/kr/Lightless_Moray
+무광의 곰치,79,Pale Elite Fireball,주문 · 투사체,화염 265–397,,,https://poe2db.tw/kr/Lightless_Moray
+무광의 곰치,79,Pale Elite Fireball,주문,화염 265–397,,,https://poe2db.tw/kr/Lightless_Moray
+무광의 곰치,79,Flamethrower,주문,화염 116–175,3초,인화성 강도 200% 증가,https://poe2db.tw/kr/Lightless_Moray
+무광의 독사,79,Abyss Serpent Emerge,공격,454–681,,,https://poe2db.tw/kr/Lightless_Serpent
+무광의 독사,79,Melee,공격,363–545,,,https://poe2db.tw/kr/Lightless_Serpent
+무광의 독사,79,Abyss Serpent Cold Explode,주문,화염 423–635,,,https://poe2db.tw/kr/Lightless_Serpent
+무광의 독사,79,Abyss Serpent Cold DOT,주문 · 범위,,,1초마다 291.1의 화염 피해를 줌,https://poe2db.tw/kr/Lightless_Serpent
+무광의 복수날개,79,Melee,공격,337–506,,,https://poe2db.tw/kr/Lightless_Vengewing
+무광의 복수날개,79,Abyss Carrion Wing Beam,공격,337–506 + 화염 74.1–111,,,https://poe2db.tw/kr/Lightless_Vengewing
+무광의 복수날개,79,Abyss Carrion Wing Beam Impact,주문,화염 140–210,,,https://poe2db.tw/kr/Lightless_Vengewing
+무광의 헌신자,65,Melee Combo,공격,425–637,,,https://poe2db.tw/kr/Sightless_Devotee
+무광의 헌신자,65,Ground Stab,공격,255–382,,물리 피해의 80%를 냉기 피해로 전환,https://poe2db.tw/kr/Sightless_Devotee
+무광의 헌신자,65,SGL Asalas Devoted Ice Beam,주문,냉기 34.9–52.4,10초,,https://poe2db.tw/kr/Sightless_Devotee
+무광의 흉물,79,Melee,공격,571–856,,,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Charged Mortar,주문 · 투사체,화염 397–595,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 투사체 개수 변경 불가 / 2회 연쇄,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Ball Spit Impact,주문,화염 370–556,,유발하는 인화성 강도 100% 증폭 / 점화 강도 10% 증폭,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Ball Spit Small Impact 외 1개,주문,화염 333–500,,,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Ball Spit,주문 · 투사체,화염 212–318,10초,투사체 2개 추가 발사,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Ball Spit Small,주문 · 투사체,화염 106–159,,,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Ball Spit Impact Wall,주문,,,~ 화염 피해 / 유발하는 인화성 강도 100% 증폭 / 점화 강도 10% 증폭,https://poe2db.tw/kr/Lightless_Abomination
+무광의 흉물,79,3 Flame Geyser,주문 · 범위,,,1초마다 412.4의 화염 피해를 줌,https://poe2db.tw/kr/Lightless_Abomination
+무덤비명자,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Tombshrieker
+무덤비명자,65,Cave Dweller Super Projectile,주문,화염 436–654,,항상 점화 유발,https://poe2db.tw/kr/Tombshrieker
+무덤비명자,65,Cave Dweller Sonic Pulse,주문,물리 55.9–83.8,12초,,https://poe2db.tw/kr/Tombshrieker
+무덤비명자,65,Cave Dweller Super Projectile,주문,,8초,~ 화염 피해 / 관통 불가,https://poe2db.tw/kr/Tombshrieker
+무리 늑대인간,65,Melee,공격,178–268,,,https://poe2db.tw/kr/Pack_Werewolf
+무시무시한 사이렌,65,Melee 외 1개,공격,173–260,,,https://poe2db.tw/kr/Ghastly_Siren
+미끄럼 뱉는 자,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Slitherspitter
+미끄럼 뱉는 자,65,Mortar,공격 · 투사체,187–280,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 근접 타격 범위 +5미터 / 명중 시 50%의 확률로 중독 유발,https://poe2db.tw/kr/Slitherspitter
+미끄럼 뱉는 자,65,Vomit Mortar,공격 · 투사체,187–280,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 명중 시 50%의 확률로 중독 유발,https://poe2db.tw/kr/Slitherspitter
+미끄럼 뱉는 자,65,Spray,주문,물리 41.9–62.8,4.5초,근접 타격 범위 +2미터 / 명중 시 35%의 확률로 중독 유발,https://poe2db.tw/kr/Slitherspitter
+미끄럼 뱉는 자,65,Caustic,주문 · 범위,,,1초마다 169.7의 카오스 피해를 줌,https://poe2db.tw/kr/Slitherspitter
+미즙 잽싼거미,65,Melee,공격,102–153,,,https://poe2db.tw/kr/Chyme_Skitterer
+미즙 잽싼거미,65,Parasite Water Mortar,주문 · 투사체,물리 140–209,3초,,https://poe2db.tw/kr/Chyme_Skitterer
+미즙 잽싼거미,65,Parasitic Fish Mortar Ground 외 1개,주문,,,~ 물리 피해 / 명중이 중독 유발,https://poe2db.tw/kr/Chyme_Skitterer
+바다부족 금고지기,45,Melee,공격,117–176,,,https://poe2db.tw/kr/Sea-tribe_Vaulter
+바다부족 단검소지자,45,Melee,공격,98–147,,,https://poe2db.tw/kr/Sea-tribe_Daggerbearer
+바다부족 덫사냥꾼,45,Melee,공격,108–163,,,https://poe2db.tw/kr/Sea-tribe_Trapper
+바다부족 덫사냥꾼,45,Blood Clan Trapper Bear Trap,공격 · 투사체,108–163,,모든 대상 관통,https://poe2db.tw/kr/Sea-tribe_Trapper
+바다부족 새,68,Melee 외 1개,공격,233–350,,,https://poe2db.tw/kr/Sea-tribe_Avian
+바다부족 시전자,45,Melee,공격,87–130,,,https://poe2db.tw/kr/Sea-tribe_Caster
+바다부족 시전자,45,Blood Clan Caster Wave,주문,냉기 90–135,,,https://poe2db.tw/kr/Sea-tribe_Caster
+바다부족 작살꾼,45,Melee,공격,139–208,,,https://poe2db.tw/kr/Sea-tribe_Harpooner
+바다부족 주머니소지자,45,Blood Clan Kina,공격 · 투사체,98–147,,명중이 중독 유발,https://poe2db.tw/kr/Sea-tribe_Pouchbearer
+바다부족 주민,45,Melee,공격,117–176,,,https://poe2db.tw/kr/Sea-tribe_Villager
+바다부족 창 낚시꾼,45,Melee,공격,129–194,,,https://poe2db.tw/kr/Sea-tribe_Spearfisher
+바다부패 덫사냥꾼,68,Kelp Dreg Crossbow Phys,공격,207–383,,,https://poe2db.tw/kr/Searot_Ensnarer
+바다부패 해골,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Searot_Skeleton
+바알 도끼병,44,Melee,공격,100–151,,,https://poe2db.tw/kr/Vaal_Axeman
+바알 도끼병,44,MPA Vaal Axe Thrower Axe,공격 · 투사체,100–151,8초,,https://poe2db.tw/kr/Vaal_Axeman
+바알 미라 도끼병,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Vaal_Embalmed_Axeman
+바알 미라 악한,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Vaal_Embalmed_Rogue
+바알 미라 전사,68,Melee,공격,205–308,,,https://poe2db.tw/kr/Vaal_Embalmed_Warrior
+바알 미라 창병,65,Melee,공격,206–308,,,https://poe2db.tw/kr/Vaal_Embalmed_Spearman
+바알 수호병,65,Grenade,공격 · 투사체,"748–1,122",2초,튕기는 유탄을 발사하여 퓨즈 지속시간이 만료되면 파괴적인 화염 폭발을 일으킵니다. / 기폭 시간 1.5초 / 물리 피해의 20%를 화염 피해로 전환 / 근접 타격 범위 +4미터 / 폭발 반경 1.8미터,https://poe2db.tw/kr/Vaal_Guard
+바알 수호병,65,Grenade Death,공격 · 투사체,"748–1,122",,튕기는 유탄을 발사하여 퓨즈 지속시간이 만료되면 파괴적인 화염 폭발을 일으킵니다. / 기폭 시간 1.5초 / 투사체 속도 60% 감소 / 물리 피해의 20%를 화염 피해로 전환 / 근접 타격 범위 +4미터 / 폭발 반경 1.8미터,https://poe2db.tw/kr/Vaal_Guard
+바알 수호병,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Vaal_Guard
+바알 수호병,65,Oil Trap,공격 · 투사체,170–255,11초,"튕기는 유탄을 발사하고, 퓨즈 지속시간이 만료되거나 적에게 충돌하면 기름을 뿌리며 폭발시켜 소량의 피해를 주고 지면과 주변의 적들을 기름으로 뒤덮습니다. 기폭 스킬 또는 점화 지대로 이렇게 만들어진 기름에 점화할 수 있습니다. / 기폭 시간 1.3초 / 근접 타격 범위 +4미터 / 기름이 적의 이동 속도를 25% 감속 / 기름이 노출을 적용하여, / 총 원소 저항을 10% 낮춤 / 피해 및 기름 뿌리기 반경 2미터 / 기름 지속시간 7초",https://poe2db.tw/kr/Vaal_Guard
+바알 수호병,65,Oil Trap Death,공격 · 투사체,170–255,,"튕기는 유탄을 발사하고, 퓨즈 지속시간이 만료되거나 적에게 충돌하면 기름을 뿌리며 폭발시켜 소량의 피해를 주고 지면과 주변의 적들을 기름으로 뒤덮습니다. 기폭 스킬 또는 점화 지대로 이렇게 만들어진 기름에 점화할 수 있습니다. / 기폭 시간 1.3초 / 투사체 속도 60% 감소 / 근접 타격 범위 +4미터 / 기름이 적의 이동 속도를 25% 감속 / 기름이 노출을 적용하여, / 총 원소 저항을 10% 낮춤 / 피해 및 기름 뿌리기 반경 2미터 / 기름 지속시간 7초",https://poe2db.tw/kr/Vaal_Guard
+바알 연구자,43,Melee,공격,89–133,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Cold Rune,주문,냉기 134–201,5초,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Lightning Blast,주문,번개 62.8–188,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Lightning Proj,주문 · 투사체,번개 59.7–179,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Fire Proj,주문 · 투사체,화염 88.8–133,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Cold Proj,주문 · 투사체,냉기 78.7–118,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Flamewall,주문,화염 77–116,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Blood Proj,주문 · 투사체,물리 77–116,,,https://poe2db.tw/kr/Vaal_Researcher
+바알 연구자,43,Spark,주문 · 투사체,번개 32.7–98.1,,투사체 7개 추가 발사 / 원형으로 투사체 발사,https://poe2db.tw/kr/Vaal_Researcher
+바알 집행자,43,Melee Combo,공격,137–206,,,https://poe2db.tw/kr/Vaal_Enforcer
+바알 피박자,65,Melee 외 1개,공격,197–296,,,https://poe2db.tw/kr/Vaal_Excoriator
+바알 피박자,65,Claw Roll Left 외 1개,공격,,1초,근접 타격 범위 +7미터,https://poe2db.tw/kr/Vaal_Excoriator
+바알 해골 전사,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Vaal_Skeletal_Warrior
+바알 해골 종자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Vaal_Skeletal_Squire
+바위 뜀박이,65,Leap 외 1개,공격,256–385,,,https://poe2db.tw/kr/Crag_Leaper
+바위 뜀박이,65,Melee,공격,183–275,,,https://poe2db.tw/kr/Crag_Leaper
+바위 뜀박이,65,Leap,공격 · 돌진,183–275,,,https://poe2db.tw/kr/Crag_Leaper
+바위 뜀박이,65,Left Short 외 5개,,,5.5초,이동 속도 25% 감폭,https://poe2db.tw/kr/Crag_Leaper
+바퀴결속 노파,8,Melee,공격,21–32,,,https://poe2db.tw/kr/Wheelbound_Hag
+발굴된 광란자,65,Expedition Zombie Earthquake Explosion,공격,364–546,,주는 피해 0.35820895522388% 증폭 / 물리 피해의 50%를 냉기 피해로 전환,https://poe2db.tw/kr/Unearthed_Rampager
+발굴된 광란자,65,Melee,공격,280–420,,,https://poe2db.tw/kr/Unearthed_Rampager
+발굴된 광란자,65,Expedition Zombie Earthquake,공격,,8초,주는 피해 14.55% 증폭,https://poe2db.tw/kr/Unearthed_Rampager
+발굴된 악동,65,Melee Combo,공격,122–183,,,https://poe2db.tw/kr/Unearthed_Urchin
+발굴된 악동,65,Leap Geometry Attack,공격,97.6–146,,근접 타격 범위 +2.2미터,https://poe2db.tw/kr/Unearthed_Urchin
+발굴된 좀비,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Unearthed_Zombie
+발굴된 해골 검사,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Unearthed_Skeletal_Swordsman
+발굴된 해골 궁수,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Unearthed_Skeletal_Archer
+발굴된 해골 전사,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Unearthed_Skeletal_Warrior
+발현된 감시자,68,Phantasmal Eye Beam Beast,공격,186–280 + 물리 191–287,,,https://poe2db.tw/kr/Emergent_Scrutiny
+배회하는 그늘,65,Melee Combo,공격,382–573,,,https://poe2db.tw/kr/Prowling_Shade
+배회하는 그늘,65,Ice Beam,주문,냉기 384–576,8초,동결 축적 250% 증폭,https://poe2db.tw/kr/Prowling_Shade
+배회하는 키메랄,65,Melee 외 1개,공격,224–336,,,https://poe2db.tw/kr/Prowling_Chimeral
+배회하는 해골,46,Melee,공격,112–169,,,https://poe2db.tw/kr/Prowling_Skeleton
+뱀목 도축자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Snakethroat_Shambler
+버림받은 거한,65,Slam Impact 외 1개,공격,"850–1,274",,,https://poe2db.tw/kr/Forsaken_Hulk
+버림받은 거한,65,Stomp,공격,531–796,,,https://poe2db.tw/kr/Forsaken_Hulk
+버림받은 거한,65,Melee,공격,425–637,,,https://poe2db.tw/kr/Forsaken_Hulk
+버림받은 거한,65,Throw,공격 · 투사체,425–637,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다.,https://poe2db.tw/kr/Forsaken_Hulk
+버림받은 광부,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Forsaken_Miner
+버림받은 광부,65,Explosive Grenade 외 1개,공격 · 투사체,170–255,,투사체 1개 추가 발사,https://poe2db.tw/kr/Forsaken_Miner
+버림받은 광부,65,Explode,주문,"화염 698–1,047",,,https://poe2db.tw/kr/Forsaken_Miner
+버림받은 광부,65,Grenade Explode,주문,물리 401–602,,물리 피해의 80%를 화염 피해로 전환 / 효과 범위 30% 감폭,https://poe2db.tw/kr/Forsaken_Miner
+버림받은 광부,65,Trigger Ignite Oil Ground Drudge,,화염 375–562,,,https://poe2db.tw/kr/Forsaken_Miner
+버림받은 자의 손,65,Countess Hands 1 Spear Slam,공격,374–560,12초,,https://poe2db.tw/kr/Hands_of_the_Forsaken
+버림받은 자의 손,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Hands_of_the_Forsaken
+벌 받는 자,30,Corpse Wheel Charge,공격 · 돌진,48.5–72.7,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 176% 증가 / 치명타 명중 불가,https://poe2db.tw/kr/The_Punished
+벌 받는 자,30,Melee,공격,48–72,,,https://poe2db.tw/kr/The_Punished
+벌레왕,65,Melee 외 1개,공격,391–586,,,https://poe2db.tw/kr/Worm-King
+벌레왕,65,Worms Maggot Spray Impact,주문,물리 119–178,,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Worm-King
+벌레왕,65,Worms Maggot Pool,주문 · 범위,,,1초마다 242.4의 물리 피해를 줌 / 효과 범위 60% 감폭,https://poe2db.tw/kr/Worm-King
+베리시움 혜성 태생,68,Melee Combo,공격,224–336,,,https://poe2db.tw/kr/Verisium_Comet-Spawn
+베리시움 혜성 태생,68,Expedition 2 Octopus Slam,공격,213–319,2초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Verisium_Comet-Spawn
+벼슬 거대괴수,68,Melee,공격,556–834,,,https://poe2db.tw/kr/Crested_Behemoth
+벼슬 거대괴수,68,Tail Slam,공격,556–834,10초,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Crested_Behemoth
+벼슬 거대괴수,68,Triceratops,공격 · 돌진,389–584,18초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/Crested_Behemoth
+벼슬 거대괴수,68,180 Ground Slam,공격,334–500,7초,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Crested_Behemoth
+벼슬 거대괴수,68,Charge,공격,167–250,,물리 피해의 40%를 번개 피해로 전환 / 50% 증폭된 피해를 준 것처럼 적에게 감전 유발,https://poe2db.tw/kr/Crested_Behemoth
+벼슬 거대괴수,68,Giga Beam,주문,번개 78.9–237,,33% 증폭된 피해를 준 것처럼 적에게 감전 유발,https://poe2db.tw/kr/Crested_Behemoth
+변색된 갑충석,65,Medium Beetle Charged Sunder,공격,510–764,5.5초,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Tarnished_Scarab
+변색된 갑충석,65,Medium Beetle Sunder,공격,344–516,5.5초,,https://poe2db.tw/kr/Tarnished_Scarab
+변색된 갑충석,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Tarnished_Scarab
+변색된 딱정벌레,65,Melee 외 1개,공격,144–217,,,https://poe2db.tw/kr/Tarnished_Beetle
+변색된 딱정벌레,65,Lightning Nova,주문,번개 131–393,,,https://poe2db.tw/kr/Tarnished_Beetle
+별빛 괴기물,68,Melee Combo,공격,214–322,,,https://poe2db.tw/kr/Starlit_Grotesque
+별빛 괴기물,68,Tumour Statue 2 Flurry,공격,107–161,,,https://poe2db.tw/kr/Starlit_Grotesque
+별빛 님프,68,Melee,공격,233–350,,,https://poe2db.tw/kr/Starlit_Nymph
+별빛 수확자,68,Melee 외 1개,공격,373–559,,,https://poe2db.tw/kr/Starlit_Harvester
+별빛 수확자살점,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Starlit_Reaperflesh
+별빛 얼굴 없는 자,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Starlit_Faceless
+별빛 조각상,68,Tumour Snake Statue Stab Lance,공격,492–739,4초,,https://poe2db.tw/kr/Starlit_Statuesque
+별빛 조각상,68,Melee 외 2개,공격,298–448,,,https://poe2db.tw/kr/Starlit_Statuesque
+별빛 집게살점,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Starlit_Pincerflesh
+별빛 칼날살점,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Starlit_Bladeflesh
+별에 미친 소환사,68,Melee,공격,214–322,,,https://poe2db.tw/kr/Starmad_Caller
+별에 미친 소환사,68,Basic Projectile,주문 · 투사체,냉기 76.5–115,,,https://poe2db.tw/kr/Starmad_Caller
+별에 미친 소환사,68,Explode,주문,냉기 76.5–115,,,https://poe2db.tw/kr/Starmad_Caller
+보는 그것,79,Melee Combo Brequel,공격,311–467,,,https://poe2db.tw/kr/It_That_Watches
+보는 그것,79,Breach Bat Spine Projectile,공격 · 투사체,311–467,8초,투사체 4개 발사,https://poe2db.tw/kr/It_That_Watches
+보는 그것,79,Breach Bat Spine Impact 외 1개,공격,249–374,,,https://poe2db.tw/kr/It_That_Watches
+볼록한 큰턱,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Bulbous_Maw
+볼록한 큰턱,65,Explode,주문,냉기 140–209,,,https://poe2db.tw/kr/Bulbous_Maw
+부식성 게,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Caustic_Crab
+부식성 게,65,Shell Monster Death Mortar Poison 외 1개,주문 · 투사체,물리 214–321,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Caustic_Crab
+부식성 게,65,Shell Monster Poison Spray,주문,카오스 48.9–73.3,11초,명중 시 50%의 확률로 중독 유발,https://poe2db.tw/kr/Caustic_Crab
+부인 발로라,68,Melee,공격,280–420,,,https://poe2db.tw/kr/Madam_Valora
+부인 발로라,68,Blueflame Melee Combo,공격,280–420,8초,물리 피해의 30%를 화염 피해로 전환,https://poe2db.tw/kr/Madam_Valora
+부인 발로라,68,Blueflame Double Proj,주문 · 투사체,화염 467–700,8초,,https://poe2db.tw/kr/Madam_Valora
+부인 발로라,68,Blueflame Nova,주문,화염 467–700,,,https://poe2db.tw/kr/Madam_Valora
+부패물,65,Tumour Statue Railgun,공격 · 투사체,638–955,15초,,https://poe2db.tw/kr/Putrescence
+부패물,65,Melee,공격,510–764,,,https://poe2db.tw/kr/Putrescence
+부패하는 갈매기,46,Melee,공격,63–94,,,https://poe2db.tw/kr/Carrion_Gull
+분개한 무리어미,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Furious_Broodmother
+분개한 무리어미,68,Ground Slam,공격,186–280,8초,,https://poe2db.tw/kr/Furious_Broodmother
+분개한 무리어미,68,Blight Projectile Impact,주문,번개 292–875,,감전 지대로 받는 피해 30% 증가,https://poe2db.tw/kr/Furious_Broodmother
+분개한 무리어미,68,Blight Projectile,주문 · 투사체,번개 120–359,10초,투사체 2개 추가 발사,https://poe2db.tw/kr/Furious_Broodmother
+불길한 거상,65,Doryani Colossus,공격,"828–1,242",8초,,https://poe2db.tw/kr/Foreboding_Colossus
+불길한 거상,65,Melee,공격,552–828,,,https://poe2db.tw/kr/Foreboding_Colossus
+불길한 돌기껍질,65,MPA Needleback Beast Nova,공격 · 투사체,387–579,,투사체 12개 추가 발사 / 명중 시 꿰뚫기 1회 유발,https://poe2db.tw/kr/Malignant_Ridgeshell
+불길한 돌기껍질,65,Melee,공격,221–331,,,https://poe2db.tw/kr/Malignant_Ridgeshell
+불어 터진 큰턱,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Bloated_Maw
+불어 터진 큰턱,65,Creeping Human Vomit,공격 · 투사체,255–382,,,https://poe2db.tw/kr/Bloated_Maw
+불어 터진 큰턱,65,Creeping Human Vomit,주문 · 범위,,,1초마다 218.2의 카오스 피해를 줌,https://poe2db.tw/kr/Bloated_Maw
+불어 터진 포복자,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Bloated_Crawler
+불어 터진 포복자,65,Tumour Spider Beast Death Explode,주문,물리 69.8–105,,,https://poe2db.tw/kr/Bloated_Crawler
+불운의 탐험가,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Ill-fated_Explorer
+불운의 탐험가,65,Ill Fated Caustic Pollen,주문 · 범위,,,1초마다 181.8의 카오스 피해를 줌,https://poe2db.tw/kr/Ill-fated_Explorer
+불타는 맹신자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Fiery_Zealot
+불타는 시체,65,Melee Fire,공격,204–306,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Burning_Dead
+비루먹은 개,65,Melee,공격,221–331,,,https://poe2db.tw/kr/Mangy_Dog
+빈민층 부랑아,65,Melee Combo,공격,122–183,,,https://poe2db.tw/kr/Slumborn_Urchin
+빈민층 부랑아,65,Leap Geometry Attack,공격,97.6–146,,근접 타격 범위 +2.2미터,https://poe2db.tw/kr/Slumborn_Urchin
+빛나는 척추물고기,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Luminous_Spinefish
+빛나는 척추물고기,65,Screech Beam,공격,212–319 + 번개 37.1–111,,,https://poe2db.tw/kr/Luminous_Spinefish
+빛나는 척추물고기,65,Screech Beam Impact,주문,번개 54.5–164,,,https://poe2db.tw/kr/Luminous_Spinefish
+뼈 추적자,65,Tomb Stalker Leap Slam,공격 · 범위,459–688,8초,공중으로 도약 후 착지하면서 무기로 적들에게 피해를 주고 밀어냅니다. 착지 지점의 적은 / 바깥으로 밀려납니다.,https://poe2db.tw/kr/Bone_Stalker
+뼈 추적자,65,Tomb Stalker Cone Slam,공격,306–458,6초,근접 타격 범위 +2미터,https://poe2db.tw/kr/Bone_Stalker
+뼈 추적자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Bone_Stalker
+뿌리아귀 구근,65,Melee,공격,110–166,,,https://poe2db.tw/kr/Rootmaw_Bulb
+뿌리아귀 삽수,65,Melee 외 1개,공격,153–229,,,https://poe2db.tw/kr/Rootmaw_Cutting
+뿌리아귀 삽수,65,Spine,공격 · 투사체,153–229,,모든 대상 관통,https://poe2db.tw/kr/Rootmaw_Cutting
+뿌리아귀 삽수,65,Pod,공격 · 투사체,153–229,6초,모든 대상 관통,https://poe2db.tw/kr/Rootmaw_Cutting
+뿌리아귀 시조,68,Melee 외 1개,공격,345–518,,,https://poe2db.tw/kr/Rootmaw_Sire
+뿔 달린 혈액직조자,65,Beast Flying Mage Upheaval,주문,물리 297–445,,,https://poe2db.tw/kr/Horned_Bloodweaver
+뿔 달린 혈액직조자,65,Beast Flying Mage Creature Basic Projectile,주문 · 투사체,물리 174–262,,,https://poe2db.tw/kr/Horned_Bloodweaver
+뿔 달린 혈액직조자,65,Beam,주문,물리 94.2–141,,명중 시 준 피해의 80%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Horned_Bloodweaver
+뿔 달린 혈액직조자,65,Upheaval 외 1개,주문,,,시전 속도 10% 감폭,https://poe2db.tw/kr/Horned_Bloodweaver
+사구 잠복자,65,Arm Stab 외 1개,공격,420–630,,,https://poe2db.tw/kr/Dune_Lurker
+사구 잠복자,65,Melee 외 1개,공격,280–420,,,https://poe2db.tw/kr/Dune_Lurker
+사구 잠복자,65,Shield Charge,공격 · 돌진,280–420,10초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 50% 증가,https://poe2db.tw/kr/Dune_Lurker
+사구 잠복자,65,Roll,공격,,8초,근접 타격 범위 +0.8미터,https://poe2db.tw/kr/Dune_Lurker
+사냥하는 그것,79,Melee,공격,311–467,,,https://poe2db.tw/kr/It_That_Hunts
+사냥하는 그것,79,Breach Ranged Laser Damage,주문,카오스 212–318,,,https://poe2db.tw/kr/It_That_Hunts
+사로잡힌 돌배후 로아,68,Melee,공격,242–364,,,https://poe2db.tw/kr/Captive_Stoneback_Rhoa
+사로잡힌 돌배후 로아,68,Table Charge,공격 · 돌진,242–364,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Captive_Stoneback_Rhoa
+사로잡힌 혼백,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Captive_Spirit
+사로잡힌 혼백,68,Soul Gemling Lightning Clap,주문,번개 292–875,15초,,https://poe2db.tw/kr/Captive_Spirit
+사마귀 쥐,65,Dual Strike,공격,195–293,,,https://poe2db.tw/kr/Mantis_Rat
+사마귀 쥐,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Mantis_Rat
+사막 거한,68,Slam Impact 외 1개,공격,"932–1,398",,,https://poe2db.tw/kr/Desert_Hulk
+사막 거한,68,Stomp,공격,582–874,,,https://poe2db.tw/kr/Desert_Hulk
+사막 거한,68,Melee,공격,466–699,,,https://poe2db.tw/kr/Desert_Hulk
+사막 거한,68,Throw,공격 · 투사체,466–699,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다.,https://poe2db.tw/kr/Desert_Hulk
+사슬에 묶인 키메라,65,Melee 외 1개,공격,428–642,,,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Flame Leap Cone,주문,화염 279–419,,,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Tail Explosion Impact 외 1개,주문,물리 262–393,,,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Gas Explode,주문,화염 258–388,,1초마다 89.7의 화염 피해를 줌,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Flak Cannon Explosion,주문,화염 223–335,,,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Downward Flamebreath Nova,주문,화염 209–314,,기절 축적 200% 감폭,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Flak Cannon,주문 · 투사체,화염 174–262,8초,투사체 1개 추가 발사,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Tail Explosion,주문 · 투사체,물리 92.8–139,,명중 시 50%의 확률로 중독 유발,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Tail Explosion,주문,화염 69.8–105,12초,,https://poe2db.tw/kr/Chained_Chimera
+사슬에 묶인 키메라,65,Trigger Ignite Oil Ground Chimera Creature,주문 · 범위,,,1초마다 145.5의 카오스 피해를 줌,https://poe2db.tw/kr/Chained_Chimera
+사슬에서 풀려난 야수,68,Multi Slam Final,공격,"1,288–1,930",,,https://poe2db.tw/kr/Unchained_Beast
+사슬에서 풀려난 야수,68,Multi Slam 외 2개,공격,"798–1,197",,,https://poe2db.tw/kr/Unchained_Beast
+사슬에서 풀려난 야수,68,Melee Boss,공격,515–772,,,https://poe2db.tw/kr/Unchained_Beast
+사우리안 종복,68,Chaos Lizard Breathe,주문,카오스 421–631,,,https://poe2db.tw/kr/Saurian_Servant
+사우리안 종복,68,Chaos God Tri Head Lizard Basic Projectile,주문 · 투사체,카오스 230–344,,,https://poe2db.tw/kr/Saurian_Servant
+산호왕관 해골,47,Melee,공격,93–140,,,https://poe2db.tw/kr/Coral-crowned_Skeleton
+살덩어리 응시자,68,Phantasmal Eye Beam Beast,공격,131–196 + 물리 191–287,,,https://poe2db.tw/kr/Fleshling_Gazer
+살아있는 모래,65,Melee,공격,221–331,,,https://poe2db.tw/kr/Living_Sand
+살아있는 모래,65,Golem Slam,공격,221–331,6초,,https://poe2db.tw/kr/Living_Sand
+살점 갈퀴,65,Melee,공격,391–586,,,https://poe2db.tw/kr/Flesh_Scrapers
+살점 갈퀴,65,Tongue Caster Cross Slash Blood,주문,물리 209–314,12초,명중 시 준 피해의 67%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Flesh_Scrapers
+살점 갈퀴,65,Tongue Caster Cross Slash Lightning,주문,화염 209–314,,,https://poe2db.tw/kr/Flesh_Scrapers
+살점 갈퀴,65,Tongue Caster Proj,주문 · 투사체,화염 185–278,,,https://poe2db.tw/kr/Flesh_Scrapers
+살점 관통자,68,Melee 외 1개,공격,373–559,,,https://poe2db.tw/kr/Fleshpierce
+살점 기수,68,Melee 외 1개,공격,186–280,,,https://poe2db.tw/kr/Flesh_Rider
+살점 먹는 빈민가 군주,65,Slam,공격,475–712,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
+살점 먹는 빈민가 군주,65,Melee 외 1개,공격,413–619,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
+살점 먹는 빈민가 군주,65,Minor,공격,310–464,,,https://poe2db.tw/kr/Flesh-eating_Slumlord
+살점 유생,65,Melee,공격,102–153,,,https://poe2db.tw/kr/Flesh_Larva
+살점 종복,65,Melee 외 1개,공격,314–471,,,https://poe2db.tw/kr/Flesh_Servant
+삽입구,68,Proj,주문,물리 76.5–115,,명중 시 준 피해의 100%와 동일한 타락한 피 유발,https://poe2db.tw/kr/The_Receptacle
+생각 없는 수호자,65,Doryani Guardian Cleave,공격,357–535,4초,,https://poe2db.tw/kr/Mindless_Guardian
+생각 없는 수호자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Mindless_Guardian
+서리 늑대인간,68,Melee,공격,196–294,,,https://poe2db.tw/kr/Frost_Werewolf
+서리 늑대인간,68,Baron Endgame Basic,공격,196–294,,50%의 확률로 출혈 유발 / 명중 시 30%의 확률로 힘줄 절단,https://poe2db.tw/kr/Frost_Werewolf
+서리 늑대인간,68,Baron Wolf Summon Death Explode,주문,냉기 612–918,,,https://poe2db.tw/kr/Frost_Werewolf
+서리 악령,65,Graveyard Spooky Ghost Explode,주문,냉기 489–733,5초,동결 축적 100% 증가,https://poe2db.tw/kr/Frost_Wraith
+서리 악령,65,Spooky Wraith Projectile Explosion Cold,주문,냉기 196–293,,,https://poe2db.tw/kr/Frost_Wraith
+서리 악령,65,Spooky Wraith Projectile Cold,주문 · 투사체,,,~ 냉기 피해,https://poe2db.tw/kr/Frost_Wraith
+석갑 고릴라,68,Melee,공격,444–666,,,https://poe2db.tw/kr/Stoneclad_Gorilla
+석갑 고릴라,68,Leap Slam,공격 · 돌진,444–666,7초,,https://poe2db.tw/kr/Stoneclad_Gorilla
+석갑 고릴라,68,Extra Attack Distance 9,공격,444–666,5초,명중 시 힘줄 절단,https://poe2db.tw/kr/Stoneclad_Gorilla
+석갑 고릴라,68,Slam,공격,444–666,9초,물리 피해의 80%를 카오스 피해로 전환,https://poe2db.tw/kr/Stoneclad_Gorilla
+석갑 고릴라,68,Leap Slam Impact,공격,311–466,,,https://poe2db.tw/kr/Stoneclad_Gorilla
+선대의 가면,68,Melee,공격,131–196,,,https://poe2db.tw/kr/Ancestral_Mask
+선대의 비취 거한,68,Leap Impact,공격,504–756,,,https://poe2db.tw/kr/Ancestral_Jade_Hulk
+선대의 비취 거한,68,Melee,공격,336–504,,,https://poe2db.tw/kr/Ancestral_Jade_Hulk
+선대의 비취 거한,68,Leap Slam,공격 · 돌진,336–504,5초,,https://poe2db.tw/kr/Ancestral_Jade_Hulk
+선대의 비취 거한,68,League Karui Hulk,공격 · 돌진,336–504,7초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Ancestral_Jade_Hulk
+선대의 비취 거한,68,League Karui Hulk Charge,공격,134–202,,,https://poe2db.tw/kr/Ancestral_Jade_Hulk
+선대의 비취시전자,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Ancestral_Jadecaster
+선대의 비취시전자,68,Totem Spirit Soul Caster Projectile,주문 · 투사체,냉기 14.6–21.8,,,https://poe2db.tw/kr/Ancestral_Jadecaster
+선대의 수호자,68,Melee,공격,308–462,,,https://poe2db.tw/kr/Ancestral_Guardian
+선대의 전사,68,Melee,공격,343–515,,,https://poe2db.tw/kr/Ancestral_Warrior
+선대의 전쟁뿔,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Ancestral_Warhorn
+선대의 처형인,68,Melee,공격,308–462,,,https://poe2db.tw/kr/Ancestral_Headtaker
+선대의 혼백 거북이,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Ancestral_Spirit_Turtle
+선도자 구체화자,65,Melee,공격,365–548,,,https://poe2db.tw/kr/Precursor_Spherator
+선도자 구체화자,65,Corruption Processor Rock Throw,주문,물리 426–639,8초,,https://poe2db.tw/kr/Precursor_Spherator
+선도자 굴절자,65,Cannister Mover Single Shock,공격,178–268 + 번개 109–327,,100% 증폭된 피해를 준 것처럼 적에게 감전 유발,https://poe2db.tw/kr/Precursor_Refractor
+선도자 굴착자,65,Melee,공격,144–217,,,https://poe2db.tw/kr/Precursor_Driller
+선도자 전위자,68,Centipede Train Impact,공격,31.6–47.6,,명중 시 방어구 5000 파괴 / 명중 시 힘줄 절단,https://poe2db.tw/kr/Precursor_Relocater
+선도자 제조자,65,Rail Shot,주문,번개 196–589,8초,감전 확률 200% 증폭,https://poe2db.tw/kr/Precursor_Fabricator
+선도자 제조자,65,Explosive Shot,주문 · 투사체,번개 131–393,8초,,https://poe2db.tw/kr/Precursor_Fabricator
+선도자 제조자,65,Rapid Shot,주문 · 투사체,번개 131–393,,감전 확률 1000% 증폭,https://poe2db.tw/kr/Precursor_Fabricator
+선도자 제조자,65,Explosive Shot Impact,주문,번개 109–327,,감전 확률 1000% 증폭,https://poe2db.tw/kr/Precursor_Fabricator
+선도자 지네,65,Melee Lightning,공격,161–242,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Precursor_Centipede
+선도자 지네,65,Defibulate,주문,번개 109–327,6초,,https://poe2db.tw/kr/Precursor_Centipede
+세칼리안 게,68,Melee Lightning Combo 70,공격,224–336,,물리 피해의 70%를 번개 피해로 전환,https://poe2db.tw/kr/Cecaelian_Crab
+세칼리안 게,68,Shell Monster Sunder,공격,224–336,8초,,https://poe2db.tw/kr/Cecaelian_Crab
+세칼리안 게,68,Shell Monster Sunder,공격,202–302,,물리 피해의 70%를 번개 피해로 전환 / 감전 확률 50% 증폭,https://poe2db.tw/kr/Cecaelian_Crab
+세칼리안 게,68,Shell Monster Projectile,주문,번개 186–560,,,https://poe2db.tw/kr/Cecaelian_Crab
+세칼리안 게,68,Shellmonster Bounce Lightning,주문 · 투사체,번개 47.8–144,6초,3회 연쇄,https://poe2db.tw/kr/Cecaelian_Crab
+세칼리안 낚시꾼,68,Melee,공격,168–252,,,https://poe2db.tw/kr/Cecaelian_Angler
+소란,68,Melee,공격,140–210,,,https://poe2db.tw/kr/Turmoil
+속박된 박피자,65,Melee,공격,221–331,,,https://poe2db.tw/kr/Bound_Flayed
+속박된 박피자,65,Demon Female Remake Spike,공격 · 투사체,110–166,,명중 시 준 피해의 150%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Bound_Flayed
+수사슴 혼백,68,Lightning Strike,주문,번개 179–538,,,https://poe2db.tw/kr/Stag_Spirit
+수척한 기사,65,Skeletal Reaper Emerge Reap,공격,442–663,,출혈 유발,https://poe2db.tw/kr/Knight-Gaunt
+수척한 기사,65,Melee,공격,340–510,,,https://poe2db.tw/kr/Knight-Gaunt
+수축된 도축자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Constricted_Shambler
+수축된 뱉는 자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Constricted_Spitter
+수축된 뱉는 자,65,Constrictor Corpse Mortar,공격 · 투사체,217–325,,투사체 1개 추가 발사,https://poe2db.tw/kr/Constricted_Spitter
+수호자 거북이,65,Karui Spirit Turtle Slam,공격,"816–1,224",7초,,https://poe2db.tw/kr/Guardian_Turtle
+수호자 거북이,65,Melee Combo,공격,408–612,,,https://poe2db.tw/kr/Guardian_Turtle
+수호자 거북이,65,Fire Spray Left 외 1개,주문,,6.5초,~ 냉기 피해,https://poe2db.tw/kr/Guardian_Turtle
+수호자 도마뱀,80,Karui Tuatara Tail Slam,공격,504–758,5초,,https://poe2db.tw/kr/Guardian_Lizard
+수호자 도마뱀,80,Melee,공격,336–505,,,https://poe2db.tw/kr/Guardian_Lizard
+순교자의 자비,65,Melee 외 1개,공격,280–420,,,https://poe2db.tw/kr/Martyr_of_Mercy
+순교자의 자비,65,Sword Explode,주문,물리 83.8–126,,물리 피해의 70%를 번개 피해로 전환,https://poe2db.tw/kr/Martyr_of_Mercy
 술통 포복자,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Cask_Crawler
 술통 포복자,65,Barrel Hermit Spider Proj,주문 · 투사체,냉기 388–581,,모든 대상 관통,https://poe2db.tw/kr/Cask_Crawler
+숨은 구울,8,Melee,공격,11–17,,,https://poe2db.tw/kr/Skulking_Ghoul
+숫때까치,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Manshrike
+쉬지 못하는 선원,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Restless_Mariner
+습지대 거한,68,Melee,공격,466–699,,,https://poe2db.tw/kr/Bog_Hulk
+습지대 거한,68,Vomit Impact,주문,물리 230–344,,명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/Bog_Hulk
+습지대 거한,68,Blood Trail Death,주문 · 범위,,,1초마다 225.9의 카오스 피해를 줌,https://poe2db.tw/kr/Bog_Hulk
+습지대에 쓰러진 노예,65,Melee,공격,149–276,,,https://poe2db.tw/kr/Bogfelled_Slave
+습지대에 쓰러진 노예,65,Bog Corpse Volatile Explosion,주문 · 범위,물리 583–874,,,https://poe2db.tw/kr/Bogfelled_Slave
+습지대에 쓰러진 평민,65,Melee,공격,171–317,,,https://poe2db.tw/kr/Bogfelled_Commoner
+습지대에 쓰러진 평민,65,Bog Corpse Volatile Explosion,주문 · 범위,물리 583–874,,,https://poe2db.tw/kr/Bogfelled_Commoner
+시신 딱정벌레,68,Explode,주문 · 범위,"물리 2,523–3,785",,명중 시 치명타 약화 유발 / 치명타 피해 보너스 50% 증가 / 명중 시 20%의 확률로 적 실명 유발 / 고유 적에게 주는 피해 40% 증폭 / 폭발 반경 1.5미터,https://poe2db.tw/kr/Corpse_Beetle
+신앙에 미친 수호자,65,Melee,공격,314–471,,,https://poe2db.tw/kr/Faith-crazed_Guardian
+신앙에 미친 수호자,65,Explode 외 2개,주문,냉기 69.8–105,,,https://poe2db.tw/kr/Faith-crazed_Guardian
+실험적인 멧돼지,68,Gore Charger Charge Incursion,공격 · 돌진,453–681,6초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 물리 피해의 60%를 냉기 피해로 전환 / 이동 속도 92% 증가,https://poe2db.tw/kr/Experimental_Boar
+실험적인 멧돼지,68,Melee,공격,317–476,,,https://poe2db.tw/kr/Experimental_Boar
+실험적인 영장류,68,Melee Combo,공격,121–182,,,https://poe2db.tw/kr/Experimental_Primate
+실험적인 영장류,68,Incursion Experiment Monkey Flame Breath,주문,화염 153–230,,인화성 강도 50% 증가,https://poe2db.tw/kr/Experimental_Primate
+실험적인 코브라,68,Melee,공격,205–308,,,https://poe2db.tw/kr/Experimental_Cobra
+실험적인 코브라,68,Mortar Incursion,공격 · 투사체,205–308,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 물리 피해의 60%를 번개 피해로 전환 / 근접 타격 범위 +5미터,https://poe2db.tw/kr/Experimental_Cobra
+실험적인 코브라,68,Vomit Mortar,공격 · 투사체,205–308,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 명중 시 50%의 확률로 중독 유발,https://poe2db.tw/kr/Experimental_Cobra
+실험적인 코브라,68,Spray Incursion,주문,물리 45.9–68.9,4.5초,물리 피해의 60%를 번개 피해로 전환 / 근접 타격 범위 +2미터,https://poe2db.tw/kr/Experimental_Cobra
+실험적인 코브라,68,Caustic,주문 · 범위,,,1초마다 186의 카오스 피해를 줌,https://poe2db.tw/kr/Experimental_Cobra
+심술 부리는 돌아귀,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Petulant_Stonemaw
+심술 부리는 돌아귀,68,Chaos God Ranged Fodder,공격 · 돌진,186–280,12초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Petulant_Stonemaw
+심술궂은 신생아,65,Melee,공격,51–76,,,https://poe2db.tw/kr/Malevolent_Newborn
+심술궂은 신생아,65,Mama Baby Explode,주문,물리 209–314,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Malevolent_Newborn
+심연 물고기,68,Melee,공격,112–168,,,https://poe2db.tw/kr/Abyss_Fish
+심연 물고기,68,Parasite Water Mortar,주문 · 투사체,물리 153–230,3초,,https://poe2db.tw/kr/Abyss_Fish
+심연 물고기,68,Parasitic Fish Mortar Ground 외 1개,주문,,,~ 물리 피해 / 명중이 중독 유발,https://poe2db.tw/kr/Abyss_Fish
+심연의 교살자,79,Melee,공격,259–389,,,https://poe2db.tw/kr/Abyssal_Strangler
+심연의 교살자,79,Abyss Crystal Mine,주문,물리 476–714,,,https://poe2db.tw/kr/Abyssal_Strangler
+심연의 도축자,79,Abyss Pale Walker 2 Fireball,주문 · 투사체,화염 212–318,,,https://poe2db.tw/kr/Abyssal_Shambler
+심연의 보행자,79,Melee,공격,259–389,,,https://poe2db.tw/kr/Abyssal_Walker
+심연의 보행자,79,Abyss Soul Blast,주문,물리 265–397,,,https://poe2db.tw/kr/Abyssal_Walker
+심연의 보행자,79,Abyss Soul Release,주문 · 투사체,,,모든 대상 관통,https://poe2db.tw/kr/Abyssal_Walker
+썩어가는 까마귀,65,Melee,공격,110–166,,,https://poe2db.tw/kr/Rotting_Crow
+썩어가는 수호병,68,Melee,공격,224–336,,,https://poe2db.tw/kr/Rotting_Guard
+썩어가는 폭파 전문가,65,Melee,공격,255–382,,,https://poe2db.tw/kr/Rotting_Demolitionist
+썩어가는 폭파 전문가,65,Toss,공격 · 투사체,255–382,,,https://poe2db.tw/kr/Rotting_Demolitionist
+썩어가는 폭파 전문가,65,Toss Impact,주문,물리 297–445,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Rotting_Demolitionist
+썩은 늑대,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Rotten_Wolf
+썩은 쥐,65,Melee 외 1개,공격,127–191,,,https://poe2db.tw/kr/Rotted_Rat
+쐐기풀 개미,68,Melee,공격,131–196,,,https://poe2db.tw/kr/Nettle_Ant
+아자크 목절단자,65,Melee Combo,공격,178–268,,,https://poe2db.tw/kr/Azak_Throatcutter
+아자크 살점자객,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Azak_Fleshstabber
+아자크 잡종개지배자,39,Brute Spear Thrust,공격,140–211,,,https://poe2db.tw/kr/Azak_Mongrelmaster
+아자크 잡종개지배자,39,Melee,공격,104–156,,,https://poe2db.tw/kr/Azak_Mongrelmaster
+아자크 창투척자,65,MPA Cannibal Spear Throw,공격 · 투사체,234–350,,근접 타격 범위 +6미터,https://poe2db.tw/kr/Azak_Spearthrower
+아자크 창투척자,65,Vaal Savage Spear Throw,공격 · 투사체,187–280,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 근접 타격 범위 +5미터,https://poe2db.tw/kr/Azak_Spearthrower
+아자크 창투척자,65,Melee 외 1개,공격,187–280,,,https://poe2db.tw/kr/Azak_Spearthrower
+아자크 창투척자,65,Vaal Savage Dagger Dash Slash 외 1개,공격,150–224,,,https://poe2db.tw/kr/Azak_Spearthrower
+아자크 풋내기,65,Vaal Savage Blow Dart,공격 · 투사체,128–191,,근접 타격 범위 +3.5미터 / 명중이 중독 유발,https://poe2db.tw/kr/Azak_Fledgling
+아즈메리 늑대,68,Dash,공격,"4,530–6,800",,명중 시 힘줄 절단,https://poe2db.tw/kr/Azmerian_Wolf
+아즈메리 늑대,68,Minion,공격 · 범위,"4,530–6,800",15초,"아즈메리 늑대가 포효하며 혼백들에게 호소하여 영원한 사냥을 시작합니다. 영원한 사냥이 지속되는 동안, 혼백들이 영체 늑대로 출현하여 적을 기습하여 명중하는 적들에게 피해를 주고 힘줄을 절단한 후 사라집니다. / 혼백 늑대 7마리 소환 / 늑대가 8초 동안 적을 향해 질주",https://poe2db.tw/kr/Azmerian_Wolf
+아즈메리 늑대,68,Attack,공격,"3,171–4,760",7.5초,,https://poe2db.tw/kr/Azmerian_Wolf
+아즈메리 늑대,68,Lunge Bite,공격,"1,586–2,380",3.5초,출혈 유발,https://poe2db.tw/kr/Azmerian_Wolf
+아즈메리 늑대,68,Melee Wolf Packleader,공격,"1,132–1,700",,명중 시 힘줄 절단,https://poe2db.tw/kr/Azmerian_Wolf
+아즈메리 늑대,68,Dash,공격,453–680,,,https://poe2db.tw/kr/Azmerian_Wolf
+악마 망령,68,Melee Fire,공격,205–308,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Demon_Ghast
+악마 몰이꾼,68,Hellscape Demon Elite Beam Nuke,주문,"화염 704–1,056",7초,,https://poe2db.tw/kr/Demon_Herder
+악마 몰이꾼,68,Hellscape Demon Elite Triple Mortar,주문 · 투사체,물리 191–287,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 스킬 속도 10% 감소 / 투사체 2개 추가 발사 / 유발하는 인화성 강도 100% 증폭,https://poe2db.tw/kr/Demon_Herder
+악마 야수,68,Melee Fire,공격,151–227,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Demon_Beast
+악마 임프,68,Hellscape Demon Fodder Proj,주문 · 투사체,화염 172–258,,유발하는 인화성 강도 100% 증폭,https://poe2db.tw/kr/Demon_Imp
+악마 임프,68,Hellscape Demon Fodder Face Laser,주문,화염 59.3–89,6초,인화성 강도 200% 증가 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Demon_Imp
+악마 하피,68,1 Dash Slash,공격,596–896,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Demon_Harpy
+악마 하피,68,1,공격,447–672,10.5초,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Demon_Harpy
+악마 하피,68,Melee Fire,공격,298–448,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Demon_Harpy
+악마 하피,68,1 Screech,주문,물리 127–190,6.666초,물리 피해의 66%를 화염 피해로 전환,https://poe2db.tw/kr/Demon_Harpy
+악의,68,Decelerating Projectile Delirium Minion,공격 · 투사체,140–210 + 번개 47.8–144,8초,,https://poe2db.tw/kr/Spite
+악의,68,Delirium Minion Demon Projectile,주문 · 투사체,번개 95.7–287,,,https://poe2db.tw/kr/Spite
+악의,68,Decelerating Projectile Delirium Minion Explode,주문,번개 95.7–287,,감전 지속시간 100% 증가,https://poe2db.tw/kr/Spite
+안식 없는 비명자,65,Socketed Head Doryani Bouncing Lightning,주문 · 투사체,번개 153–458,8초,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 감전 확률 50% 증폭 / 모든 대상 관통 / 3회 연쇄,https://poe2db.tw/kr/Restless_Screamer
+안식 없는 비명자,65,Socketed Head Doryani Screech 외 1개,주문,번개 43.6–131,,,https://poe2db.tw/kr/Restless_Screamer
+야생 곰 혼백,68,Maul,공격,"839–1,259",,준 명중 피해의 5%와 동일한 방어구 파괴 / 근접 타격 범위 +0.6미터,https://poe2db.tw/kr/Wild_Bear_Spirit
+야생 곰 혼백,68,Slam,공격 · 범위,"839–1,259",5초,적을 밀어냄,https://poe2db.tw/kr/Wild_Bear_Spirit
+야생 곰 혼백,68,Leap Impact 외 1개,공격,"839–1,259",,적을 밀어냄 / 명중 시 힘줄 절단,https://poe2db.tw/kr/Wild_Bear_Spirit
+야생 곰 혼백,68,Warcry, · 범위,,12초,이 함성으로 도발한 적은 위협에 걸림 / 적을 밀어냄 / 8초 동안 적 위협,https://poe2db.tw/kr/Wild_Bear_Spirit
+야생 박쥐,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Feral_Bat
+야생 영장류,65,Melee Combo,공격,110–166,,,https://poe2db.tw/kr/Feral_Primate
+야생 혈족,65,Melee Combo,공격,119–178,,,https://poe2db.tw/kr/Feral_Kin
+야수껍질 잽싼거미,65,Melee,공격,119–178,,,https://poe2db.tw/kr/Beastskin_Skitterer
+야수껍질 포복자,65,Melee,공격,153–229,,,https://poe2db.tw/kr/Beastskin_Crawler
+야수껍질 포복자,65,Etched Beetle Beast Sunder,공격,153–229,6초,,https://poe2db.tw/kr/Beastskin_Crawler
+야자게,46,Melee,공격,58–88,,,https://poe2db.tw/kr/Coconut_Crab
+양서류 배회자,65,Melee,공격,306–459,,,https://poe2db.tw/kr/Amphibious_Prowler
+어린 납작머리,65,Melee,공격,119–178,,,https://poe2db.tw/kr/Flathead_Youngling
+억제된 거대괴수,65,Goblin Beast Sunder,공격,625–936,,,https://poe2db.tw/kr/Subdued_Behemoth
+억제된 거대괴수,65,Melee,공격,357–535,,,https://poe2db.tw/kr/Subdued_Behemoth
+억제된 거대괴수,65,Tamed Goblin Beast Goblin Release,공격 · 돌진,357–535,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Subdued_Behemoth
+언데드 바알 검의 무희,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Undead_Vaal_Bladedancer
+얼굴 없는 검투사,65,Bolo Throw Dagger,공격 · 투사체,329–496,5초,플레이어가 유발하는 출혈의 강도 100% 증가 / 출혈 유발,https://poe2db.tw/kr/Faceless_Gladiator
+얼굴 없는 검투사,65,Melee,공격,178–268,,,https://poe2db.tw/kr/Faceless_Gladiator
+엄니운반자 혈족,65,Melee,공격,153–229,,,https://poe2db.tw/kr/Tuskbearer_Kin
+에말,30,Melee,공격,58–86,,,https://poe2db.tw/kr/Emal
+역류,68,Melee Cold,공격,224–336,,물리 피해의 40%를 냉기 피해로 전환,https://poe2db.tw/kr/Riptide
+역류,68,Cold Combo,공격,224–336,,물리 피해의 35%를 냉기 피해로 전환,https://poe2db.tw/kr/Riptide
+역병 걸린 반딧불이,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Blighted_Firefly
+역병 걸린 반딧불이,68,Fire Fly Volatile Explosion,주문,물리 370–555,,,https://poe2db.tw/kr/Blighted_Firefly
+역병 님프,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Plague_Nymph
+역병 무리,65,Melee,공격,119–178,,,https://poe2db.tw/kr/Plague_Swarm
+역병추적자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Blightstalker
+역병추적자,65,Rooted Spore Lightning,주문 · 범위,,,1초마다 109.1의 물리 피해를 줌,https://poe2db.tw/kr/Blightstalker
+역병추적자,65,Rooted Spore Lightning Stun,주문 · 범위,,4초,1초마다 109.1의 물리 피해를 줌,https://poe2db.tw/kr/Blightstalker
+열띤 수호병,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Zealous_Guard
+영원한 고문자,65,Melee 외 1개,공격,229–344,,,https://poe2db.tw/kr/Eternal_Torturer
+영원한 수호병,65,Stalker Teleport Strike,공격,462–695,,명중 시 힘줄 절단,https://poe2db.tw/kr/Eternal_Guard
+영원한 수호병,65,Melee Combo,공격,185–278,,,https://poe2db.tw/kr/Eternal_Guard
+영원한 죄수,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Eternal_Prisoner
+오로크 목절단자,65,Melee Combo,공격,170–255,,,https://poe2db.tw/kr/Orok_Throatcutter
+오로크 사냥꾼,65,MPA Cannibal Spear Throw,공격 · 투사체,212–319,,근접 타격 범위 +6미터,https://poe2db.tw/kr/Orok_Hunter
+오로크 사냥꾼,65,Melee Combo,공격,170–255,,,https://poe2db.tw/kr/Orok_Hunter
+오로크 사냥꾼,65,Spear Throw,공격 · 투사체,170–255,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 근접 타격 범위 +5미터,https://poe2db.tw/kr/Orok_Hunter
+오로크 사냥꾼,65,Dagger Dash Slash 외 1개,공격,136–204,,,https://poe2db.tw/kr/Orok_Hunter
+오로크 사냥꾼,65,Cannibal Shaman Swamp Ground,주문 · 범위,,,1초마다 242.4의 카오스 피해를 줌,https://poe2db.tw/kr/Orok_Hunter
+오로크 살점자객,65,Melee Combo,공격,170–255,,,https://poe2db.tw/kr/Orok_Fleshstabber
+오로크 추적자,68,Melee,공격,267–400,,,https://poe2db.tw/kr/Orok_Stalker
+용병 동료,68,Melee,공격,233,,,https://poe2db.tw/kr/Mercenary_Companion
+우는 검투사,65,Goatman Gladiator Leap Slam,공격,248–373,,,https://poe2db.tw/kr/Bleating_Gladiator
+우는 검투사,65,Melee,공격,216–324,,,https://poe2db.tw/kr/Bleating_Gladiator
+우는 검투사,65,DATT Goatman Gladiator Leap Slam,공격 · 돌진,216–324,8초,,https://poe2db.tw/kr/Bleating_Gladiator
+우는 도살자,65,Goatman Gladiator Leap Slam,공격,213–320,,,https://poe2db.tw/kr/Bleating_Butcher
+우는 도살자,65,Melee 외 1개,공격,185–278,,,https://poe2db.tw/kr/Bleating_Butcher
+우는 도살자,65,DATT Goatman Gladiator Leap Slam,공격 · 돌진,185–278,8초,,https://poe2db.tw/kr/Bleating_Butcher
+우는 타쇄자,65,Goatman Gladiator Leap Slam,공격,213–320,,,https://poe2db.tw/kr/Bleating_Crusher
+우는 타쇄자,65,Melee,공격,185–278,,,https://poe2db.tw/kr/Bleating_Crusher
+우는 타쇄자,65,DATT Goatman Gladiator Leap Slam,공격 · 돌진,185–278,8초,,https://poe2db.tw/kr/Bleating_Crusher
+우는 파쇄자,65,Goatman Gladiator Leap Slam,공격,248–373,,,https://poe2db.tw/kr/Bleating_Smasher
+우는 파쇄자,65,Melee,공격,216–324,,,https://poe2db.tw/kr/Bleating_Smasher
+우는 파쇄자,65,DATT Goatman Gladiator Leap Slam,공격 · 돌진,216–324,8초,,https://poe2db.tw/kr/Bleating_Smasher
+원시 사역수,68,Melee,공격,149–224,,,https://poe2db.tw/kr/Primal_Familiar
+원시 혼백,65,Karui Hulk Slam,공격,"748–1,122",4초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Primal_Spirit
+원시 혼백,65,Melee,공격,374–561,,,https://poe2db.tw/kr/Primal_Spirit
+원시적인 본능,65,Sunder,공격,459–688,4초,,https://poe2db.tw/kr/Primitive_Instinct
+원시적인 본능,65,Melee 외 1개,공격,340–510,,,https://poe2db.tw/kr/Primitive_Instinct
+유령 대포,68,Impact Floor 외 2개,공격,186–280,,물리 피해의 50%를 화염 피해로 전환,https://poe2db.tw/kr/Ghost_Cannon
+유령 대포,68,Shot Daemon,공격 · 투사체,149–224,,,https://poe2db.tw/kr/Ghost_Cannon
+유토피아의 어미,65,Virgin Mother Teleport,공격,573–860,6초,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Mother_of_Utopia
+유토피아의 어미,65,Melee 외 1개,공격,382–573,,,https://poe2db.tw/kr/Mother_of_Utopia
+유토피아의 어미,65,Virgin Mother Glass Ground Explode,주문,"물리 873–1,309",6초,,https://poe2db.tw/kr/Mother_of_Utopia
+유토피아의 어미,65,Virgin Mother Basic Projectile,주문 · 투사체,물리 244–366,4초,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Mother_of_Utopia
+유황 게,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Brimstone_Crab
+유황 게,65,Death Mortar,주문 · 투사체,화염 115–173,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다.,https://poe2db.tw/kr/Brimstone_Crab
+유황 게,65,Spray Mortar,주문 · 투사체,화염 115–173,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 투사체 개수 변경 불가,https://poe2db.tw/kr/Brimstone_Crab
+유황 게,65,Firehose,주문,화염 105–157,8초,적을 기절시킬 수 없음,https://poe2db.tw/kr/Brimstone_Crab
+유황 게,65,Flamethrower,주문,화염 105–157,4.75초,인화성 강도 100% 증가,https://poe2db.tw/kr/Brimstone_Crab
+육식 여왕,68,Charge,공격,573–860,,명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/The_Carnivorous_Queen
+육식 여왕,68,Leap Impact,공격,478–716,,,https://poe2db.tw/kr/The_Carnivorous_Queen
+육식 여왕,68,Melee,공격,382–573,,,https://poe2db.tw/kr/The_Carnivorous_Queen
+육식 여왕,68,Expedition Ant Carrier Charge,공격 · 돌진,76.4–115,14초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/The_Carnivorous_Queen
+육식 여왕,68,Pounce,주문 · 범위,,,1초마다 239.1의 물리 피해를 줌,https://poe2db.tw/kr/The_Carnivorous_Queen
+윤기 나는 망상,65,Doryani Buff Beam,공격,170–255,,,https://poe2db.tw/kr/Gleaming_Delusion
+윤기 나는 망상,65,Doryani Lightning Beam,주문 · 투사체,번개 43.6–131,,,https://poe2db.tw/kr/Gleaming_Delusion
+윤기 나는 망상,65,Projectile,주문,,,관통 불가,https://poe2db.tw/kr/Gleaming_Delusion
+융합된 사고,65,Explode,주문,물리 105–157,,,https://poe2db.tw/kr/Melded_Thought
+융합된 사고,65,Doryani Basic Projectile,주문 · 투사체,번개 43.6–131,,,https://poe2db.tw/kr/Melded_Thought
+융합된 사고,65,Beam,주문,물리 69.8–105,,,https://poe2db.tw/kr/Melded_Thought
+융합된 사고,65,Doryani Head Blood Pool,주문 · 범위,,,1초마다 242.4의 물리 피해를 줌,https://poe2db.tw/kr/Melded_Thought
+융해된 검사,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Fused_Swordsman
+이름 없는 거주자,68,Melee,공격,317–476,,,https://poe2db.tw/kr/Nameless_Dweller
+이름 없는 거주자,68,Explode Blood,주문,물리 536–804,,명중 시 적 이동 방해,https://poe2db.tw/kr/Nameless_Dweller
+이름 없는 거한,68,Demon Hulk Slam,공격,"746–1,118",6초,근접 타격 범위 +1.2미터,https://poe2db.tw/kr/Nameless_Hulk
+이름 없는 거한,68,Demon Hulk Slam Triggered,공격,466–699,,근접 타격 범위 +1.2미터,https://poe2db.tw/kr/Nameless_Hulk
+이름 없는 거한,68,Melee,공격,373–559,,,https://poe2db.tw/kr/Nameless_Hulk
+이름 없는 거한,68,Bramble Hulk Slam Leap,공격 · 돌진,261–391,8.5초,,https://poe2db.tw/kr/Nameless_Hulk
+이름 없는 공포,68,Melee,공격,252–378,,,https://poe2db.tw/kr/Nameless_Horror
+이름 없는 공포,68,Primordial Monster 3 Leap,공격,95.8–144,,,https://poe2db.tw/kr/Nameless_Horror
+이름 없는 공포,68,Ritual Primordial Bat Screech,주문,물리 115–172,,,https://poe2db.tw/kr/Nameless_Horror
+이름 없는 굴착자,68,Impact,공격,582–874,,,https://poe2db.tw/kr/Nameless_Burrower
+이름 없는 굴착자,68,Melee 외 1개,공격,466–699,,,https://poe2db.tw/kr/Nameless_Burrower
+이름 없는 굴착자,68,Spit,공격 · 투사체,466–699,,,https://poe2db.tw/kr/Nameless_Burrower
+이름 없는 굴착자,68,Vacuume,주문,,,이동 방해 지속시간 50% 감소 / 명중 시 적 이동 방해,https://poe2db.tw/kr/Nameless_Burrower
+이름 없는 역병동물,68,Melee 외 1개,공격,140–210,,,https://poe2db.tw/kr/Nameless_Vermin
+이름 없는 임프,68,Melee,공격,131–196,,,https://poe2db.tw/kr/Nameless_Imp
+이름 없는 잠복자,68,Melee 외 1개,공격,242–364,,,https://poe2db.tw/kr/Nameless_Lurker
+이름 없는 잠복자,68,Bramble Rhoa Table Charge,공격 · 돌진,242–364,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Nameless_Lurker
+익사자,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Drowned
+익사한 망령,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Drowned_Spectre
+익사한 망령,68,Suicide Explosion,주문,냉기 421–631,,,https://poe2db.tw/kr/Drowned_Spectre
+익사한 탐험가,65,Melee,공격,164–304,,,https://poe2db.tw/kr/Drowned_Explorer
+익사한 포복자,65,Swipe,공격,306–458,,,https://poe2db.tw/kr/Drowned_Crawler
+익사한 포복자,65,Melee Combo,공격,255–382,,,https://poe2db.tw/kr/Drowned_Crawler
+일군 숲,68,Melee,공격,287–431,,,https://poe2db.tw/kr/Cultivated_Grove
+일스 분출꾼,68,Blast Final,공격,541–810,,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Ylth_Spewer
+일스 분출꾼,68,Melee Unique,공격,392–587,,,https://poe2db.tw/kr/Ylth_Spewer
+일스 분출꾼,68,Blast,공격,392–587,10초,공격 속도 22% 증폭,https://poe2db.tw/kr/Ylth_Spewer
+일스 분출꾼,68,Blast,공격,294–440,,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Ylth_Spewer
+일스 분출꾼,68,Cold Breath,주문,냉기 76.5–115,,유발하는 냉각의 강도 20% 증폭,https://poe2db.tw/kr/Ylth_Spewer
+일스 포박꾼,68,Melee Combo,공격,224–336,,,https://poe2db.tw/kr/Ylth_Grabber
+일스 포박꾼,68,Expedition 2 Octopus Slam,공격,213–319,2초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Ylth_Grabber
+일스 포식자,68,Melee,공격,242–364,,,https://poe2db.tw/kr/Ylth_Eater
+일어난 농장 일꾼,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Risen_Farmhand
+일어난 마라케스,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Risen_Maraketh
+일어난 전율가,8,Melee,공격,14–21,,,https://poe2db.tw/kr/Risen_Rattler
+잊혀진 메두신,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Forgotten_Medusine
+잊혀진 메두신,65,Fallen Solaris Vomit Impact,주문,물리 122–183,,명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/Forgotten_Medusine
+잊혀진 메두신,65,Solaris Monster Vomit,주문 · 투사체,카오스 14.1–21.1,,,https://poe2db.tw/kr/Forgotten_Medusine
+잊혀진 사티루스,65,Melee 외 2개,공격,195–293,,,https://poe2db.tw/kr/Forgotten_Satyr
+잊혀진 추적자,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Forgotten_Stalker
+잊혀진 추적자,65,Fallen Stalker Flicker,공격,187–280,5초,명중하는 대상에게 33%의 확률로 실명 유발,https://poe2db.tw/kr/Forgotten_Stalker
+잊혀진 포복자,65,Melee,공격,153–229,,,https://poe2db.tw/kr/Forgotten_Crawler
+잊혀진 포복자,65,Fallen God Crawler Beam,공격,153–229 + 번개 65.5–196,6초,50% 증폭된 피해를 준 것처럼 적에게 감전 유발,https://poe2db.tw/kr/Forgotten_Crawler
+잊혀진 포복자,65,Lightning,주문,번개 196–589,,200% 증폭된 피해를 준 것처럼 적에게 감전 유발,https://poe2db.tw/kr/Forgotten_Crawler
+잊힌 사람들의 토벌자,65,Bone Cultist Whip,공격,401–602,6초,근접 타격 범위 +3미터,https://poe2db.tw/kr/Lost_Men_Subjugator
+잊힌 사람들의 토벌자,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Lost_Men_Subjugator
+장갑을 두른 기생충,53,Melee,공격,92–138,,,https://poe2db.tw/kr/Armoured_Parasite
+장갑을 두른 렉스,65,Faridun Lizard Tail Slam,공격,330–493,8초,근접 공격 시 출혈 유발,https://poe2db.tw/kr/Armoured_Rhex
+장갑을 두른 렉스,65,Melee,공격,206–308,,,https://poe2db.tw/kr/Armoured_Rhex
+재건자,68,Attack,공격,205–308 + 번개 132–395,,감전 확률 15% 증폭,https://poe2db.tw/kr/Reconstructor
+재건자,68,Beam 외 1개,공격,205–308 + 번개 108–323,,감전 확률 15% 증폭,https://poe2db.tw/kr/Reconstructor
+재규어 사역수,68,Vaal Jaguar Minion Impact,공격,336–504,,,https://poe2db.tw/kr/Jaguar_Familiar
+재규어 사역수,68,Melee,공격,269–403,,,https://poe2db.tw/kr/Jaguar_Familiar
+재투성이 거미,65,Harvest Sabre Spider Dual Strike,공격,214–321,4초,,https://poe2db.tw/kr/Cinder_Spider
+재투성이 거미,65,Leap,공격,199–298,,,https://poe2db.tw/kr/Cinder_Spider
+재투성이 거미,65,Lacerate Left 외 1개,공격,153–229,,,https://poe2db.tw/kr/Cinder_Spider
+재투성이 거미,65,Leap,공격 · 돌진,153–229,3초,,https://poe2db.tw/kr/Cinder_Spider
+재투성이 거미,65,Lacerate Right,공격,15.3–22.9,,,https://poe2db.tw/kr/Cinder_Spider
+잽싼 골렘,65,Melee,공격,102–153,,,https://poe2db.tw/kr/Skitter_Golem
+잽싼 지뢰,68,Detonate,주문 · 범위,번개 239–717,,,https://poe2db.tw/kr/Skitter_Mine
+적의,68,Melee,공격,90–134,,,https://poe2db.tw/kr/Malice
+적의,68,Delirium Spiker Death Spike,주문 · 투사체,물리 76.5–115,,일반적인 몬스터 박격포 스킬입니다. 몬스터 투사체와 같지만 충격 효과를 가집니다. / 투사체 5개 추가 발사 / 물리 피해의 50%를 냉기 피해로 전환 / 원형으로 투사체 발사,https://poe2db.tw/kr/Malice
+전갈 원숭이,65,Melee Combo,공격,136–204,,,https://poe2db.tw/kr/Scorpion_Monkey
+전갈 원숭이,65,1 외 4개,주문,,,시전 속도 20% 감소,https://poe2db.tw/kr/Scorpion_Monkey
+전사 초월자,65,Melee Combo,공격,255–382,,,https://poe2db.tw/kr/Warrior_Transcendent
+정의로운 도끼병,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Righteous_Axewielder
+정의로운 도끼병,65,Twilight Order Convert Righteous Fire Explosion,주문,물리 419–628,9초,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Righteous_Axewielder
+조각된 갈고리 춤꾼,65,Melee,공격,212–319,,,https://poe2db.tw/kr/Carved_Hook_Dancer
+조각된 갈고리 춤꾼,65,Combo,공격,212–319,8초,,https://poe2db.tw/kr/Carved_Hook_Dancer
+족쇄에 묶인 갈고리,68,Melee,공격,233,,,https://poe2db.tw/kr/Fettered_Hook
+족쇄에 묶인 거미,68,Melee Combo 외 3개,공격,401–601,,,https://poe2db.tw/kr/Fettered_Spider
+족쇄에 묶인 거미,68,Spit,공격 · 투사체,401–601,5초,,https://poe2db.tw/kr/Fettered_Spider
+족쇄에 묶인 괴수,68,Cleansed Monstrosity Railgun,공격 · 투사체,"914–1,372",15초,,https://poe2db.tw/kr/Fettered_Monstrosity
+족쇄에 묶인 괴수,68,Melee,공격,425–638,,,https://poe2db.tw/kr/Fettered_Monstrosity
+족쇄에 묶인 괴수,68,Sanctified Monstrosity Pus Ground,주문 · 범위,,,1초마다 212.6의 카오스 피해를 줌,https://poe2db.tw/kr/Fettered_Monstrosity
+족쇄에 묶인 낫,68,Sanctified Scythe Impact 외 1개,공격,615–922,,,https://poe2db.tw/kr/Fettered_Scythe
+족쇄에 묶인 낫,68,Melee,공격,410–615,,,https://poe2db.tw/kr/Fettered_Scythe
+족쇄에 묶인 도리깨,68,Melee Combo,공격,298–448,,,https://poe2db.tw/kr/Fettered_Thresher
+족쇄에 묶인 몸부림꾼,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Fettered_Writher
+족쇄에 묶인 뱀,68,Sanctified Snake Slam,공격,481–722,,,https://poe2db.tw/kr/Fettered_Snake
+족쇄에 묶인 뱀,68,Melee,공격,362–543,,,https://poe2db.tw/kr/Fettered_Snake
+족쇄에 묶인 뱀,68,Cooldown 10,공격,362–543,10초,,https://poe2db.tw/kr/Fettered_Snake
+족쇄에 묶인 장악자,68,Melee Combo,공격,270–406,,,https://poe2db.tw/kr/Fettered_Grasper
+족쇄에 묶인 장악자,68,Sanctified Tentacle Projectile,공격 · 투사체,216–325,8초,투사체 2개 추가 발사,https://poe2db.tw/kr/Fettered_Grasper
+족쇄에 묶인 장악자,68,Sanctified Snake Long Range,공격,108–162,,,https://poe2db.tw/kr/Fettered_Grasper
+종양투성이 채찍질하는 자,65,Melee,공격,238–357,,,https://poe2db.tw/kr/Tumourous_Lasher
+종양투성이 채찍질하는 자,65,Creepy Mout Vomit Proj,공격 · 투사체,238–357,6초,,https://poe2db.tw/kr/Tumourous_Lasher
+종양투성이 채찍질하는 자,65,Creepy Mout Vomit Impact,공격,157–236,,명중 시 준 피해의 33%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Tumourous_Lasher
+주운 해골,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Scavenged_Skeleton
+죽음의 기사,14,Slam,공격,82–152,8초,공격 속도 20% 감폭,https://poe2db.tw/kr/Death_Knight
+죽음의 기사,14,Melee,공격,41–76,,,https://poe2db.tw/kr/Death_Knight
+증오하는 그것,79,Melee Combo Brequel,공격,519–778,,,https://poe2db.tw/kr/It_That_Hates
+증오하는 그것,79,Elite Fallen Lunaris Monster Melee Flurry,공격,156–233,,물리 피해의 25%를 카오스 피해로 전환,https://poe2db.tw/kr/It_That_Hates
+증오하는 그것,79,Chaos Spark,주문 · 투사체,카오스 344–516,10초,투사체 속도 10% 감소 / 투사체 5개 추가 발사,https://poe2db.tw/kr/It_That_Hates
+증오하는 그것,79,SGL Breach Elite Fallen Lunaris Monster Chaos Quicksand,주문,카오스 58.2–87.3,10초,,https://poe2db.tw/kr/It_That_Hates
+증오하는 그것,79,CG Breach Elite Fallen Lunaris Monster Chaos Quicksand, · 범위,,,1초마다 5.7의 카오스 피해를 줌,https://poe2db.tw/kr/It_That_Hates
+지속되는 굶주림,65,Melee Combo,공격,170–255,,,https://poe2db.tw/kr/Persistent_Hunger
+지옥불 사냥개,68,Minion Melee,공격,204–379,,,https://poe2db.tw/kr/Infernal_Hound
+지옥불 사냥개,68,Player Hell Hound Suicide Explode,주문,"화염 8,412–12,617",,활성화하면 지옥불 사냥개 중 한 마리에게 대상을 향해 돌진하라고 명령합니다. 지옥불 사냥개는 대상에게 달려들며 폭발하여 대량의 화염 피해를 줍니다. / 폭발 반경 1.9미터,https://poe2db.tw/kr/Infernal_Hound
+지키는 그것,79,Breach Elite Bone Projectile,주문 · 투사체,냉기 318–476,,,https://poe2db.tw/kr/It_That_Guards
+지키는 그것,79,Breach Elite Bonestorm,주문,냉기 159–238,8초,동결 축적 66% 증폭,https://poe2db.tw/kr/It_That_Guards
+진흙 복제,68,Golem Slam,공격,370–554,4초,,https://poe2db.tw/kr/Mud_Simulacrum
+진흙 복제,68,Melee,공격,308–462,,,https://poe2db.tw/kr/Mud_Simulacrum
+집게분쇄자,46,Barnacle Parasite Crab Freeze Puncture,공격,244–366,6초,물리 피해의 80%를 냉기 피해로 전환 / 동결 축적 300% 증폭,https://poe2db.tw/kr/Clawcrunch
+집게분쇄자,46,Melee 외 1개,공격,163–244,,,https://poe2db.tw/kr/Clawcrunch
+짓무른 기념물,68,Statue L Ightning Strike,주문,번개 47.8–144,,,https://poe2db.tw/kr/Oozing_Monument
+찢는 그것,79,Melee,공격,311–467,,,https://poe2db.tw/kr/It_That_Shreds
+찢는 그것,79,Breach Fodder Tooth Zone,주문,물리 450–675,8초,,https://poe2db.tw/kr/It_That_Shreds
+차우 잡종견,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Chaw_Mongrel
+참회의 운반자,65,Burdened Wretch Slam Unique,공격,"918–1,377",,근접 타격 범위 +4미터,https://poe2db.tw/kr/Bearer_of_Penitence
+참회의 운반자,65,Slam 외 7개,공격,612–918,,,https://poe2db.tw/kr/Bearer_of_Penitence
+창 낚시꾼,68,Disengage Strike,공격,213–320,15초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Spearfisher
+창 낚시꾼,68,Melee Cold Combo 35,공격,194–291,,물리 피해의 35%를 냉기 피해로 전환,https://poe2db.tw/kr/Spearfisher
+창 낚시꾼,68,Spear Throw,주문 · 투사체,물리 252–379,6초,물리 피해의 60%를 냉기 피해로 전환,https://poe2db.tw/kr/Spearfisher
+창백한 물보행자,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Pale_Waterwalker
+창백한 미덕,68,Melee,공격,160–241,,,https://poe2db.tw/kr/Pale_Virtue
+창백한 봉합 추적자,65,Melee 3 외 1개,공격,272–408,,,https://poe2db.tw/kr/Pale-stitched_Stalker
+창백한 소금물 뱉는 자,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Pale_Brinesplitter
+창백한 종,68,Melee Combo 외 1개,공격,214–322,,,https://poe2db.tw/kr/Pale_Servitor
+창백한 종,68,Charge Explosion,주문,번개 191–574,,,https://poe2db.tw/kr/Pale_Servitor
+창백한 지천사,68,Hellscape Pale Hammerhead,주문 · 투사체,물리 188–281,,모든 대상 관통 / 명중 시 50%의 확률로 출혈 유발,https://poe2db.tw/kr/Pale_Cherubim
+창백한 천사,68,Lightning Bolt Spammable Left 외 1개,공격,438–657 + 번개 35.9–108,,시전 속도 15% 증폭,https://poe2db.tw/kr/Pale_Angel
+창백한 천사,68,Elite Omega Beam,주문,번개 294–882,10초,,https://poe2db.tw/kr/Pale_Angel
+창백한 천사,68,Elite Bolt Impact,주문,번개 144–430,,,https://poe2db.tw/kr/Pale_Angel
+창백한 치천사,68,Stabby Sky Stab,공격,550–826,8초,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Pale_Seraphim
+창백한 치천사,68,Elite Sky Stab,공격,459–689,,감전 확률 50% 증폭,https://poe2db.tw/kr/Pale_Seraphim
+창백한 치천사,68,Web,공격,367–551,,,https://poe2db.tw/kr/Pale_Seraphim
+창백한 치천사,68,Melee Lightning,공격,367–551,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Pale_Seraphim
+창백한 치천사,68,Melee Lightning Combo 35,공격,367–551,,물리 피해의 35%를 번개 피해로 전환,https://poe2db.tw/kr/Pale_Seraphim
+창백한 치천사,68,Elite 2 Charge,공격 · 돌진,110–165,8초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Pale_Seraphim
+창백한 치천사,68,Elite 2 Charge,주문,번개 287–861,,,https://poe2db.tw/kr/Pale_Seraphim
+창백한 파도파괴자,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Pale_Tidecrasher
+창백한 파도파괴자,65,Walker Wave,주문,냉기 307–461,8초,밀어내기 거리 175% 증가 / 적을 밀어냄,https://poe2db.tw/kr/Pale_Tidecrasher
+창운반자 혈족,65,Melee Combo,공격,127–191,,,https://poe2db.tw/kr/Spearbearer_Kin
+창운반자 혈족,65,Goblin Spear Throw,공격 · 투사체,127–191,,,https://poe2db.tw/kr/Spearbearer_Kin
+채광가 혈족,68,Melee,공격,121–182,,,https://poe2db.tw/kr/Prospector_Kin
+채광가 혈족,68,Goblin Miner Rock Throw,공격 · 투사체,121–182,,물리 피해의 40%를 번개 피해로 전환,https://poe2db.tw/kr/Prospector_Kin
+채찍질하는 그것,79,Breach Elite Bleed Tentacle,공격,"806–1,208",5초,명중 시 힘줄 절단 / 명중 시 준 피해의 250%와 동일한 타락한 피 유발,https://poe2db.tw/kr/It_That_Lashes
+채찍질하는 그것,79,Melee Combo Brequel,공격,537–805,,,https://poe2db.tw/kr/It_That_Lashes
+채찍질하는 그것,79,Counts Guard Bloater Tentacle Hit,공격,537–805,,적에게 적용되는 기절 지속시간 200% 증가 / 기절 축적 1000% 증가,https://poe2db.tw/kr/It_That_Lashes
+척추강탈꾼,65,Melee,공격,156–234,,,https://poe2db.tw/kr/Spinesnatcher
+철 저격수,65,Melee Combo,공격,238–357,,,https://poe2db.tw/kr/Iron_Sharpshooter
+철 저격수,65,MPA Counts Guard Spike,공격 · 투사체,202–303,7초,투사체 6개 추가 발사,https://poe2db.tw/kr/Iron_Sharpshooter
+철 저격수,65,Sniper Laser Damage,주문,카오스 140–209,,,https://poe2db.tw/kr/Iron_Sharpshooter
+철 집행자,15,Melee 외 1개,공격,39–58,,,https://poe2db.tw/kr/Iron_Enforcer
+철 집행자,15,Counts Guard Bloater Tentacle Hit,공격,39–58,,적에게 적용되는 기절 지속시간 200% 증가 / 기절 축적 1000% 증가,https://poe2db.tw/kr/Iron_Enforcer
+촉수,68,Melee,공격,291,,,https://poe2db.tw/kr/Tentacle
+충격칼날 구조물,68,Lightning Slam,공격,321–483,,주는 피해 42.65% 증폭 / 물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/Shockblade_Construct
+충격칼날 구조물,68,Charge Impact,공격,321–483,,주는 피해 30% 감폭 / 물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/Shockblade_Construct
+충격칼날 구조물,68,Physical Slam,공격,278–419,6초,,https://poe2db.tw/kr/Shockblade_Construct
+충격칼날 구조물,68,Melee,공격,214–322,,,https://poe2db.tw/kr/Shockblade_Construct
+충격칼날 구조물,68,Lightning Charge,공격 · 돌진,214–322,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 주는 피해 30% 감폭 / 물리 피해의 50%를 번개 피해로 전환 / 이동 속도 356% 증가,https://poe2db.tw/kr/Shockblade_Construct
+충실한 궁수,65,Rain Arrow Explode,공격,276–414,,물리 피해의 85%를 화염 피해로 전환,https://poe2db.tw/kr/Faithful_Archer
+충실한 궁수,65,Basic Arrow,공격 · 투사체,236–355,,물리 피해의 30%를 화염 피해로 전환 / 공격 속도 12% 감폭,https://poe2db.tw/kr/Faithful_Archer
+치장된 기형물,65,Melee 3 외 1개,공격,272–408,,,https://poe2db.tw/kr/Adorned_Miscreation
+치장된 딱정벌레,65,Melee,공격,144–217,,,https://poe2db.tw/kr/Adorned_Beetle
+치장된 딱정벌레,65,Lightning Nova,주문,번개 131–393,,,https://poe2db.tw/kr/Adorned_Beetle
+카멜레온 비룡,46,Melee Combo,공격,112–169,,,https://poe2db.tw/kr/Chameleon_Drake
+카멜레온 비룡,46,River Taniwha Cloud Spray,주문,카오스 23.6–35.4,4.5초,,https://poe2db.tw/kr/Chameleon_Drake
+카멜레온 비룡,46,River Taniwha Poison Ground,주문 · 범위,,,1초마다 103.7의 카오스 피해를 줌 / 효과 범위 75% 감폭,https://poe2db.tw/kr/Chameleon_Drake
+칼날채찍 초월자,65,Melee Combo 외 1개,공격,221–331,,,https://poe2db.tw/kr/Bladelash_Transcendent
+케르베로스 박쥐,68,Leap Slam Impact,공격,429–643,,,https://poe2db.tw/kr/Cerberic_Bat
+케르베로스 박쥐,68,Melee,공격,373–559,,,https://poe2db.tw/kr/Cerberic_Bat
+케르베로스 박쥐,68,Leap Slam,공격 · 돌진,373–559,10초,기절할 수 없음,https://poe2db.tw/kr/Cerberic_Bat
+케르베로스 박쥐,68,Tri Head Lizard Posion Spray,공격 · 투사체,373–559,,투사체 개수 변경 불가 / 투사체 +1개 발사 / 모든 대상 관통,https://poe2db.tw/kr/Cerberic_Bat
+케르베로스 박쥐,68,Sonic Blast Single,주문,화염 95.7–144,,점화 강도 150% 증폭,https://poe2db.tw/kr/Cerberic_Bat
+케르베로스 박쥐,68,Poison Blast Single,주문,물리 49.7–74.6,,,https://poe2db.tw/kr/Cerberic_Bat
+케르베로스 박쥐,68,Poison Ground,주문 · 범위,,,1초마다 239.1의 물리 피해를 줌,https://poe2db.tw/kr/Cerberic_Bat
+코끼리 거북이,65,Stomp,공격,562–842,,,https://poe2db.tw/kr/Elephant_Tortoise
+코끼리 거북이,65,Cascade,공격,520–780,,,https://poe2db.tw/kr/Elephant_Tortoise
+코끼리 거북이,65,Melee 외 1개,공격,416–624,,,https://poe2db.tw/kr/Elephant_Tortoise
+코끼리 거북이,65,180 Right Slam,공격,,,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Elephant_Tortoise
+코끼리 거북이,65,90 Left Attack 외 7개,공격,,3.25초,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Elephant_Tortoise
+코끼리 거북이,65,45 Left Attack 외 3개,주문,,,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Elephant_Tortoise
+쿼드릴라 병장,68,Rect Slam,공격,"2,586–3,876",,,https://poe2db.tw/kr/Quadrilla_Sergeant
+쿼드릴라 병장,68,Sunder,공격,"1,293–1,938",,,https://poe2db.tw/kr/Quadrilla_Sergeant
+쿼드릴라 병장,68,Melee Boss 외 1개,공격,"862–1,292",,,https://poe2db.tw/kr/Quadrilla_Sergeant
+쿼드릴라 병장,68,Cleave Left 외 1개,공격,"862–1,292",6.5초,,https://poe2db.tw/kr/Quadrilla_Sergeant
+쿼드릴라 병장,68,Spin,공격,"862–1,292",16초,,https://poe2db.tw/kr/Quadrilla_Sergeant
+쿼드릴라 병장,68,Commando Roll,공격,172–258,8초,,https://poe2db.tw/kr/Quadrilla_Sergeant
+크레스 기생충,53,Melee,공격,80–121,,,https://poe2db.tw/kr/Kreth_Parasite
+크렐 목뜯이,68,Tumour Spider Leap Impact,공격,308–462,,,https://poe2db.tw/kr/Krell_Throatgnasher
+크렐 목뜯이,68,Melee,공격,205–308,,,https://poe2db.tw/kr/Krell_Throatgnasher
+크렐 목뜯이,68,Tumour Spider Leap,공격 · 돌진,205–308,8초,,https://poe2db.tw/kr/Krell_Throatgnasher
+크렐 살점파개,68,2 Shakari Tail Swipe,공격,"676–1,014",6초,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Krell_Fleshgouger
+크렐 살점파개,68,Slam,공격,629–944,10초,물리 피해의 60%를 화염 피해로 전환 / 유발하는 인화성 강도 25% 증폭,https://poe2db.tw/kr/Krell_Fleshgouger
+크렐 살점파개,68,2 Shakari Basic Melee,공격,396–594,,공격 속도 20% 증폭,https://poe2db.tw/kr/Krell_Fleshgouger
+크렐 살점파개,68,Fire Ground,주문 · 범위,,,1초마다 172.7의 화염 피해를 줌,https://poe2db.tw/kr/Krell_Fleshgouger
+큰까마귀 때까치,46,Melee Combo,공격,112–169,,,https://poe2db.tw/kr/Raven_Shrike
+큰까마귀 때까치,46,Screech,주문,물리 29.9–44.8,6초,,https://poe2db.tw/kr/Raven_Shrike
+큰턱 악마,5,Melee,공격,10–15,,,https://poe2db.tw/kr/Maw_Demon
+큰턱 악마,5,Pale Frog Shield Charge,공격 · 돌진,10–15,5초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 공격 속도 15% 증가 / 최대 돌진 거리에서 적의 기절 한계치 감소 50% 증가 / 최대 돌진 거리에서 명중 시 피해 20% 증폭 / 이동 속도 50% 증가,https://poe2db.tw/kr/Maw_Demon
+키 큰 보행자 혈족,65,Melee 외 1개,공격,153–229,,,https://poe2db.tw/kr/Tallwalker_Kin
+키나라,68,Kinahra Charged Projectile,공격 · 투사체,309–464,6초,물리 피해의 50%를 번개 피해로 전환,https://poe2db.tw/kr/Kinarha
+키나라,68,Kinahra Shuriken,공격,224–336,,물리 피해의 50%를 번개 피해로 전환 / 근접 타격 범위 +5미터,https://poe2db.tw/kr/Kinarha
+키나라,68,Melee 외 1개,공격,224–336,,,https://poe2db.tw/kr/Kinarha
+키타바의 부랑자,57,Melee,공격,126–235,,,https://poe2db.tw/kr/Derelict_of_Kitava
+타님,30,Melee,공격,58–86,,,https://poe2db.tw/kr/Tanim
+타락한 시신,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Corrupted_Corpse
+타락한 절단자,65,Melee Combo,공격,170–255,,,https://poe2db.tw/kr/Corrupted_Mutilator
+타살리오 고기잡이,68,Melee 외 1개,공격,224–336,,,https://poe2db.tw/kr/Tasalio_Trawler
+타살리오 고기잡이,68,Throw Trap,공격 · 투사체,224–336,10초,,https://poe2db.tw/kr/Tasalio_Trawler
+타살리오 고기잡이,68,Teleport Nova 외 1개,주문,냉기 14.6–21.8,,,https://poe2db.tw/kr/Tasalio_Trawler
+타호아 신비학자,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Tawhoa_Mystic
+타호아 신비학자,68,Projectile,주문 · 투사체,물리 191–287,,투사체 2개 추가 발사,https://poe2db.tw/kr/Tawhoa_Mystic
+타호아 신비학자,68,Projectile Impact Wall 외 1개,주문,물리 191–287,,,https://poe2db.tw/kr/Tawhoa_Mystic
+타호아의 멧돼지,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Tawhoas_Boar
+타호아의 멧돼지,68,Tawhoa Boar Charge,공격 · 돌진,186–280,15초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Tawhoas_Boar
+타호아의 투아타라,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Tawhoas_Tuatara
+타호아의 투아타라,68,Tawhoa Tuatara Tail Slam,공격,186–280,8초,,https://poe2db.tw/kr/Tawhoas_Tuatara
+탐식하는 벌레,65,Flesh Eater Bloody Chomp,공격,265–398,,유발하는 출혈의 강도 30% 증폭 / 명중 시 50%의 확률로 출혈 유발,https://poe2db.tw/kr/Gluttonous_Worm
+탐식하는 벌레,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Gluttonous_Worm
+탐욕적인 늑대인간,13,Melee,공격,21–31,,,https://poe2db.tw/kr/Voracious_Werewolf
+태고의 비명자,65,Melee,공격,229–344,,,https://poe2db.tw/kr/Primordial_Shrieker
+태고의 비명자,65,3 Leap,공격,87–131,,,https://poe2db.tw/kr/Primordial_Shrieker
+태고의 비명자,65,Bat Screech,주문,번개 37.1–111,,,https://poe2db.tw/kr/Primordial_Shrieker
+태양의 기사,65,Expedition Death Knight Slam,공격,"572–1,062",4초,물리 피해의 20%를 냉기 피해로 전환,https://poe2db.tw/kr/Knight_of_the_Sun
+태양의 기사,65,Expedition Death Knight Nova,공격,"572–1,062",2.5초,물리 피해의 20%를 냉기 피해로 전환,https://poe2db.tw/kr/Knight_of_the_Sun
+태양의 기사,65,Melee,공격,327–607,,,https://poe2db.tw/kr/Knight_of_the_Sun
+태양의 사제,65,Vaal Sun Apparition Basic Proj,주문 · 투사체,화염 199–298,,,https://poe2db.tw/kr/Priest_of_the_Sun
+태양의 사제,65,Vaal Sun Apparition Laser,주문,화염 73.3–110,20초,적을 기절시킬 수 없음,https://poe2db.tw/kr/Priest_of_the_Sun
+테라코타 병사,22,Melee,공격,42–63,,,https://poe2db.tw/kr/Terracotta_Soldier
+통제하는 그것,79,Lightning Bolt Spammable Left 외 1개,공격,519–778,,,https://poe2db.tw/kr/It_That_Controls
+통제하는 그것,79,Spirit Bomb Impact,주문,화염 582–873,,,https://poe2db.tw/kr/It_That_Controls
+통제하는 그것,79,Bolt Impact 외 1개,주문,화염 238–357,,,https://poe2db.tw/kr/It_That_Controls
+투명,68,Titan Boss Laser Impact,주문,화염 118–178,,,https://poe2db.tw/kr/Invisible
+투석,68,Conquerors Catapult Fire,공격 · 투사체,186–280,,,https://poe2db.tw/kr/Catapult
+파리둔 검사,65,Melee Combo,공격,204–306,,,https://poe2db.tw/kr/Faridun_Swordsman
+파리둔 검의 무희,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Faridun_Bladedancer
+파리둔 검의 무희,65,Whirling Blades,공격 · 돌진,150–224,5초,나선형으로 돌진하여 무기 피해를 줍니다. 단검과 클로 한손 검으로만 사용할 수 있습니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Faridun_Bladedancer
+파리둔 도살자,65,Dash Slam 외 1개,공격,"680–1,020",,,https://poe2db.tw/kr/Faridun_Butcher
+파리둔 도살자,65,Melee 외 2개,공격,340–510,,,https://poe2db.tw/kr/Faridun_Butcher
+파리둔 도살자,65,Sweep,공격,,5초,근접 타격 범위 +1.6미터,https://poe2db.tw/kr/Faridun_Butcher
+파리둔 바람절단자,32,Melee Combo,공격,55–82,,,https://poe2db.tw/kr/Faridun_Wind-slicer
+파리둔 보병,65,Melee Combo,공격,187–280,,,https://poe2db.tw/kr/Faridun_Infantry
+파리둔 신참,65,Melee Combo,공격,136–204,,,https://poe2db.tw/kr/Faridun_Neophyte
+파리둔 여창병,68,Spear Fighter Woman Runemarked Beam Spear Impact,공격,"932–1,398",,물리 피해의 80%를 번개 피해로 전환 / 감전 확률 50% 증폭,https://poe2db.tw/kr/Faridun_Spearwoman
+파리둔 여창병,68,Melee Combo 외 4개,공격,466–699,,,https://poe2db.tw/kr/Faridun_Spearwoman
+파리둔 여창병,68,Spear Stab 1 외 1개,공격,233–350,,,https://poe2db.tw/kr/Faridun_Spearwoman
+파리둔 여창병,68,Spear Fighter Woman Runemarked Beam Spear Pulse,주문,번개 69.3–208,,,https://poe2db.tw/kr/Faridun_Spearwoman
+파리둔 중보병,65,Melee Combo,공격,204–306,,,https://poe2db.tw/kr/Faridun_Heavy_Infantry
+파리둔 창병,65,Melee Combo,공격,204–306,,,https://poe2db.tw/kr/Faridun_Spearman
+파리둔 투창병,65,Melee,공격,178–268,,,https://poe2db.tw/kr/Faridun_Javelineer
+파리둔 투창병,65,Javelin Throw,공격 · 투사체,178–268,,,https://poe2db.tw/kr/Faridun_Javelineer
+파리둔 포복자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Faridun_Crawler
+파리둔 포복자,65,Farudin Crawler Spear Slam,공격,170–255,,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Faridun_Crawler
+파리둔 포복자,65,Farudin Crawler Delayed Strike,주문,번개 8.8–26.3,,물리 피해의 60%를 번개 피해로 전환,https://poe2db.tw/kr/Faridun_Crawler
+파리둔 풋내기,65,Melee Combo 외 1개,공격,136–204,,,https://poe2db.tw/kr/Faridun_Fledgling
+파리둔 풋내기,65,Mutewind Girl Ghost Spear,공격 · 투사체,136–204,,모든 대상 관통,https://poe2db.tw/kr/Faridun_Fledgling
+파멸 어린나무,35,Mortar Impact 외 1개,주문,물리 86.3–130,,명중 시 100%의 확률로 중독 유발,https://poe2db.tw/kr/Bane_Sapling
+파멸 어린나무,35,Sapling,주문 · 투사체,물리 37–55.5,2초,,https://poe2db.tw/kr/Bane_Sapling
+팽창한 사냥감,65,Tumour Statue 3 Puncture,공격,265–398,,출혈 유발,https://poe2db.tw/kr/Distended_Quarry
+팽창한 사냥감,65,Melee,공격,204–306,,,https://poe2db.tw/kr/Distended_Quarry
+폐기된 프로토타입,68,Melee,공격,186–280,,,https://poe2db.tw/kr/The_Discarded_Prototype
+폐기된 프로토타입,68,Watcher Eye Laser,주문,번개 144–430,,,https://poe2db.tw/kr/The_Discarded_Prototype
+포복자 파수꾼,68,Vaal Construct Skitterbot Grenade Explode,주문,화염 352–528,,,https://poe2db.tw/kr/Crawler_Sentinel
+포복자 파수꾼,68,Vaal Skitterbot,주문,,4초,투사체 3개 추가 발사 / 3회 연쇄,https://poe2db.tw/kr/Crawler_Sentinel
+포복자 파수꾼,68,Patrol End Turn,주문,,,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Crawler_Sentinel
+포복자 파수꾼,68,Fire Grenades,주문,,4초,밀려날 수 없음 / 적을 기절시킬 수 없음,https://poe2db.tw/kr/Crawler_Sentinel
+포복하는 그것,79,Melee Combo,공격,298–447,,,https://poe2db.tw/kr/It_That_Creeps
+포복하는 그것,79,Breach Fodder Demon Female Remake Spike,주문 · 투사체,번개 99.2–298,,감전 확률 100% 증가,https://poe2db.tw/kr/It_That_Creeps
+포자 사냥개,65,Melee Combo,공격,178–268,,,https://poe2db.tw/kr/Spore_Hound
+포자 사냥개,65,Primordial Hound Nova,주문,물리 174–262,,물리 피해의 70%를 번개 피해로 전환,https://poe2db.tw/kr/Spore_Hound
+폭발성 갑충석,68,Melee,공격,280–420,,,https://poe2db.tw/kr/Volatile_Scarab
+폭발성 갑충석,68,Explode,주문,번개 9.1–27.3,,,https://poe2db.tw/kr/Volatile_Scarab
+폭발성 멧돼지,68,Melee,공격,205–308,,,https://poe2db.tw/kr/Volatile_Boar
+폭발성 멧돼지,68,Exploding Pig Charge,공격 · 돌진,205–308,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 149% 증가,https://poe2db.tw/kr/Volatile_Boar
+폭발성 멧돼지,68,Exploding Pig Explode,주문,화염 612–918,,인화성 강도 50% 증가,https://poe2db.tw/kr/Volatile_Boar
+폭발하는 초월자,68,Vaal Humanoid Shock Rifle,주문 · 투사체,번개 215–646,9초,시전 속도 12% 감폭 / 투사체 피해 50% 증폭,https://poe2db.tw/kr/Blasting_Transcendent
+피 백치,65,Melee,공격,150–224,,,https://poe2db.tw/kr/Blood_Cretin
+피 백치,65,Living Blood Burst Small,주문,물리 193–289,,,https://poe2db.tw/kr/Blood_Cretin
+피 백치,65,Living Blood Ground Small,주문 · 범위,,,1초마다 297.6의 물리 피해를 줌,https://poe2db.tw/kr/Blood_Cretin
+피 삼키는 자,68,Melee 외 1개,공격,373–559,,,https://poe2db.tw/kr/Bloodgulp
+피 운반자,65,Melee Combo,공격,164–304,,,https://poe2db.tw/kr/Blood_Carrier
+피 운반자,65,Living Blood Burst Larger,주문,물리 193–289,,,https://poe2db.tw/kr/Blood_Carrier
+피 운반자,65,Living Blood Ground Larger,주문 · 범위,,,1초마다 297.6의 물리 피해를 줌,https://poe2db.tw/kr/Blood_Carrier
+피구정물,68,Melee,공격,407–610,,,https://poe2db.tw/kr/Bloodbilge
+피도둑 말벌,65,Melee 외 1개,공격,85–127,,,https://poe2db.tw/kr/Bloodthief_Wasp
+피의 맹신자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Blood_Zealot
+피의 열병에 걸린 갈고리병,65,Melee Combo,공격,204–306,,,https://poe2db.tw/kr/Blood-fevered_Hookman
+피의 열병에 걸린 갈고리병,65,Melee Hook Throw,공격,122–184,4.5초,밀어내기 방향 반전 / 유발하는 출혈의 강도 50% 증폭 / 50%의 확률로 출혈 유발 / 적을 밀어낼 수 없음,https://poe2db.tw/kr/Blood-fevered_Hookman
+피의 열병에 걸린 도끼병,65,Melee,공격,178–268,,,https://poe2db.tw/kr/Blood-fevered_Axeman
+피의 열병에 걸린 도끼병,65,Bloodfever Blood Pustule,주문 · 투사체,물리 168–251,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Blood-fevered_Axeman
+피의 열병에 걸린 엄니야수,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Blood-fevered_Tuskbeast
+피의 열병에 걸린 엄니야수,65,Blood Fever Boar Charge 외 1개,공격 · 돌진,170–255,4.5초,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 이동 속도 149% 증가,https://poe2db.tw/kr/Blood-fevered_Tuskbeast
+피의 열병에 걸린 엄니야수,65,Blood Fever Explode,주문,화염 140–209,,,https://poe2db.tw/kr/Blood-fevered_Tuskbeast
+피의 열병에 걸린 전사,65,Blood Fever Axe Chop,공격,292–440,5.5초,33%의 확률로 출혈 유발,https://poe2db.tw/kr/Blood-fevered_Warrior
+피의 열병에 걸린 전사,65,Melee,공격,195–293,,,https://poe2db.tw/kr/Blood-fevered_Warrior
+피의 열병에 걸린 전사,65,Karui Blood Fever 2 H Leap,공격 · 돌진,195–293,8초,,https://poe2db.tw/kr/Blood-fevered_Warrior
+피의 열병에 걸린 전사,65,Blood Fever Leap Impact,공격,166–249,,명중 시 준 피해의 150%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Blood-fevered_Warrior
+피의 열병에 걸린 전사,65,Bloodfever Karui Fast,주문 · 범위,,,1초마다 290.9의 물리 피해를 줌,https://poe2db.tw/kr/Blood-fevered_Warrior
+피의 열병에 걸린 창병,65,Melee Combo,공격,195–293,,,https://poe2db.tw/kr/Blood-fevered_Spearman
+피의 열병에 걸린 철퇴병,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Blood-fevered_Maceman
+피의 정령,68,Melee,공격,630–946,,,https://poe2db.tw/kr/Blood_Elemental
+피의 정령,68,Gush,공격 · 돌진,630–946,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다.,https://poe2db.tw/kr/Blood_Elemental
+피의 정령,68,Proj,주문 · 투사체,,,명중 시 준 피해의 100%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Blood_Elemental
+피의식 수호병,65,Melee,공격,206–308,,,https://poe2db.tw/kr/Bloodrite_Guard
+피의식 수호병,65,Blood Mage Sacrifice Blast,주문,물리 419–628,,물리 피해의 10%를 화염 피해로 전환,https://poe2db.tw/kr/Bloodrite_Guard
+피의식 수호병,65,Blood Bather Fire Ground,주문 · 범위,,,1초마다 64의 화염 피해를 줌,https://poe2db.tw/kr/Bloodrite_Guard
+하수도 쥐,68,Melee 외 1개,공격,168–252,,,https://poe2db.tw/kr/Sewer_Rat
+하위 종복,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Subservant
+하위 종복,65,DATT Gimp Dogman Leap Slam,주문 · 돌진,,6초,기절할 수 없음,https://poe2db.tw/kr/Subservant
+하이에나 반려수,68,Hyena Companion Melee,공격,144–215,,명중 시 25%의 확률로 힘줄 절단,https://poe2db.tw/kr/Cackling_Companion
+하이에나 악마,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Hyena_Demon
+해골 코브라,24,Melee,공격,36–55,,,https://poe2db.tw/kr/Skeletal_Cobra
+해골전달자,68,Melee,공격,280–420,,,https://poe2db.tw/kr/Skullbearer
+해골전달자,68,Ice Hermit Spider Projectile,주문,냉기 241–362,,모든 대상 관통,https://poe2db.tw/kr/Skullbearer
+해골투척병,65,Azmeri Pitiful Fabrication Skull Throw,공격 · 투사체,156–235,,,https://poe2db.tw/kr/Skullslinger
+허기진 추적자,7,Melee Stalker Double Strike,공격,11–17.6,4초,,https://poe2db.tw/kr/Hungering_Stalker
+허기진 추적자,7,Melee Combo,공격,10–16,,,https://poe2db.tw/kr/Hungering_Stalker
+허물 벗는 해충,65,Melee 외 1개,공격,187–280,,,https://poe2db.tw/kr/Molting_Vermin
+허물 벗는 해충,65,Beast Mole Rat Spit Proj,주문 · 투사체,물리 140–209,6초,,https://poe2db.tw/kr/Molting_Vermin
+혈귀 조수,68,Blood Wave,공격,630–944,,명중 시 준 피해의 33%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Teleport Cleave,공격,546–818,,명중 시 준 피해의 33%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Blood Twirl,공격,483–723,,명중 시 준 피해의 33%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Melee 외 1개,공격,420–629,,,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Teleport Cleave,공격,420–629,7.5초,,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Phase In,공격,336–503,,,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Pillar Down,주문,물리 134–201,,,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 조수,68,Pillar Up,주문,물리 14.6–21.8,,,https://poe2db.tw/kr/Sanguar_Acolyte
+혈귀 키메라,68,Groundslam,공격,"1,398–2,098",10초,,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Leap Impact,공격,"922–1,384",,명중 시 힘줄 절단,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Melee 외 1개,공격,559–839,,,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wind Blast,공격,280–420,,명중하는 대상에게 실명 유발 / 기절 축적 300% 증폭,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Fireball Impact Ground 외 1개,주문,"화염 765–1,148",,,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Lightning Orb Explosion,주문,"번개 569–1,057",,20%의 확률로 적을 감전,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Chaos Spray Impact,주문,물리 306–459,,명중 시 33%의 확률로 중독 유발,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Lightning Breath,주문,번개 120–359,,,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Lightning Breath,주문 · 투사체,번개 108–323,20초,감전 확률 200% 증폭 / 모든 대상 관통,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Frozen Halfpipe,주문,냉기 115–172,,명중 시 동결 유발 / 적에게 적용되는 동결 지속시간 50% 증가,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Lightning Orb Arc,주문,번개 47.8–144,,200%의 확률로 적을 감전,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Fire Spray,주문,화염 76.5–115,15초,점화 강도 300% 증폭,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Frost Breath Impact,주문,냉기 37.5–56.2,,유발하는 냉각의 강도 200% 증폭,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Chaos Spray,주문 · 투사체,카오스 14.6–21.8,20초,,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Wetlands Boss Fireball,주문 · 투사체,화염 14.6–21.8,15초,,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Poison Spray,주문 · 범위,,,1초마다 212.6의 카오스 피해를 줌,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Fire Spray,주문 · 범위,,,1초마다 57.1의 화염 피해를 줌,https://poe2db.tw/kr/Sanguar_Chimera
+혈귀 키메라,68,Dragon Breath,주문,,,1초마다 451.7의 화염 피해를 줌,https://poe2db.tw/kr/Sanguar_Chimera
+혐오,68,Melee,공격,298–448,,,https://poe2db.tw/kr/Disgust
+혐오,68,Vomit Mortar,공격 · 투사체,298–448,,투사체 속도 15% 증가 / 모든 대상 관통,https://poe2db.tw/kr/Disgust
+혐오,68,Noodle Minion Trigger Beam,공격,298–448 + 번개 14.3–43,,,https://poe2db.tw/kr/Disgust
+혐오,68,Knockback Wave,주문,물리 76.5–115,,적을 밀어냄,https://poe2db.tw/kr/Disgust
+혐오,68,Noodle Impact,주문,번개 33.5–100,,,https://poe2db.tw/kr/Disgust
 혐오받는 처형자,65,Cleave,공격,"850–1,274",,출혈 유발,https://poe2db.tw/kr/Execratus_Executioner
 혐오받는 처형자,65,Dash Slam,공격,510–764,,,https://poe2db.tw/kr/Execratus_Executioner
 혐오받는 처형자,65,Melee 외 1개,공격,425–637,,,https://poe2db.tw/kr/Execratus_Executioner
 혐오받는 처형자,65,Holy Blast,주문 · 투사체,물리 174–262,8초,투사체 2개 추가 발사,https://poe2db.tw/kr/Execratus_Executioner
+혐오받는 황혼 불량배,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Execratus_Twilight_Thug
+호저 게,65,Burst,공격 · 투사체,83.3–125,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Porcupine_Crab
+호저 게,65,Shrapnel Audio,공격 · 투사체,23.8–35.6,,물리 피해의 40%를 화염 피해로 전환 / 모든 대상 관통,https://poe2db.tw/kr/Porcupine_Crab
+호저 게,65,Shrapnel,공격 · 투사체,23.8–35.6,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Porcupine_Crab
+호저 골리앗,65,Melee 외 1개,공격,238–357,,,https://poe2db.tw/kr/Porcupine_Goliath
+호저 골리앗,65,Spiker Death Spike,공격 · 투사체,238–357,,,https://poe2db.tw/kr/Porcupine_Goliath
+혼돈 맹신자,68,Melee,공격,186–280,,,https://poe2db.tw/kr/Chaos_Zealot
+혼돈의 맹신자,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Chaotic_Zealot
+화산 골렘,65,EQ Large,공격,"905–1,358",,주는 피해 30% 감폭 / 물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
+화산 골렘,65,Quake Slam,공격,579–869,,주는 피해 30% 감폭 / 물리 피해의 50%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
+화산 골렘,65,Melee,공격,362–543,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
+화산 골렘,65,EQ Small,공격,362–543,,주는 피해 30% 감폭 / 물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Volcanic_Golem
+화산 골렘,65,Pulse,공격,,12초,근접 타격 범위 +1.2미터,https://poe2db.tw/kr/Volcanic_Golem
+화산 골렘,65,Death Explode,주문,화염 558–838,,항상 점화 유발,https://poe2db.tw/kr/Volcanic_Golem
+화산 골렘,65,Quake Pulse,주문,화염 314–471,,,https://poe2db.tw/kr/Volcanic_Golem
+화염 보초,68,Vaal Construct Cannon Impact 외 1개,주문,물리 268–402,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Flame_Sentry
+화염 보초,68,Vaal Construct Cannon,주문 · 투사체,물리 153–230,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Flame_Sentry
+화염뿔 검투사,65,Melee,공격,170–255,,,https://poe2db.tw/kr/Flamehorn_Gladiator
+화염뿔 검투사,65,Undead Gladiator Fire Horn,공격,170–255,5초,물리 피해의 30%를 화염 피해로 전환,https://poe2db.tw/kr/Flamehorn_Gladiator
+화염뿔 검투사,65,Fire Horn,주문,화염 54.1–81.2,,점화 강도 66% 증폭,https://poe2db.tw/kr/Flamehorn_Gladiator
+화염숨결,68,Melee,공격,252–378,,,https://poe2db.tw/kr/Firebreather
+화염숨결,68,Fire Slam,주문,물리 383–574,,물리 피해의 80%를 화염 피해로 전환,https://poe2db.tw/kr/Firebreather
+환각,68,Melee,공격,125–187,,,https://poe2db.tw/kr/Hallucination
+황혼 교조주의자,65,Melee,공격,425–637,,,https://poe2db.tw/kr/Twilight_Dogmatist
+황혼 교조주의자,65,Messenger Staff Slam,주문,물리 349–524,,준 물리 피해의 300%와 동일한 방어구 파괴,https://poe2db.tw/kr/Twilight_Dogmatist
+황혼 교조주의자,65,SGL Twilight Order Messenger Laser,주문,물리 69.8–105,10초,,https://poe2db.tw/kr/Twilight_Dogmatist
+황혼 주문칼날,68,Melee,공격,125–187,,,https://poe2db.tw/kr/Twilight_Spellblade
+황혼의 교단 병사,65,Stab,공격,252–378,4.5초,,https://poe2db.tw/kr/Twilight_Order_Soldier
+황혼의 교단 병사,65,Pierce Trigger,공격,252–378,,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Twilight_Order_Soldier
+황혼의 교단 병사,65,Charge Impact,공격,224–336,,물리 피해의 80%를 냉기 피해로 전환,https://poe2db.tw/kr/Twilight_Order_Soldier
+황혼의 교단 병사,65,Melee,공격,187–280,,,https://poe2db.tw/kr/Twilight_Order_Soldier
+황혼의 교단 병사,65,Twilght Order Soldier Charge,공격 · 돌진,187–280,,상대에게 돌진하여 방패로 후려침과 동시에 적을 밀어내고 기절시킵니다. 해당 경로에 있는 적들은 옆으로 밀려납니다. 피해와 기절 효과는 이동한 거리에 비례합니다. 연속타격의 보조는 받을 수 없습니다. / 적을 밀어냄,https://poe2db.tw/kr/Twilight_Order_Soldier
+황혼의 교단 쇠뇌 사수,68,Crossbow Square Fire,공격,186–280,,,https://poe2db.tw/kr/Twilight_Order_Arbalest
+황혼의 교단 십자군,68,Melee 외 1개,공격,451–677,,,https://poe2db.tw/kr/Twilight_Order_Crusader
+황혼의 교단 십자군,68,1 외 2개,공격 · 투사체,451–677,,항상 점화 유발 / 모든 대상 관통,https://poe2db.tw/kr/Twilight_Order_Crusader
+황혼의 교단 십자군,68,Lacerate,공격,,12초,근접 타격 범위 +4.5미터,https://poe2db.tw/kr/Twilight_Order_Crusader
 황혼의 교단 암살자,65,Shuriken Spin,공격 · 투사체,324–486,5초,명중 시 힘줄 절단,https://poe2db.tw/kr/Twilight_Order_Assassin
 황혼의 교단 암살자,65,Teleport,공격,292–437,,,https://poe2db.tw/kr/Twilight_Order_Assassin
 황혼의 교단 암살자,65,Clone Damage 외 1개,공격,270–405,,,https://poe2db.tw/kr/Twilight_Order_Assassin
@@ -3121,32 +4284,6 @@
 황혼의 교단 암살자,65,Melee Combo,공격,216–324,,,https://poe2db.tw/kr/Twilight_Order_Assassin
 황혼의 교단 암살자,65,Teleport,공격,216–324,6초,,https://poe2db.tw/kr/Twilight_Order_Assassin
 황혼의 교단 암살자,65,Shuriken Straight,공격 · 투사체,216–324,5초,투사체 2개 추가 발사,https://poe2db.tw/kr/Twilight_Order_Assassin
-황혼 교조주의자,65,Melee,공격,425–637,,,https://poe2db.tw/kr/Twilight_Dogmatist
-황혼 교조주의자,65,Messenger Staff Slam,주문,물리 349–524,,준 물리 피해의 300%와 동일한 방어구 파괴,https://poe2db.tw/kr/Twilight_Dogmatist
-황혼 교조주의자,65,SGL Twilight Order Messenger Laser,주문,물리 69.8–105,10초,,https://poe2db.tw/kr/Twilight_Dogmatist
-마라케스 지정사수,65,Tornado Shot Impact,공격,344–516,,,https://poe2db.tw/kr/Maraketh_Marksman
-마라케스 지정사수,65,Basic Shot,공격 · 투사체,229–344,,,https://poe2db.tw/kr/Maraketh_Marksman
-마라케스 지정사수,65,Tornado Shot,공격 · 투사체,229–344,8초,,https://poe2db.tw/kr/Maraketh_Marksman
-마라케스 지정사수,65,Tornado,주문 · 투사체,물리 279–419,,모든 대상 관통,https://poe2db.tw/kr/Maraketh_Marksman
-마라케스 암살자,65,Melee Combo,공격,229–344,,,https://poe2db.tw/kr/Maraketh_Assassin
-무광의 헌신자,65,Melee Combo,공격,425–637,,,https://poe2db.tw/kr/Sightless_Devotee
-무광의 헌신자,65,Ground Stab,공격,255–382,,물리 피해의 80%를 냉기 피해로 전환,https://poe2db.tw/kr/Sightless_Devotee
-무광의 헌신자,65,SGL Asalas Devoted Ice Beam,주문,냉기 34.9–52.4,10초,,https://poe2db.tw/kr/Sightless_Devotee
-가련한 지지자,65,Sky Stab,공격,340–510,8초,,https://poe2db.tw/kr/Wretched_Adherent
-가련한 지지자,65,Sky Stab Forward,공격,340–510,,물리 피해의 70%를 냉기 피해로 전환,https://poe2db.tw/kr/Wretched_Adherent
-가련한 지지자,65,Melee,공격,340–510,,,https://poe2db.tw/kr/Wretched_Adherent
-가련한 지지자,65,Servent,공격,340–510,,물리 피해의 60%를 냉기 피해로 전환 / 공격 속도 8% 감폭,https://poe2db.tw/kr/Wretched_Adherent
-가련한 지지자,65,Water Form Explode,주문,냉기 69.8–105,,,https://poe2db.tw/kr/Wretched_Adherent
-신앙에 미친 수호자,65,Melee,공격,314–471,,,https://poe2db.tw/kr/Faith-crazed_Guardian
-신앙에 미친 수호자,65,Explode 외 2개,주문,냉기 69.8–105,,,https://poe2db.tw/kr/Faith-crazed_Guardian
-불길한 거상,65,Doryani Colossus,공격,"828–1,242",8초,,https://poe2db.tw/kr/Foreboding_Colossus
-불길한 거상,65,Melee,공격,552–828,,,https://poe2db.tw/kr/Foreboding_Colossus
-유토피아의 어미,65,Virgin Mother Teleport,공격,573–860,6초,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Mother_of_Utopia
-유토피아의 어미,65,Melee 외 1개,공격,382–573,,,https://poe2db.tw/kr/Mother_of_Utopia
-유토피아의 어미,65,Virgin Mother Glass Ground Explode,주문,"물리 873–1,309",6초,,https://poe2db.tw/kr/Mother_of_Utopia
-유토피아의 어미,65,Virgin Mother Basic Projectile,주문 · 투사체,물리 244–366,4초,물리 피해의 60%를 화염 피해로 전환,https://poe2db.tw/kr/Mother_of_Utopia
-순교자의 자비,65,Melee 외 1개,공격,280–420,,,https://poe2db.tw/kr/Martyr_of_Mercy
-순교자의 자비,65,Sword Explode,주문,물리 83.8–126,,물리 피해의 70%를 번개 피해로 전환,https://poe2db.tw/kr/Martyr_of_Mercy
-종양투성이 채찍질하는 자,65,Melee,공격,238–357,,,https://poe2db.tw/kr/Tumourous_Lasher
-종양투성이 채찍질하는 자,65,Creepy Mout Vomit Proj,공격 · 투사체,238–357,6초,,https://poe2db.tw/kr/Tumourous_Lasher
-종양투성이 채찍질하는 자,65,Creepy Mout Vomit Impact,공격,157–236,,명중 시 준 피해의 33%와 동일한 타락한 피 유발,https://poe2db.tw/kr/Tumourous_Lasher
+횃불운반자 혈족,65,Melee Fire,공격,110–166,,물리 피해의 40%를 화염 피해로 전환,https://poe2db.tw/kr/Torchbearer_Kin
+흉포한 숭배자,65,Asala Centaur Lacerate,공격,630–945,10초,,https://poe2db.tw/kr/Bestial_Worshipper
+흉포한 숭배자,65,Melee,공격,382–573,,,https://poe2db.tw/kr/Bestial_Worshipper

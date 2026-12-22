@@ -134,13 +134,15 @@
 | [6장 보스](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/6%EC%9E%A5.md) | 22종 |
 | [지도 보스](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%A7%80%EB%8F%84.md) | 127종 |
 | [엔드게임 보스](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84.md) | 9종 |
-| [일반 몬스터](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%9D%BC%EB%B0%98_%EB%AA%AC%EC%8A%A4%ED%84%B0.md) | 저항과 피해 속성이 확인된 94종 |
+| [일반 몬스터](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%9D%BC%EB%B0%98_%EB%AA%AC%EC%8A%A4%ED%84%B0.md) | 555종의 저항, 배율, 지역 |
+| [이름 있는 몬스터](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%9D%B4%EB%A6%84_%EC%9E%88%EB%8A%94_%EB%AA%AC%EC%8A%A4%ED%84%B0.md) | 32종의 저항, 배율, 지역 |
 | [1장 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_1%EC%9E%A5.md) | 44종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [2장 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_2%EC%9E%A5.md) | 33종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [3장 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_3%EC%9E%A5.md) | 59종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [4장 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_4%EC%9E%A5.md) | 47종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [5장 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_5%EC%9E%A5.md) | 59종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [6장 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_6%EC%9E%A5.md) | 22종의 스킬별 피해, 재사용 대기시간, 효과 |
+| [이름 있는 몬스터 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_%EC%9D%B4%EB%A6%84_%EC%9E%88%EB%8A%94_%EB%AA%AC%EC%8A%A4%ED%84%B0.md) | 32종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [지도·엔드게임 보스 스킬](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%8A%A4%ED%82%AC_%EC%A7%80%EB%8F%84_%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84.md) | 135종의 스킬별 피해, 재사용 대기시간, 효과 |
 | [보스 전용 고유 아이템](%EB%AC%B8%EC%84%9C/%EB%B3%B4%EC%8A%A4/%EC%A0%84%EC%9A%A9_%EB%93%9C%EB%9E%8D.md) | 보스 13종, 아이템 69개 |
 
