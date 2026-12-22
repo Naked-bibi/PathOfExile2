@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>POE2 패시브 트리</title>
+<style>
+:root{--bg:#0e1413;--pane:#18211f;--ink:#e6ece9;--sub:#9aaaa5;--line:#2c3936;--acc:#5fc4b6;--gold:#e2b85a;--bad:#e8836f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-variant-numeric:tabular-nums}
+#app{display:flex;flex-direction:column;height:100%;height:100dvh}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;background:var(--pane);border-bottom:1px solid var(--line)}
+select,input,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;min-height:36px}
+button{cursor:pointer}button:hover{border-color:var(--acc)}:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+#q{flex:1 1 180px;min-width:0;max-width:340px}
+.p{white-space:nowrap}.p b{color:var(--gold)}.over b{color:var(--bad)}
+#main{flex:1;display:flex;min-height:0;position:relative}#cv{flex:1;min-width:0;height:100%;touch-action:none;display:block;cursor:grab}
+aside{width:320px;overflow:auto;background:var(--pane);border-left:1px solid var(--line);padding:12px}
+aside[hidden]{display:none}aside h2{font-size:14px;margin:0 0 6px}#res:not([hidden])+section{margin-top:18px}
+.it{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:7px 2px}.it:hover{background:var(--bg)}
+.it small,.mut{color:var(--sub)}ul{margin:0;padding:0;list-style:none}li{padding:4px 0;border-top:1px solid var(--line)}
+#tip{position:fixed;z-index:5;max-width:min(340px,calc(100vw - 20px));background:#0a0f0eee;border:1px solid var(--line);border-radius:8px;padding:10px 12px;pointer-events:none}
+#tip[hidden]{display:none}#tip b{color:var(--gold)}#tip div+div{margin-top:4px}#tip .k{color:var(--acc)}#tip .x{color:var(--bad)}
+#msg{position:absolute;left:12px;bottom:12px;color:var(--sub);background:#0e1413cc;padding:4px 8px;border-radius:6px;font-size:13px}
+#z{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
+@media(max-width:760px){aside{position:absolute;inset:auto 0 0 0;width:auto;max-height:45%;border-left:0;border-top:1px solid var(--line)}#msg{display:none}#q{max-width:none}}
+</style></head><body><div id="app">
+<header><select id="c" aria-label="직업"></select><select id="a" aria-label="전직"></select>
+<span class="p" id="p1"></span><span class="p" id="p2"></span>
+<input id="q" type="search" placeholder="이름이나 효과 검색" aria-label="검색">
+<button id="side" aria-expanded="true">목록</button><button id="copy">링크 복사</button><button id="undo">되돌리기</button><button id="reset">초기화</button></header>
+<div id="main"><canvas id="cv" aria-label="패시브 트리"></canvas><div id="msg"></div>
+<aside id="s"><section id="res" hidden></section><section id="sum"></section></aside></div></div>
+<div id="tip" hidden></div>
+<script src="%EB%8D%B0%EC%9D%B4%ED%84%B0/%ED%8C%A8%EC%8B%9C%EB%B8%8C_%ED%8A%B8%EB%A6%AC_%EB%8D%B0%EC%9D%B4%ED%84%B0.js"></script>
+<script>
+const $=i=>document.getElementById(i),D=window.TREE;
+if(!D){$('msg').textContent='자료 파일을 찾지 못했습니다. 저장소 전체를 내려받아 압축을 푼 뒤 여세요.'}else{
+const TOTAL=123,ASCT=8,R=[36,58,86,58,80,60],PAD=100;
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+// ---- 자료 준비
+const N=new Map();for(const [id,x,y,k,n,s,i,a,e] of D.n)N.set(id,{id,x,y,ox:x,oy:y,k,n,s,i,a,e,adj:[],n0:n,s0:s,i0:i});
+const [LI,LA,LO]=D.w,E=[];
+for(const [a,b,r,sw] of D.e){const A=N.get(a),B=N.get(b);A.adj.push(B);B.adj.push(A);E.push({A,B,r,sw,a:A.a})}
+const box={};for(const n of N.values())if(n.a>=0){const b=box[n.a]=box[n.a]||[1e9,1e9,-1e9,-1e9];b[0]=Math.min(b[0],n.x);b[1]=Math.min(b[1],n.y);b[2]=Math.max(b[2],n.x);b[3]=Math.max(b[3],n.y)}
+const group=a=>a===LA?LI:a;
+// 선택한 전직은 게임처럼 가운데 원 안에 배치
+for(const n of N.values())if(n.a>=0){const b=box[n.a],w=Math.hypot(b[2]-b[0],b[3]-b[1]),s=Math.min(1,2300/w);n.x=(n.ox-(b[0]+b[2])/2)*s;n.y=(n.oy-(b[1]+b[3])/2)*s;n.sc=s}
+for(const e of E){const {A,B}=e;if(e.r===undefined)continue;const s=A.sc||1,h=B.x-A.x,v=B.y-A.y,l=Math.hypot(h,v)||1,r=Math.max(e.r*s,l/2),q=Math.sqrt(Math.max(0,r*r-l*l/4)),c=!e.sw,m=c?-1:1,cx=(A.x+B.x)/2-v/l*q*m,cy=(A.y+B.y)/2+h/l*q*m;e.arc=[cx,cy,r,Math.atan2(A.y-cy,A.x-cx),Math.atan2(B.y-cy,B.x-cx),c]}
+for(const e of E){const p=e.arc?Math.min(e.arc[2],Math.hypot(e.A.x-e.B.x,e.A.y-e.B.y)/2):0;e.x0=Math.min(e.A.x,e.B.x)-p;e.x1=Math.max(e.A.x,e.B.x)+p;e.y0=Math.min(e.A.y,e.B.y)-p;e.y1=Math.max(e.A.y,e.B.y)+p}
+const V=D.v,ch=new Map(),vof={};for(const k in V)for(const e of V[k])vof[e]=+k;
+let C=0,A=-1,on=new Set(),hist=[],vis=[],visE=[],path=null,hover=null,hits=new Set();
+const starts=[...N.values()].filter(n=>n.k===4),startOf=c=>starts.find(n=>n.e.c.includes(c));
+const ascStart=()=>A<0?null:[...N.values()].find(n=>n.k===5&&n.a===group(A));
+function shown(){vis=[...N.values()].filter(n=>n.a<0||A>=0&&n.a===group(A));visE=E.filter(e=>e.a<0||A>=0&&e.a===group(A));
+ for(const n of N.values()){n.n=n.n0;n.s=n.s0;n.i=n.i0}
+ const put=(id,to)=>{const n=N.get(+id),o=D.o[to];if(n&&o)[n.n,n.s,n.i]=[o[0]||n.n0,o[1],o[2]||n.i0]};
+ for(const k in D.c[C][2])put(k,D.c[C][2][k]);if(A===LA)for(const k in LO)put(k,LO[k]);
+ if(A>=0){const s=ascStart();if(s)s.n=D.a[A]}
+ for(const n of vis)n.t=(n.n+' '+n.s.join(' ')).toLowerCase()}
+// ---- 찍기 규칙
+const unlocked=n=>!n.e.u||n.e.u.every(i=>on.has(i)||vof[i]!==undefined&&on.has(vof[i])&&ch.get(vof[i])===i);
+const uname=i=>vof[i]!==undefined?D.o[i][0]+' ('+N.get(vof[i]).n+'에서 선택)':N.get(i).n;
+const eff=n=>ch.has(n.id)&&on.has(n.id)?n.s.concat(D.o[ch.get(n.id)][0]+' 선택',D.o[ch.get(n.id)][1]):n.s;
+const roots=()=>{const r=[startOf(C)];const s=ascStart();if(s)r.push(s);for(const i of on){const n=N.get(i);if(n.e.s!==undefined)r.push(startOf(n.e.s))}return r};
+const cost=n=>n.e.f||n.e.m||n.e.b?0:1;
+const usable=n=>n.k<4&&(n.a<0||A>=0&&n.a===group(A))&&unlocked(n);
+function find(t){if(on.has(t.id)||!usable(t)||t.e.b)return null;const from=new Map(),dist=new Map(),B=[[]];
+ for(const r of roots()){dist.set(r,0);B[0].push(r)}for(const i of on){const n=N.get(i);if(!n.e.b){dist.set(n,0);B[0].push(n)}}
+ for(let d=0;d<B.length;d++)for(let i=0;B[d]&&i<B[d].length;i++){const n=B[d][i];if(dist.get(n)<d)continue;if(n===t){const p=[];for(let q=t;q&&from.has(q);q=from.get(q))p.push(q);return p.reverse()}
+  for(const m of n.adj){if(!usable(m))continue;const e=d+cost(m);if(e<(dist.get(m)??1e9)){dist.set(m,e);from.set(m,n);(B[e]=B[e]||[]).push(m)}}}
+ return null}
+function prune(){for(;;){const ok=new Set(roots()),q=[...ok];while(q.length)for(const m of q.pop().adj)if(on.has(m.id)&&!ok.has(m)&&unlocked(m)){ok.add(m);q.push(m)}
+ const bad=[...on].filter(i=>!N.get(i).e.b&&!ok.has(N.get(i)));if(!bad.length)return;bad.forEach(i=>on.delete(i))}}
+function toggle(n){if(!n||n.k>=4)return;const before=[...on];
+ if(on.has(n.id))on.delete(n.id);
+ else if(n.e.b){for(const i of [...on])if(N.get(i).e.b)on.delete(i);on.add(n.id)}
+ else{const p=find(n);if(!p)return;for(const m of p){if(m.e.m)for(const i of [...on])if(N.get(i).e.m===m.e.m)on.delete(i);on.add(m.id)}}
+ prune();hist.push(before);if(hist.length>100)hist.shift();changed()}
+function points(){let p=0,a=0,g=0;for(const i of on){const n=N.get(i);if(n.e.g)g+=n.e.g;if(n.a>=0)a+=cost(n);else p+=cost(n)}return [p,TOTAL+g,a]}
+// ---- 저장
+const enc=()=>{const u=new Uint16Array([...on]),b=new Uint8Array(u.buffer);return '#'+C+'.'+A+'.'+btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')+([...ch].filter(([k])=>on.has(k)).map(([k,e])=>k+'-'+V[k].indexOf(e)).join('_')||'').replace(/^(?=.)/,'.')};
+function dec(h){const m=/^#(\d+)\.(-?\d+)\.([\w-]*)(?:\.([\d_-]+))?$/.exec(h||'');if(!m||!D.c[+m[1]])return false;C=+m[1];A=D.c[C][1].includes(+m[2])?+m[2]:-1;on=new Set();ch.clear();for(const q of (m[4]||'').split('_')){const [k,i]=q.split('-').map(Number);if(V[k]&&V[k][i])ch.set(k,V[k][i])}
+ try{const s=atob(m[3].replace(/-/g,'+').replace(/_/g,'/')),b=Uint8Array.from(s,c=>c.charCodeAt(0));new Uint16Array(b.buffer).forEach(i=>{const n=N.get(i);if(n&&n.k<4)on.add(i)})}catch(e){}
+ shown();for(const i of [...on]){const n=N.get(i);if(n.a>=0&&n.a!==group(A))on.delete(i)}prune();return true}
+function save(){const h=enc();try{history.replaceState(null,'',h)}catch(e){}try{localStorage.setItem('poe2tree',h)}catch(e){}}
+// ---- 화면
+const cv=$('cv'),g=cv.getContext('2d');let W=1,H=1,dpr=1,z=.04,px=0,py=0,raf=0,last=0;
+const img=new Image();img.onload=()=>draw();img.src='https://poe2db.tw/data/passive-skill-tree/1.0/assets/skills.webp';
+const draw=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;const t=performance.now();render();last=performance.now()-t;window.__ms=last})};
+function line(e){if(e.arc){const a=e.arc;g.moveTo(e.A.x,e.A.y);g.arc(a[0],a[1],a[2],a[3],a[4],a[5])}else{g.moveTo(e.A.x,e.A.y);g.lineTo(e.B.x,e.B.y)}}
+function render(){g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#0e1413';g.fillRect(0,0,W,H);g.translate(px,py);g.scale(z,z);
+ const x0=-px/z-PAD,y0=-py/z-PAD,x1=(W-px)/z+PAD,y1=(H-py)/z+PAD,rs=roots(),live=n=>on.has(n.id)||rs.includes(n),pv=new Set(path||[]);
+ const ve=visE.filter(e=>e.x1>x0&&e.x0<x1&&e.y1>y0&&e.y0<y1),vn=vis.filter(n=>n.x>x0&&n.x<x1&&n.y>y0&&n.y<y1);window.__n=[vn.length,ve.length];
+ g.beginPath();g.arc(0,0,1300,0,7);g.fillStyle='#131c1a';g.fill();
+ const dash=(l,c,w)=>{if(!l.length)return;g.beginPath();for(const e of l)line(e);g.strokeStyle=c;g.lineWidth=Math.max(w,1/z);g.stroke()};
+ const a=[],b=[],c=[];for(const e of ve){const p=live(e.A),q=live(e.B);if(p&&q)b.push(e);else if((p||pv.has(e.A))&&(q||pv.has(e.B)))c.push(e);else a.push(e)}
+ dash(a,'#34423f',9);dash(c,'#5fc4b6',14);dash(b,'#e2b85a',16);
+ const small=R[0]*2*z,icons=small>=9&&img.complete&&img.naturalWidth;
+ // 상태별로 묶어 원을 한 번에 그림
+ const G=new Map();for(const n of vn){const s=live(n)?2:pv.has(n)?1:0,k=s*10+(n.e.u&&!unlocked(n)?3:n.k===0?0:n.k===1||n.k>=4?1:n.k===2?2:4);(G.get(k)||G.set(k,[]).get(k)).push(n)}
+ const min=z<.07?1.6/z:0;const fillc=['#22302d','#2a3f3b','#4a3a22','#191f1e','#25364a'],ring=['#50635f','#8fa8a2','#c79a58','#2b3533','#7da3cc'];
+ for(const [k,l] of G){const s=k/10|0,t=k%10;g.beginPath();for(const n of l){const r=Math.max(R[n.k]*(n.sc||1),min*(n.k?1.7:1));g.moveTo(n.x+r,n.y);g.arc(n.x,n.y,r,0,7)}
+  g.fillStyle=s===2?(icons?'#4d3f1d':'#e2b85a'):s===1?(icons?'#1f4a44':'#5fc4b6'):icons?fillc[t]:z<.07?ring[t]:fillc[t];g.fill();if(z>=.05){g.strokeStyle=s===2?'#e2b85a':s===1?'#5fc4b6':ring[t];g.lineWidth=n6(s);g.stroke()}}
+ if(icons)for(const s of [0,1]){for(const n of vn){if(!n.i)continue;const L=live(n)||pv.has(n);if(L!==!!s)continue;const r=R[n.k]*(n.sc||1)*.8;g.globalAlpha=n.e.u&&!unlocked(n)?.25:s?1:.62;g.drawImage(img,n.i[0],n.i[1],n.i[2],n.i[2],n.x-r,n.y-r,r*2,r*2)}}
+ g.globalAlpha=1;
+ if(hits.size){g.beginPath();for(const n of vn)if(hits.has(n)){const r=Math.max(R[n.k]*1.45,5/z);g.moveTo(n.x+r,n.y);g.arc(n.x,n.y,r,0,7)}g.strokeStyle='#ff6fae';g.lineWidth=Math.max(12,2.2/z);g.stroke()}
+ if(hover){g.beginPath();g.arc(hover.x,hover.y,Math.max(R[hover.k]*1.25,4/z),0,7);g.strokeStyle='#fff';g.lineWidth=Math.max(6,1.5/z);g.stroke()}
+ g.textAlign='center';g.fillStyle='#e6ece9';const F=Math.min(260,Math.max(90,13/z));g.font='600 '+F+'px sans-serif';
+ for(const n of starts){if(n.x<x0||n.x>x1||n.y<y0||n.y>y1)continue;g.fillStyle=n===rs[0]?'#e2b85a':'#9aaaa5';if(z>.03)g.fillText(n===rs[0]?D.c[C][0]:n.n,n.x,n.y-R[4]-F*.35)}}
+const n6=s=>s?12:7;
+function size(){const r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);const ox=W/2-px,oy=H/2-py;const first=W===1;W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;if(!first){px=W/2-ox;py=H/2-oy}draw();return first}
+const fit=()=>{let m=0;for(const n of vis)m=Math.max(m,Math.abs(n.x),Math.abs(n.y));z=Math.min(W,H)/2/(m+300);px=W/2;py=H/2;draw()};
+const zoom=(f,x,y)=>{const t=Math.min(.9,Math.max(.018,z*f));px=x-(x-px)*t/z;py=y-(y-py)*t/z;z=t;draw()};
+const go=(n,t)=>{z=Math.max(z,t||.22);px=W/2-n.x*z;py=H/2-n.y*z;draw()};
+const at=(x,y)=>{const wx=(x-px)/z,wy=(y-py)/z;let b=null,m=1e9;const s=(touch?16:8)/z;for(const n of vis){const d=Math.hypot(n.x-wx,n.y-wy);if(d<Math.max(R[n.k]*1.15,s)&&d<m){m=d;b=n}}return b};
+// ---- 입력
+let touch=false,ptr=new Map(),moved=false,pinch=0;
+const pos=e=>{const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
+cv.onpointerdown=e=>{touch=e.pointerType!=='mouse';cv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,pos(e));if(ptr.size===1)moved=false;if(ptr.size===2){const [a,b]=[...ptr.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1]);moved=true}};
+cv.onpointermove=e=>{const p=pos(e),o=ptr.get(e.pointerId);if(o){if(ptr.size===2){ptr.set(e.pointerId,p);const [a,b]=[...ptr.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);zoom(d/pinch,(a[0]+b[0])/2,(a[1]+b[1])/2);pinch=d;return}
+ if(!moved&&Math.hypot(p[0]-o[0],p[1]-o[1])<5)return;moved=true;px+=p[0]-o[0];py+=p[1]-o[1];ptr.set(e.pointerId,p);cv.style.cursor='grabbing';if(!touch)setHover(null);draw()}else if(!touch)setHover(at(...p),e)};
+const up=e=>{const was=ptr.delete(e.pointerId);cv.style.cursor=hover?'pointer':'grab';if(!was||moved||e.type==='pointercancel')return;const n=at(...pos(e));if(touch){if(n&&n===hover){toggle(n);setHover(n,e,1)}else setHover(n,e)}else if(n){toggle(n);setHover(n,e,1)}};
+cv.onpointerup=up;cv.onpointercancel=up;cv.onpointerleave=()=>{if(!touch&&!ptr.size)setHover(null)};
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-Math.max(-120,Math.min(120,e.deltaY*(e.deltaMode?20:1)))*.0022),...pos(e))},{passive:false});
+function setHover(n,e,force){if(n===hover&&!force){if(n&&e)place(e);return}hover=n;path=n?find(n):null;cv.style.cursor=n?'pointer':'grab';tip(n,e);draw()}
+const kn=['소형 패시브','주요 패시브','핵심노드','주얼 슬롯','직업 시작 지점','전직 시작 지점'];
+function tip(n,e){const t=$('tip');if(!n){t.hidden=true;return}let s='';
+ if(n.k<4){if(on.has(n.id))s='<div class="k">찍은 패시브 · 다시 누르면 해제</div>';else if(n.e.b)s='<div class="k">목걸이 인챈트로만 획득 (1개, 포인트 소모 없음)</div>';else if(!unlocked(n))s=`<div class="x">먼저 필요: ${esc(n.e.u.map(uname).join(' + '))}</div>`;else if(path){const c=path.reduce((a,m)=>a+cost(m),0);s=`<div class="k">${c}포인트 필요${touch?' · 한 번 더 누르면 찍음':''}</div>`}else s='<div class="x">지금은 연결할 수 없습니다.</div>'}
+ t.innerHTML=`<div><b>${esc(n.k===4&&n===startOf(C)?D.c[C][0]:n.n)}</b> <span class="mut">${kn[n.k]}</span></div>${eff(n).map(x=>`<div>${esc(x)}</div>`).join('')}${V[n.id]&&!ch.has(n.id)?'<div class="mut">선택지: '+esc(V[n.id].map(e=>D.o[e][0]).join(', '))+'</div>':''}${n.e.r?`<div class="mut">목걸이 인챈트: ${esc(n.e.r)}</div>`:''}${s}`;t.hidden=false;if(e)place(e)}
+function place(e){const t=$('tip'),r=t.getBoundingClientRect();let x=e.clientX+16,y=e.clientY+16;if(x+r.width>innerWidth-8)x=Math.max(8,e.clientX-r.width-16);if(y+r.height>innerHeight-8)y=Math.max(8,e.clientY-r.height-16);t.style.left=x+'px';t.style.top=y+'px'}
+// ---- 목록
+function summary(){const m=new Map();for(const i of on)for(const s of eff(N.get(i))){if(/ 선택$/.test(s)&&V[i])continue;const nums=s.match(/\d+(?:\.\d+)?/g)||[];const add=nums.length===1&&!/증폭|감폭|최대치? \d|까지/.test(s),k=add?s.replace(/\d+(?:\.\d+)?/,'\u0001'):s;const v=m.get(k)||[0,0,add];v[0]+=add?+nums[0]:0;v[1]++;m.set(k,v)}
+ const l=[...m].sort((a,b)=>b[1][1]-a[1][1]||a[0].localeCompare(b[0],'ko'));const ks=[...on].map(i=>N.get(i)).filter(n=>n.k===2||n.k===1).sort((a,b)=>b.k-a.k);
+ const vs=[...on].filter(i=>V[i]);
+ $('sum').innerHTML=(vs.length?'<h2>효과 선택</h2>'+vs.map(i=>`<label style="display:block;margin-bottom:8px">${esc(N.get(i).n)}<select data-v="${i}" style="width:100%"><option value="">선택하세요</option>${V[i].map((e,q)=>`<option value="${e}"${ch.get(i)===e?' selected':''}>${esc(D.o[e][0]+(V[i].some((f,w)=>w!==q&&D.o[f][0]===D.o[e][0])?' '+(q+1):''))}: ${esc(D.o[e][1].join(' / ')).slice(0,60)}</option>`).join('')}</select></label>`).join('')+'<div style="height:10px"></div>':'')+`<h2>합산 효과</h2>${l.length?'<ul>'+l.map(([k,v])=>`<li>${esc(v[2]?k.replace('\u0001',+v[0].toFixed(2)):k)}${!v[2]&&v[1]>1?` <span class="mut">×${v[1]}</span>`:''}</li>`).join('')+'</ul>':'<div class="mut">노드를 누르면 가장 짧은 경로로 찍히고, 효과가 여기에 합산됩니다.</div>'}${ks.length?`<h2 style="margin-top:18px">핵심노드·주요 패시브 ${ks.length}개</h2>`+ks.map(item).join(''):''}`}
+const item=n=>`<button class="it" data-i="${n.id}">${esc(n.n)} <small>${kn[n.k]}</small><br><small>${esc(n.s.join(' / ')).slice(0,140)}</small></button>`;
+function search(){const w=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);hits=new Set(w.length?vis.filter(n=>n.k<4&&w.every(x=>n.t.includes(x))):[]);const r=$('res');r.hidden=!w.length;
+ if(w.length){const l=[...hits].sort((a,b)=>(b.k===2)-(a.k===2)||(b.k===1)-(a.k===1)||a.n.localeCompare(b.n,'ko'));r.innerHTML=`<h2>검색 결과 ${l.length}개</h2>`+(l.length?l.slice(0,60).map(item).join('')+(l.length>60?'<div class="mut">앞의 60개만 표시합니다. 분홍색 원은 전부 표시됩니다.</div>':''):'<div class="mut">맞는 패시브가 없습니다.</div>');if($('s').hidden)side(true)}draw()}
+$('s').onchange=e=>{const v=e.target.dataset.v;if(v){e.target.value?ch.set(+v,+e.target.value):ch.delete(+v);prune();changed()}};
+$('s').onclick=e=>{const b=e.target.closest('[data-i]');if(b){const n=N.get(+b.dataset.i);go(n);hover=n;path=find(n);draw()}};
+function changed(){const [p,t,a]=points();$('p1').innerHTML=`패시브 <b>${p}</b> / ${t}`;$('p1').classList.toggle('over',p>t);$('p2').innerHTML=`전직 <b>${a}</b> / ${ASCT}`;$('p2').classList.toggle('over',a>ASCT);$('p2').hidden=A<0;$('undo').disabled=!hist.length;path=hover?find(hover):null;summary();save();draw()}
+function sel(){$('c').innerHTML=D.c.map((c,i)=>`<option value="${i}">${esc(c[0])}</option>`).join('');$('c').value=C;$('a').innerHTML='<option value="-1">전직 선택 안 함</option>'+D.c[C][1].map(i=>`<option value="${i}">${esc(D.a[i])}</option>`).join('');$('a').value=A;$('a').disabled=!D.c[C][1].length}
+const side=o=>{$('s').hidden=!o;$('side').setAttribute('aria-expanded',o);size()};
+$('c').onchange=e=>{const n=+e.target.value;if(on.size&&!confirm('직업을 바꾸면 찍은 패시브가 초기화됩니다. 바꾸시겠습니까?')){e.target.value=C;return}C=n;A=-1;on.clear();ch.clear();hist=[];sel();shown();search();changed()};
+$('a').onchange=e=>{A=+e.target.value;for(const i of [...on])if(N.get(i).a>=0)on.delete(i);hist=[];shown();prune();search();changed();if(A>=0&&z<.09){z=.12;px=W/2;py=H/2}draw()};
+$('reset').onclick=()=>{if(!on.size)return;hist.push([...on]);on.clear();changed()};$('undo').onclick=()=>{if(hist.length){on=new Set(hist.pop());changed()}};
+$('copy').onclick=async()=>{const t=location.href.split('#')[0]+enc();try{await navigator.clipboard.writeText(t);$('copy').textContent='복사됨'}catch(e){prompt('아래 주소를 복사하세요.',t)}setTimeout(()=>$('copy').textContent='링크 복사',1500)};
+$('side').onclick=()=>side($('s').hidden);let tm;$('q').oninput=()=>{clearTimeout(tm);tm=setTimeout(search,120)};
+addEventListener('keydown',e=>{if(e.target.matches('input,select'))return;if(e.key==='+'||e.key==='=')zoom(1.25,W/2,H/2);else if(e.key==='-')zoom(.8,W/2,H/2);else if(e.key==='0')fit()});
+addEventListener('hashchange',()=>{if(location.hash!==enc()&&dec(location.hash)){hist=[];sel();changed()}});
+let sv=null;try{sv=localStorage.getItem('poe2tree')}catch(e){}
+if(!dec(location.hash)&&!dec(sv)){C=6;shown()}
+if(innerWidth<=760)$('s').hidden=true;sel();size();fit();new ResizeObserver(size).observe(cv);changed();
+$('msg').textContent='드래그로 이동, 휠로 확대, 0 키로 전체 보기';
+window.__t={N,on:()=>on,at,go,toggle,zoom,find,points,fit,state:()=>({C,A,z}),starts};
+}
+</script></body></html>
