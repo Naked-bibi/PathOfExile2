@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POE2 자료 검색</title>
+<style>
+:root{--bg:#f3f5f4;--pane:#fff;--ink:#1b2422;--sub:#5a6865;--line:#d5dcda;--acc:#0f6b62;--accbg:#dcefec;--pre:#2f5fa8;--suf:#9a5410;--uni:#a4501a;--hit:#ffe48a}
+@media(prefers-color-scheme:dark){:root{--bg:#121817;--pane:#1a2221;--ink:#e4ebe9;--sub:#98a8a4;--line:#2d3937;--acc:#5fc4b6;--accbg:#1d3a36;--pre:#8fb6f2;--suf:#e3a468;--uni:#e79a63;--hit:#6b5713}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:2;background:var(--pane);border-bottom:1px solid var(--line)}
+.in{max-width:1080px;margin:auto;padding:0 16px}
+h1{font-size:17px;margin:0;padding:12px 0 8px}
+input,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav button{font:inherit;white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;color:var(--sub);padding:8px 10px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--acc);border-color:var(--acc);font-weight:600}
+.f{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0}
+#q{flex:1 1 260px}.f label{display:flex;align-items:center;gap:6px;color:var(--sub)}#lv{width:76px}
+#n{color:var(--sub);margin:14px 0 8px}
+.r{background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin-bottom:6px}
+.top{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}.nm{font-weight:600}.u .nm{color:var(--uni)}
+.m{color:var(--sub);font-size:13px}.e{flex:1 1 320px;font-weight:600}
+.pre{color:var(--pre)}.suf{color:var(--suf)}.t{background:var(--accbg);color:var(--acc);border-radius:4px;padding:0 7px;font-weight:600;font-size:13px;white-space:nowrap}
+.im{color:var(--sub)}a{color:var(--acc)}
+summary{cursor:pointer;color:var(--acc);font-size:13px;margin-top:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:4px}td,th{text-align:left;padding:3px 10px 3px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:500;color:var(--sub)}
+tr.off{opacity:.45}mark{background:var(--hit);color:inherit}
+#more{font:inherit;display:block;margin:14px auto;padding:9px 22px;border-radius:6px;border:1px solid var(--acc);background:none;color:var(--acc);cursor:pointer}
+footer{color:var(--sub);font-size:13px;padding:20px 0 40px}[hidden]{display:none!important}
+</style></head><body>
+<header><div class="in"><h1>Path of Exile 2 자료 검색</h1>
+<nav role="tablist" id="tabs"></nav></div></header>
+<main class="in"><div class="f">
+<input id="q" type="search" aria-label="검색어">
+<select id="c" aria-label="장비 분류"></select><select id="v" aria-label="붙는 종류"></select><select id="k" aria-label="종류"></select>
+<label id="ll">아이템 레벨 <input id="lv" type="number" min="1" max="100" placeholder="전체"></label></div>
+<div id="n" aria-live="polite"></div><div id="o"></div><button id="more" hidden>더 보기</button>
+<footer>출처 <a href="https://poe2db.tw/kr/">PoE2DB</a> (CC BY-NC-SA 3.0), 2026-12-22 수집. 티어와 물리 DPS는 계산값입니다.</footer></main>
+<script src="%EB%8D%B0%EC%9D%B4%ED%84%B0/%EA%B2%80%EC%83%89%EA%B8%B0_%EB%8D%B0%EC%9D%B4%ED%84%B0.js"></script>
+<script>
+const $=i=>document.getElementById(i),D=window.POE2;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let words=[],tab='mods',lim=100;
+const hl=s=>{s=esc(s);if(!words.length)return s;const r=words.map(w=>esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|');return s.replace(new RegExp(r,'gi'),m=>'<mark>'+m+'</mark>')};
+const link=(n,u)=>`<a class="nm" href="${esc(u)}" target="_blank" rel="noopener">${hl(n)}</a>`;
+const lines=(a,c)=>a.map(x=>`<div class="${c||''}">${hl(x)}</div>`).join('');
+const T={
+mods:{t:'옵션 티어',p:'예: 생명력, 화염 저항, 공격 속도',c:r=>[r[0]],k:r=>r[2]=='기본'?(r[3]||'기타'):r[2],v:r=>r[1],s:r=>r[0]+' '+r[1]+' '+r[2]+' '+r[4]+' '+r[5].map(t=>t[1]+' '+t[2]).join(' '),
+ h:r=>{const L=+$('lv').value||999,ts=r[5],i=ts.findIndex(t=>t[0]<=L);if(i<0)return '';const b=ts[i],n=ts.length;
+ return `<div class="r"><div class="top"><span class="e">${hl(b[1])}</span>${n>1?`<span class="t">${i+1}티어 / ${n}</span>`:''}<span class="m">필요 레벨 ${b[0]}</span></div><div class="m">${hl(r[0])}${r[1]?' · '+hl(r[1]):''}${r[3]?` · <span class="${r[3]=='접두어'?'pre':'suf'}">${r[3]}</span>`:''}${r[2]!='기본'?' · '+hl(r[2]):''}${r[4]?' · '+hl(r[4]):''}</div>${n>1?`<details><summary>전체 티어</summary><table><tr><th>티어<th>필요 레벨<th>수치<th>속성 이름</tr>${ts.map((t,j)=>`<tr class="${t[0]>L?'off':''}"><td>${j+1}<td>${t[0]}<td>${hl(t[1])}<td>${hl(t[2])}</tr>`).join('')}</table></details>`:''}</div>`},
+ f:r=>!+$('lv').value||r[5].some(t=>t[0]<=+$('lv').value)},
+uniq:{t:'고유 아이템',p:'이름이나 옵션으로 찾기',c:r=>[r[0]],s:r=>r.slice(0,3).join(' ')+' '+r[5].join(' ')+' '+r[6].join(' '),h:r=>`<div class="r u"><div class="top">${link(r[1],r[7])}<span class="m">${hl(r[2])} · ${hl(r[0])} · 레벨 ${r[3]}${r[4]?' · '+esc(r[4]):''}</span></div>${lines(r[5],'im')}${lines(r[6])}</div>`},
+base:{t:'기본 장비',p:'이름이나 고정 옵션으로 찾기',c:r=>[r[0]],k:r=>r[2],s:r=>r[0]+' '+r[1]+' '+r[2]+' '+r[4]+' '+r[6].join(' '),h:r=>`<div class="r"><div class="top">${link(r[1],r[7])}<span class="m">${hl(r[0])} · 레벨 ${r[3]}${r[4]?' · '+esc(r[4]):''}</span></div><div>${r[5].map(esc).join(' · ')}</div>${lines(r[6],'im')}</div>`},
+craft:{t:'에센스·룬',p:'재료 이름이나 효과로 찾기',c:r=>r[3],k:r=>r[0],s:r=>r.slice(0,3).join(' '),h:r=>`<div class="r"><div class="top"><span class="nm">${hl(r[1])}</span><span class="m">${esc(r[0])}</span></div><div>${hl(r[2])}</div><div class="m">${r[3].map(esc).join(', ')}</div></div>`},
+anoint:{t:'목걸이 인챈트',p:'패시브, 효과, 액체 감정 이름으로 찾기',k:r=>r[3],s:r=>r[0]+' '+r[1]+' '+r[2].join(' '),h:r=>`<div class="r"><div class="top">${link(r[0],r[4])}<span class="t">${hl(r[1])}</span></div>${lines(r[2])}</div>`}};
+const uq=a=>[...new Set(a)];
+const opt=(e,all,l)=>{e.innerHTML=`<option value="">${all}</option>`+l.map(x=>`<option>${esc(x)}</option>`).join('');e.hidden=!l.length};
+function vars(){const x=T[tab];opt($('v'),'모든 종류',x.v&&$('c').value?uq(D[tab].filter(r=>r[0]==$('c').value).flatMap(r=>r[1]&&r[1]!='전체'?r[1].split(', '):[])):[])}
+function setTab(t){tab=t;const x=T[t];[...$('tabs').children].forEach(b=>b.setAttribute('aria-selected',b.dataset.t==t));$('q').placeholder=x.p;const keep=$('c').value;
+ if(x.c){const have=new Set(D[t].flatMap(x.c));$('c').hidden=false;$('c').innerHTML='<option value="">모든 장비</option>'+Object.entries(D.groups).map(([g,l])=>{l=l.filter(y=>have.has(y));return l.length?`<optgroup label="${g}">${l.map(y=>`<option>${y}</option>`).join('')}</optgroup>`:''}).join('');$('c').value=have.has(keep)?keep:''}else{$('c').hidden=true}
+ opt($('k'),t=='mods'?'모든 옵션':'모든 구분',x.k?uq(D[t].map(x.k)):[]);$('ll').hidden=t!='mods';vars();go()}
+function go(){lim=100;draw()}
+function draw(){const x=T[tab];words=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);const c=x.c?$('c').value:'',v=$('v').value,k=$('k').value;
+ const l=D[tab].filter(r=>(!c||x.c(r).includes(c))&&(!k||x.k(r)==k)&&(!v||!r[1]||r[1]=='전체'||r[1].split(', ').includes(v))&&(!x.f||x.f(r))&&(!words.length||(r._=r._||x.s(r).toLowerCase(),words.every(w=>r._.includes(w)))));
+ $('n').textContent=l.length?l.length.toLocaleString()+'개':'맞는 자료가 없습니다. 검색어를 줄이거나 분류를 바꿔 보세요.';$('o').innerHTML=l.slice(0,lim).map(x.h).join('');$('more').hidden=l.length<=lim}
+if(!D)$('n').textContent='자료 파일을 찾지 못했습니다. 저장소 전체를 내려받아 압축을 푼 뒤 index.html을 여세요.';
+else{$('tabs').innerHTML=Object.entries(T).map(([k,x])=>`<button role="tab" data-t="${k}">${x.t}</button>`).join('');$('tabs').onclick=e=>e.target.dataset.t&&setTab(e.target.dataset.t);
+let tm;$('q').oninput=()=>{clearTimeout(tm);tm=setTimeout(go,120)};$('lv').oninput=go;$('k').onchange=$('v').onchange=go;$('c').onchange=()=>{vars();go()};$('more').onclick=()=>{lim+=200;draw()};setTab('mods')}
+</script></body></html>
