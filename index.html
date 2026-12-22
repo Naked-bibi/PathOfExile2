@@ -20,7 +20,6 @@ nav button[aria-selected=true]{color:var(--acc);border-color:var(--acc);font-wei
 .top{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}.nm{font-weight:600}.u .nm{color:var(--uni)}
 .m{color:var(--sub);font-size:13px}.e{flex:1 1 320px;font-weight:600}
 .pre{color:var(--pre)}.suf{color:var(--suf)}.t{background:var(--accbg);color:var(--acc);border-radius:4px;padding:0 7px;font-weight:600;font-size:13px;white-space:nowrap}
-.g{display:grid;grid-template-columns:64px 1fr;gap:14px}.s{grid-template-columns:36px 1fr}.pic img{display:block;width:100%;height:96px;object-fit:contain;object-position:top}.s .pic img{height:36px}
 .im{color:var(--sub)}a{color:var(--acc)}
 summary{cursor:pointer;color:var(--acc);font-size:13px;margin-top:4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin-top:4px}td,th{text-align:left;padding:3px 10px 3px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:500;color:var(--sub)}
@@ -43,17 +42,16 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 let words=[],tab='mods',lim=100;
 const hl=s=>{s=esc(s);if(!words.length)return s;const r=words.map(w=>esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|');return s.replace(new RegExp(r,'gi'),m=>'<mark>'+m+'</mark>')};
 const link=(n,u)=>`<a class="nm" href="${esc(u)}" target="_blank" rel="noopener">${hl(n)}</a>`;
-const pic=p=>p?`<span class="pic"><img src="https://cdn.poe2db.tw/image/${encodeURI(p)}" loading="lazy" alt="" onerror="this.remove()"></span>`:'<span class="pic"></span>';
 const lines=(a,c)=>a.map(x=>`<div class="${c||''}">${hl(x)}</div>`).join('');
 const T={
 mods:{t:'옵션 티어',p:'예: 생명력, 화염 저항, 공격 속도',c:r=>[r[0]],k:r=>r[2]=='기본'?(r[3]||'기타'):r[2],v:r=>r[1],s:r=>r[0]+' '+r[1]+' '+r[2]+' '+r[4]+' '+r[5].map(t=>t[1]+' '+t[2]).join(' '),
  h:r=>{const L=+$('lv').value||999,ts=r[5],i=ts.findIndex(t=>t[0]<=L);if(i<0)return '';const b=ts[i],n=ts.length;
  return `<div class="r"><div class="top"><span class="e">${hl(b[1])}</span>${n>1?`<span class="t">${i+1}티어 / ${n}</span>`:''}<span class="m">필요 레벨 ${b[0]}</span></div><div class="m">${hl(r[0])}${r[1]?' · '+hl(r[1]):''}${r[3]?` · <span class="${r[3]=='접두어'?'pre':'suf'}">${r[3]}</span>`:''}${r[2]!='기본'?' · '+hl(r[2]):''}${r[4]?' · '+hl(r[4]):''}</div>${n>1?`<details><summary>전체 티어</summary><table><tr><th>티어<th>필요 레벨<th>수치<th>속성 이름</tr>${ts.map((t,j)=>`<tr class="${t[0]>L?'off':''}"><td>${j+1}<td>${t[0]}<td>${hl(t[1])}<td>${hl(t[2])}</tr>`).join('')}</table></details>`:''}</div>`},
  f:r=>!+$('lv').value||r[5].some(t=>t[0]<=+$('lv').value)},
-uniq:{t:'고유 아이템',p:'이름이나 옵션으로 찾기',c:r=>[r[0]],s:r=>r.slice(0,3).join(' ')+' '+r[5].join(' ')+' '+r[6].join(' '),h:r=>`<div class="r u g">${pic(r[8])}<div><div class="top">${link(r[1],r[7])}<span class="m">${hl(r[2])} · ${hl(r[0])} · 레벨 ${r[3]}${r[4]?' · '+esc(r[4]):''}</span></div>${lines(r[5],'im')}${lines(r[6])}</div></div>`},
-base:{t:'기본 장비',p:'이름이나 고정 옵션으로 찾기',c:r=>[r[0]],k:r=>r[2],s:r=>r[0]+' '+r[1]+' '+r[2]+' '+r[4]+' '+r[6].join(' '),h:r=>`<div class="r g">${pic(r[8])}<div><div class="top">${link(r[1],r[7])}<span class="m">${hl(r[0])} · 레벨 ${r[3]}${r[4]?' · '+esc(r[4]):''}</span></div><div>${r[5].map(esc).join(' · ')}</div>${lines(r[6],'im')}</div></div>`},
-craft:{t:'에센스·룬',p:'재료 이름이나 효과로 찾기',c:r=>r[3],k:r=>r[0],s:r=>r.slice(0,3).join(' '),h:r=>`<div class="r g s">${pic(r[4])}<div><div class="top"><span class="nm">${hl(r[1])}</span><span class="m">${esc(r[0])}</span></div><div>${hl(r[2])}</div><div class="m">${r[3].map(esc).join(', ')}</div></div></div>`},
-anoint:{t:'목걸이 인챈트',p:'패시브, 효과, 액체 감정 이름으로 찾기',k:r=>r[3],s:r=>r[0]+' '+r[1]+' '+r[2].join(' '),h:r=>`<div class="r g s">${pic(r[5])}<div><div class="top">${link(r[0],r[4])}<span class="t">${hl(r[1])}</span></div>${lines(r[2])}</div></div>`}};
+uniq:{t:'고유 아이템',p:'이름이나 옵션으로 찾기',c:r=>[r[0]],s:r=>r.slice(0,3).join(' ')+' '+r[5].join(' ')+' '+r[6].join(' '),h:r=>`<div class="r u"><div class="top">${link(r[1],r[7])}<span class="m">${hl(r[2])} · ${hl(r[0])} · 레벨 ${r[3]}${r[4]?' · '+esc(r[4]):''}</span></div>${lines(r[5],'im')}${lines(r[6])}</div>`},
+base:{t:'기본 장비',p:'이름이나 고정 옵션으로 찾기',c:r=>[r[0]],k:r=>r[2],s:r=>r[0]+' '+r[1]+' '+r[2]+' '+r[4]+' '+r[6].join(' '),h:r=>`<div class="r"><div class="top">${link(r[1],r[7])}<span class="m">${hl(r[0])} · 레벨 ${r[3]}${r[4]?' · '+esc(r[4]):''}</span></div><div>${r[5].map(esc).join(' · ')}</div>${lines(r[6],'im')}</div>`},
+craft:{t:'에센스·룬',p:'재료 이름이나 효과로 찾기',c:r=>r[3],k:r=>r[0],s:r=>r.slice(0,3).join(' '),h:r=>`<div class="r"><div class="top"><span class="nm">${hl(r[1])}</span><span class="m">${esc(r[0])}</span></div><div>${hl(r[2])}</div><div class="m">${r[3].map(esc).join(', ')}</div></div>`},
+anoint:{t:'목걸이 인챈트',p:'패시브, 효과, 액체 감정 이름으로 찾기',k:r=>r[3],s:r=>r[0]+' '+r[1]+' '+r[2].join(' '),h:r=>`<div class="r"><div class="top">${link(r[0],r[4])}<span class="t">${hl(r[1])}</span></div>${lines(r[2])}</div>`}};
 const uq=a=>[...new Set(a)];
 const opt=(e,all,l)=>{e.innerHTML=`<option value="">${all}</option>`+l.map(x=>`<option>${esc(x)}</option>`).join('');e.hidden=!l.length};
 function vars(){const x=T[tab];opt($('v'),'모든 종류',x.v&&$('c').value?uq(D[tab].filter(r=>r[0]==$('c').value).flatMap(r=>r[1]&&r[1]!='전체'?r[1].split(', '):[])):[])}

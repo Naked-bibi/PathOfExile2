@@ -22,82 +22,82 @@
 
 ### 한손 무기
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [클로](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%81%B4%EB%A1%9C.md) | 13 | 0 | 54 |
-| [단검](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8B%A8%EA%B2%80.md) | 24 | 4 | 80 |
-| [마법봉](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%A7%88%EB%B2%95%EB%B4%89.md) | 19 | 11 | 86 |
-| [한손 검](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%95%9C%EC%86%90_%EA%B2%80.md) | 27 | 5 | 81 |
-| [한손 도끼](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%95%9C%EC%86%90_%EB%8F%84%EB%81%BC.md) | 13 | 0 | 60 |
-| [한손 철퇴](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%95%9C%EC%86%90_%EC%B2%A0%ED%87%B4.md) | 44 | 11 | 81 |
-| [셉터](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%85%89%ED%84%B0.md) | 16 | 11 | 43 |
-| [창](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%B0%BD.md) | 37 | 11 | 80 |
-| [도리깨](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8F%84%EB%A6%AC%EA%B9%A8.md) | 13 | 0 | 61 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Claws/Basetypes/Claw13.webp" height="48" loading="lazy" alt=""> | [클로](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%81%B4%EB%A1%9C.md) | 13 | 0 | 54 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05.webp" height="48" loading="lazy" alt=""> | [단검](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8B%A8%EA%B2%80.md) | 24 | 4 | 80 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.webp" height="48" loading="lazy" alt=""> | [마법봉](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%A7%88%EB%B2%95%EB%B4%89.md) | 19 | 11 | 86 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword05.webp" height="48" loading="lazy" alt=""> | [한손 검](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%95%9C%EC%86%90_%EA%B2%80.md) | 27 | 5 | 81 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandAxes/Basetypes/1HAxe13.webp" height="48" loading="lazy" alt=""> | [한손 도끼](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%95%9C%EC%86%90_%EB%8F%84%EB%81%BC.md) | 13 | 0 | 60 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace08.webp" height="48" loading="lazy" alt=""> | [한손 철퇴](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%95%9C%EC%86%90_%EC%B2%A0%ED%87%B4.md) | 44 | 11 | 81 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre13.webp" height="48" loading="lazy" alt=""> | [셉터](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%85%89%ED%84%B0.md) | 16 | 11 | 43 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear08.webp" height="48" loading="lazy" alt=""> | [창](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%B0%BD.md) | 37 | 11 | 80 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Flails/Flail13.webp" height="48" loading="lazy" alt=""> | [도리깨](문서/%ED%95%9C%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8F%84%EB%A6%AC%EA%B9%A8.md) | 13 | 0 | 61 |
 
 ### 양손 무기
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [활](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%99%9C.md) | 37 | 13 | 76 |
-| [지팡이](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%A7%80%ED%8C%A1%EC%9D%B4.md) | 19 | 13 | 85 |
-| [양손 검](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%96%91%EC%86%90_%EA%B2%80.md) | 36 | 8 | 82 |
-| [양손 도끼](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%96%91%EC%86%90_%EB%8F%84%EB%81%BC.md) | 13 | 0 | 60 |
-| [양손 철퇴](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%96%91%EC%86%90_%EC%B2%A0%ED%87%B4.md) | 43 | 12 | 81 |
-| [육척봉](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%9C%A1%EC%B2%99%EB%B4%89.md) | 39 | 8 | 74 |
-| [쇠뇌](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%87%A0%EB%87%8C.md) | 38 | 7 | 74 |
-| [덫](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8D%AB.md) | 22 | 0 | 70 |
-| [부적](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%B6%80%EC%A0%81.md) | 31 | 6 | 80 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow07.webp" height="48" loading="lazy" alt=""> | [활](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%ED%99%9C.md) | 37 | 13 | 76 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff02.webp" height="48" loading="lazy" alt=""> | [지팡이](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%A7%80%ED%8C%A1%EC%9D%B4.md) | 19 | 13 | 85 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp" height="48" loading="lazy" alt=""> | [양손 검](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%96%91%EC%86%90_%EA%B2%80.md) | 36 | 8 | 82 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe13.webp" height="48" loading="lazy" alt=""> | [양손 도끼](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%96%91%EC%86%90_%EB%8F%84%EB%81%BC.md) | 13 | 0 | 60 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Basetypes/2HMace08.webp" height="48" loading="lazy" alt=""> | [양손 철퇴](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%96%91%EC%86%90_%EC%B2%A0%ED%87%B4.md) | 43 | 12 | 81 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Warstaff08.webp" height="48" loading="lazy" alt=""> | [육척봉](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%9C%A1%EC%B2%99%EB%B4%89.md) | 39 | 8 | 74 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow07.webp" height="48" loading="lazy" alt=""> | [쇠뇌](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EC%87%A0%EB%87%8C.md) | 38 | 7 | 74 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12.webp" height="48" loading="lazy" alt=""> | [덫](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%8D%AB.md) | 22 | 0 | 70 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/RabidTalisman.webp" height="48" loading="lazy" alt=""> | [부적](문서/%EC%96%91%EC%86%90_%EB%AC%B4%EA%B8%B0/%EB%B6%80%EC%A0%81.md) | 31 | 6 | 80 |
 
 ### 보조 장비
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [화살통](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%ED%99%94%EC%82%B4%ED%86%B5.md) | 11 | 10 | 42 |
-| [거대 방패](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EA%B1%B0%EB%8C%80_%EB%B0%A9%ED%8C%A8.md) | 60 | 10 | 51 |
-| [타지](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%ED%83%80%EC%A7%80.md) | 47 | 3 | 55 |
-| [버클러](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EB%B2%84%ED%81%B4%EB%9F%AC.md) | 51 | 9 | 47 |
-| [문양 방패](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EB%AC%B8%EC%96%91_%EB%B0%A9%ED%8C%A8.md) | 45 | 8 | 55 |
-| [집중구](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EC%A7%91%EC%A4%91%EA%B5%AC.md) | 51 | 8 | 43 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverVisceral.webp" height="48" loading="lazy" alt=""> | [화살통](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%ED%99%94%EC%82%B4%ED%86%B5.md) | 11 | 10 | 42 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower10.webp" height="48" loading="lazy" alt=""> | [거대 방패](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EA%B1%B0%EB%8C%80_%EB%B0%A9%ED%8C%A8.md) | 60 | 10 | 51 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp" height="48" loading="lazy" alt=""> | [타지](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%ED%83%80%EC%A7%80.md) | 47 | 3 | 55 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler09.webp" height="48" loading="lazy" alt=""> | [버클러](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EB%B2%84%ED%81%B4%EB%9F%AC.md) | 51 | 9 | 47 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp" height="48" loading="lazy" alt=""> | [문양 방패](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EB%AC%B8%EC%96%91_%EB%B0%A9%ED%8C%A8.md) | 45 | 8 | 55 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus10.webp" height="48" loading="lazy" alt=""> | [집중구](문서/%EB%B3%B4%EC%A1%B0_%EC%9E%A5%EB%B9%84/%EC%A7%91%EC%A4%91%EA%B5%AC.md) | 51 | 8 | 43 |
 
 ### 방어구
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [투구](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%ED%88%AC%EA%B5%AC.md) | 262 | 56 | 106 |
-| [갑옷](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EA%B0%91%EC%98%B7.md) | 371 | 79 | 113 |
-| [장갑](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EC%9E%A5%EA%B0%91.md) | 204 | 80 | 116 |
-| [장화](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EC%9E%A5%ED%99%94.md) | 193 | 30 | 93 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr07.webp" height="48" loading="lazy" alt=""> | [투구](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%ED%88%AC%EA%B5%AC.md) | 262 | 56 | 106 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr10.webp" height="48" loading="lazy" alt=""> | [갑옷](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EA%B0%91%EC%98%B7.md) | 371 | 79 | 113 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp" height="48" loading="lazy" alt=""> | [장갑](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EC%9E%A5%EA%B0%91.md) | 204 | 80 | 116 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp" height="48" loading="lazy" alt=""> | [장화](문서/%EB%B0%A9%EC%96%B4%EA%B5%AC/%EC%9E%A5%ED%99%94.md) | 193 | 30 | 93 |
 
 ### 장신구
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [목걸이](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%EB%AA%A9%EA%B1%B8%EC%9D%B4.md) | 26 | 33 | 102 |
-| [반지](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%EB%B0%98%EC%A7%80.md) | 29 | 43 | 114 |
-| [허리띠](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%ED%97%88%EB%A6%AC%EB%9D%A0.md) | 21 | 25 | 102 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/BloodstoneAmulet.webp" height="48" loading="lazy" alt=""> | [목걸이](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%EB%AA%A9%EA%B1%B8%EC%9D%B4.md) | 26 | 33 | 102 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Tul.webp" height="48" loading="lazy" alt=""> | [반지](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%EB%B0%98%EC%A7%80.md) | 29 | 43 | 114 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt11.webp" height="48" loading="lazy" alt=""> | [허리띠](문서/%EC%9E%A5%EC%8B%A0%EA%B5%AC/%ED%97%88%EB%A6%AC%EB%9D%A0.md) | 21 | 25 | 102 |
 
 ### 플라스크·주얼·유물
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [생명력 플라스크](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%83%9D%EB%AA%85%EB%A0%A5_%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC.md) | 9 | 3 | 12 |
-| [마나 플라스크](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EB%A7%88%EB%82%98_%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC.md) | 10 | 4 | 12 |
-| [호신부](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%ED%98%B8%EC%8B%A0%EB%B6%80.md) | 13 | 12 | 9 |
-| [주얼](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%A3%BC%EC%96%BC.md) | 9 | 19 | 445 |
-| [유물](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%9C%A0%EB%AC%BC.md) | 7 | 6 | 36 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Basetypes/FlaskLife09.webp" height="48" loading="lazy" alt=""> | [생명력 플라스크](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%83%9D%EB%AA%85%EB%A0%A5_%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC.md) | 9 | 3 | 12 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Basetypes/FlaskMana09.webp" height="48" loading="lazy" alt=""> | [마나 플라스크](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EB%A7%88%EB%82%98_%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC.md) | 10 | 4 | 12 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Charms/Basetypes/GoldenCharm.webp" height="48" loading="lazy" alt=""> | [호신부](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%ED%98%B8%EC%8B%A0%EB%B6%80.md) | 13 | 12 | 9 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Timeless.webp" height="48" loading="lazy" alt=""> | [주얼](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%A3%BC%EC%96%BC.md) | 9 | 19 | 445 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicBase1x2.webp" height="48" loading="lazy" alt=""> | [유물](문서/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC%C2%B7%EC%A3%BC%EC%96%BC%C2%B7%EC%9C%A0%EB%AC%BC/%EC%9C%A0%EB%AC%BC.md) | 7 | 6 | 36 |
 
 ### 엔드게임
 
-| 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
-|---|---|---|---|
-| [경로석](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EA%B2%BD%EB%A1%9C%EC%84%9D.md) | 16 | 0 | 97 |
-| [서판](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EC%84%9C%ED%8C%90.md) | 8 | 9 | 86 |
+| 그림 | 분류 | 기본 장비 | 고유 아이템 | 옵션 종류 |
+|---|---|---|---|---|
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap1.webp" height="48" loading="lazy" alt=""> | [경로석](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EA%B2%BD%EB%A1%9C%EC%84%9D.md) | 16 | 0 | 97 |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach.webp" height="48" loading="lazy" alt=""> | [서판](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EC%84%9C%ED%8C%90.md) | 8 | 9 | 86 |
 
 ## 읽을 때 주의할 점
 
 - **티어**와 **물리 DPS**는 사이트 값이 아니라 계산값입니다. 티어는 같은 효과 중 필요 아이템 레벨이 가장 높은 것이 1티어입니다. 물리 DPS는 평균 물리 피해에 초당 공격 횟수를 곱한 값입니다.
 - 사이트에서 번역되지 않은 일부 옵션은 영어 그대로입니다. 게임 내부용 영어 수치는 제외했습니다.
-- 그림은 PoE2DB 서버의 원본을 불러와 표시합니다. 인터넷 연결이 필요하고, 원본 주소가 바뀌면 보이지 않을 수 있습니다. 그림의 저작권은 Grinding Gear Games에 있어 파일은 저장소에 넣지 않았습니다.
+- 그림은 이 첫 화면과 `문서` 폴더에서만 보이며, PoE2DB 서버의 원본을 불러와 표시합니다. 인터넷 연결이 필요하고, 원본 주소가 바뀌면 보이지 않을 수 있습니다. 그림의 저작권은 Grinding Gear Games에 있어 파일은 저장소에 넣지 않았습니다.
 - 아직 없는 자료: 스킬 젬, 보조 젬, 화폐·징조, 전직, 패시브, 퀘스트, 엔드게임 상세.
 
 ## 출처와 이용 조건
