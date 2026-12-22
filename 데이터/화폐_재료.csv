@@ -1,0 +1,303 @@
+﻿종류,이름,영어 이름,한 칸 최대,효과,주소
+화폐,대장장이의 숫돌,Blacksmiths Whetstone,20,무도 무기의 퀄리티의 퀄리티 향상,https://poe2db.tw/kr/Blacksmiths_Whetstone
+화폐,신비학자의 식각기,Arcanists Etcher,20,"마법봉이나 지팡이, 셉터의 퀄리티 향상",https://poe2db.tw/kr/Arcanists_Etcher
+화폐,감정 주문서,Scroll of Wisdom,40,미확인 아이템 식별,https://poe2db.tw/kr/Scroll_of_Wisdom
+화폐,카오스 오브,Chaos Orb,20,희귀 아이템에서 무작위 속성을 제거하고 새로운 무작위 속성으로 보강합니다.,https://poe2db.tw/kr/Chaos_Orb
+화폐,상위 카오스 오브,Greater Chaos Orb,20,최소 속성 레벨: 35 / 희귀 아이템에서 무작위 속성을 제거하고 새로운 무작위 속성으로 보강합니다.,https://poe2db.tw/kr/Greater_Chaos_Orb
+화폐,완벽한 카오스 오브,Perfect Chaos Orb,20,최소 속성 레벨: 50 / 희귀 아이템에서 무작위 속성을 제거하고 새로운 무작위 속성으로 보강합니다.,https://poe2db.tw/kr/Perfect_Chaos_Orb
+화폐,방어구 장인의 고철,Armourers Scrap,20,방어구 퀄리티 향상,https://poe2db.tw/kr/Armourers_Scrap
+화폐,칼란드라의 거울,Mirror of Kalandra,10,아이템과 똑같은 복제본 생성,https://poe2db.tw/kr/Mirror_of_Kalandra
+화폐,히네코라의 머리카락,Hinekoras Lock,10,사용 시 해당 아이템에 다음에 사용할 화폐 아이템의 결과를 예측할 수 있습니다. / 어떤 방식으로든 해당 아이템에 속성을 부여하면 예측 능력이 제거됩니다.,https://poe2db.tw/kr/Hinekoras_Lock
+화폐,연금술의 오브,Orb of Alchemy,20,일반 또는 마법 아이템을 무작위 속성 4개가 포함된 희귀 아이템으로 업그레이드합니다.,https://poe2db.tw/kr/Orb_of_Alchemy
+화폐,기회의 오브,Orb of Chance,10,일반 아이템을 예측 불가능하게 고유 희귀도로 업그레이드하거나 파괴합니다.,https://poe2db.tw/kr/Orb_of_Chance
+화폐,진화의 오브,Orb of Transmutation,40,일반 아이템을 속성 1개가 포함된 마법 아이템으로 업그레이드합니다.,https://poe2db.tw/kr/Orb_of_Transmutation
+화폐,상위 진화의 오브,Greater Orb of Transmutation,40,최소 속성 레벨: 44 / 일반 아이템을 속성 1개가 포함된 마법 아이템으로 업그레이드합니다.,https://poe2db.tw/kr/Greater_Orb_of_Transmutation
+화폐,완벽한 진화의 오브,Perfect Orb of Transmutation,40,최소 속성 레벨: 70 / 일반 아이템을 속성 1개가 포함된 마법 아이템으로 업그레이드합니다.,https://poe2db.tw/kr/Perfect_Orb_of_Transmutation
+화폐,엑잘티드 오브,Exalted Orb,20,희귀 아이템에 무작위로 새로운 속성을 부여합니다.,https://poe2db.tw/kr/Exalted_Orb
+화폐,상위 엑잘티드 오브,Greater Exalted Orb,20,최소 속성 레벨: 35 / 희귀 아이템에 무작위로 새로운 속성을 부여합니다.,https://poe2db.tw/kr/Greater_Exalted_Orb
+화폐,완벽한 엑잘티드 오브,Perfect Exalted Orb,20,최소 속성 레벨: 50 / 희귀 아이템에 무작위로 새로운 속성을 부여합니다.,https://poe2db.tw/kr/Perfect_Exalted_Orb
+화폐,제왕의 오브,Regal Orb,20,마법 아이템을 희귀 아이템으로 업그레이드해 속성을 1개 추가합니다.,https://poe2db.tw/kr/Regal_Orb
+화폐,상위 제왕의 오브,Greater Regal Orb,20,최소 속성 레벨: 35 / 마법 아이템을 희귀 아이템으로 업그레이드해 속성을 1개 추가합니다.,https://poe2db.tw/kr/Greater_Regal_Orb
+화폐,완벽한 제왕의 오브,Perfect Regal Orb,20,최소 속성 레벨: 50 / 마법 아이템을 희귀 아이템으로 업그레이드해 속성을 1개 추가합니다.,https://poe2db.tw/kr/Perfect_Regal_Orb
+화폐,확장의 오브,Orb of Augmentation,30,마법 아이템에 무작위로 새로운 속성을 부여합니다.,https://poe2db.tw/kr/Orb_of_Augmentation
+화폐,상위 확장의 오브,Greater Orb of Augmentation,30,최소 속성 레벨: 44 / 마법 아이템에 무작위로 새로운 속성을 부여합니다.,https://poe2db.tw/kr/Greater_Orb_of_Augmentation
+화폐,완벽한 확장의 오브,Perfect Orb of Augmentation,30,최소 속성 레벨: 70 / 마법 아이템에 무작위로 새로운 속성을 부여합니다.,https://poe2db.tw/kr/Perfect_Orb_of_Augmentation
+화폐,유리직공의 방울,Glassblowers Bauble,20,플라스크의 퀄리티 향상,https://poe2db.tw/kr/Glassblowers_Bauble
+화폐,세공사의 프리즘,Gemcutters Prism,20,스킬 젬의 퀄리티 향상,https://poe2db.tw/kr/Gemcutters_Prism
+화폐,하위 쥬얼러 오브,Lesser Jewellers Orb,20,스킬 젬의 보조 젬 홈을 3개로 만듭니다.,https://poe2db.tw/kr/Lesser_Jewellers_Orb
+화폐,상위 쥬얼러 오브,Greater Jewellers Orb,20,스킬 젬의 보조 젬 홈을 4개로 만듭니다.,https://poe2db.tw/kr/Greater_Jewellers_Orb
+화폐,완벽한 쥬얼러 오브,Perfect Jewellers Orb,20,스킬 젬의 보조 젬 홈을 5개로 만듭니다.,https://poe2db.tw/kr/Perfect_Jewellers_Orb
+화폐,숙련공의 오브,Artificers Orb,20,"무도 무기, 마법봉, 지팡이 또는 방어구에 증강물 홈을 추가합니다.",https://poe2db.tw/kr/Artificers_Orb
+화폐,신성한 오브,Divine Orb,10,아이템에 부여된 속성의 수치를 무작위로 결정,https://poe2db.tw/kr/Divine_Orb
+화폐,진화의 파편,Transmutation Shard,10,파편 10개를 모으면 진화의 오브가 됩니다.,https://poe2db.tw/kr/Transmutation_Shard
+화폐,기회의 파편,Chance Shard,10,파편 10개를 모으면 기회의 오브가 됩니다.,https://poe2db.tw/kr/Chance_Shard
+화폐,흰 로아 깃털,Albino Rhoa Feather,10,"버려진 새의 깃털로, 용도를 알 수 없습니다.",https://poe2db.tw/kr/Albino_Rhoa_Feather
+화폐,바알 오브,Vaal Orb,20,아이템을 예측 불가능하게 변경하고 타락시킵니다.,https://poe2db.tw/kr/Vaal_Orb
+화폐,건축가의 오브,Architects Orb,10,타락한 장비 또는 주얼 아이템을 예측 불가능하게 변경하거나 파괴합니다.,https://poe2db.tw/kr/Architects_Orb
+화폐,결정화된 타락,Crystallised Corruption,10,타락한 스킬 젬을 예측 불가능하게 변경하거나 파괴합니다.,https://poe2db.tw/kr/Crystallised_Corruption
+화폐,핵 불안정화기,Core Destabiliser,10,영혼 핵을 예측 불가능하게 변경합니다. 일정 확률로 영혼 핵이 파괴됩니다.,https://poe2db.tw/kr/Core_Destabiliser
+화폐,고대 주입기,Ancient Infuser,10,서판을 예측 불가능하게 변경하고 타락시킵니다.,https://poe2db.tw/kr/Ancient_Infuser
+화폐,바알 함양 오브,Vaal Cultivation Orb,10,타락한 바알 고유 아이템의 속성을 최대 2개까지 교체합니다. / 다른 고유 아이템은 아이템 종류가 같은 타락한 고유 아이템으로 교체합니다.,https://poe2db.tw/kr/Vaal_Cultivation_Orb
+화폐,야오맥의 희생의 오브,Yaomacs Orb of Sacrifice,10,희귀 무기 또는 화살통의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.,https://poe2db.tw/kr/Yaomacs_Orb_of_Sacrifice
+화폐,코펙의 희생의 오브,Kopecs Orb of Sacrifice,10,희귀 방어구의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.,https://poe2db.tw/kr/Kopecs_Orb_of_Sacrifice
+화폐,카마사의 희생의 오브,Kamasas Orb of Sacrifice,10,"희귀 목걸이, 반지 또는 허리띠의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.",https://poe2db.tw/kr/Kamasas_Orb_of_Sacrifice
+화폐,유굴의 희생의 오브,Yuguls Orb of Sacrifice,10,희귀 주얼의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.,https://poe2db.tw/kr/Yuguls_Orb_of_Sacrifice
+화폐,바알 방어구 장인의 주입기,Vaal Armourers Infuser,10,방어구의 퀄리티를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락합니다.,https://poe2db.tw/kr/Vaal_Armourers_Infuser
+화폐,바알 대장장이의 주입기,Vaal Blacksmiths Infuser,10,무도 무기의 퀄리티를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락합니다.,https://poe2db.tw/kr/Vaal_Blacksmiths_Infuser
+화폐,바알 신비학자의 주입기,Vaal Arcanists Infuser,10,"마법봉, 지팡이 또는 셉터의 퀄리티를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락합니다.",https://poe2db.tw/kr/Vaal_Arcanists_Infuser
+화폐,바알 촉진시키는 주입기,Vaal Catalysing Infuser,10,반지 또는 목걸이의 퀄리티를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락합니다.,https://poe2db.tw/kr/Vaal_Catalysing_Infuser
+화폐,추출의 오브,Orb of Extraction,10,"장비 아이템을 파괴하고, 홈에 귀속되지 않은 증강물을 모두 돌려받습니다.",https://poe2db.tw/kr/Orb_of_Extraction
+화폐,소멸의 오브,Orb of Annulment,20,아이템에 부여된 속성을 무작위로 하나 제거,https://poe2db.tw/kr/Orb_of_Annulment
+화폐,분열의 오브,Fracturing Orb,20,분열 가능 속성이 4개 이상인 희귀 아이템 1개의 무작위 속성 1개를 분열시켜 고정합니다.,https://poe2db.tw/kr/Fracturing_Orb
+화폐,제왕의 파편,Regal Shard,10,파편 10개를 모으면 제왕의 오브가 됩니다.,https://poe2db.tw/kr/Regal_Shard
+화폐,숙련공의 파편,Artificers Shard,10,파편 10개를 모으면 숙련공의 오브가 됩니다.,https://poe2db.tw/kr/Artificers_Shard
+화폐,도둑의 증표,Rogues Marker,50000,마을이나 은신처에서 도둑 항구로 이어지는 포탈 생성 도둑 항구에서 용역을 구하기 위한 화폐로 사용,https://poe2db.tw/kr/Rogues_Marker
+화폐,특이한 주화,Exotic Coinage,20,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Exotic_Coinage
+화폐,끊어진 원 유물,Broken Circle Artifact,20,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Broken_Circle_Artifact
+화폐,검은 낫 유물,Black Scythe Artifact,20,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Black_Scythe_Artifact
+화폐,성배단 유물,Order Artifact,20,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Order_Artifact
+화폐,태양 유물,Sun Artifact,20,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Sun_Artifact
+화폐,골드,Gold,10000,상인에게 가서 사용할 수 있습니다.,https://poe2db.tw/kr/Gold
+화폐,산산이 조각난 트리스켈리온,Shattered Triskelion,,베리시움 모루에서 수리할 수 있습니다.,https://poe2db.tw/kr/Shattered_Triskelion
+화폐,갉힌 턱뼈,Gnawed Jawbone,20,최대 아이템 레벨: 64 / 희귀 무기 또는 화살통을 훼손합니다.,https://poe2db.tw/kr/Gnawed_Jawbone
+화폐,보존된 턱뼈,Preserved Jawbone,20,희귀 무기 또는 화살통을 훼손합니다.,https://poe2db.tw/kr/Preserved_Jawbone
+화폐,고대 턱뼈,Ancient Jawbone,20,최소 속성 레벨: 40 / 희귀 무기 또는 화살통을 훼손합니다.,https://poe2db.tw/kr/Ancient_Jawbone
+화폐,갉힌 갈비뼈,Gnawed Rib,20,최대 아이템 레벨: 64 / 희귀 방어구를 훼손합니다.,https://poe2db.tw/kr/Gnawed_Rib
+화폐,보존된 갈비뼈,Preserved Rib,20,희귀 방어구를 훼손합니다.,https://poe2db.tw/kr/Preserved_Rib
+화폐,고대 갈비뼈,Ancient Rib,20,최소 속성 레벨: 40 / 희귀 방어구를 훼손합니다.,https://poe2db.tw/kr/Ancient_Rib
+화폐,갉힌 빗장뼈,Gnawed Collarbone,20,"최대 아이템 레벨: 64 / 희귀 목걸이, 반지 또는 허리띠를 훼손합니다.",https://poe2db.tw/kr/Gnawed_Collarbone
+화폐,보존된 빗장뼈,Preserved Collarbone,20,"희귀 목걸이, 반지 또는 허리띠를 훼손합니다.",https://poe2db.tw/kr/Preserved_Collarbone
+화폐,고대 빗장뼈,Ancient Collarbone,20,"최소 속성 레벨: 40 / 희귀 목걸이, 반지 또는 허리띠를 훼손합니다.",https://poe2db.tw/kr/Ancient_Collarbone
+화폐,보존된 두개골,Preserved Cranium,20,희귀 주얼을 훼손합니다.,https://poe2db.tw/kr/Preserved_Cranium
+화폐,보존된 등골,Preserved Vertebrae,20,희귀 경로석을 훼손합니다.,https://poe2db.tw/kr/Preserved_Vertebrae
+화폐,뒤바뀐 빗장뼈,Altered Collarbone,20,"희귀 목걸이, 반지 또는 허리띠를 훼손합니다. / 일정 확률로 별세계의 속성이 붙습니다.",https://poe2db.tw/kr/Altered_Collarbone
+화폐,마석학 유동체 (5레벨),Thaumaturgic Flux (Level 5),20,칼구르 스킬 젬을 5레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_5%29
+화폐,마석학 유동체 (6레벨),Thaumaturgic Flux (Level 6),20,칼구르 스킬 젬을 6레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_6%29
+화폐,마석학 유동체 (7레벨),Thaumaturgic Flux (Level 7),20,칼구르 스킬 젬을 7레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_7%29
+화폐,마석학 유동체 (8레벨),Thaumaturgic Flux (Level 8),20,칼구르 스킬 젬을 8레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_8%29
+화폐,마석학 유동체 (9레벨),Thaumaturgic Flux (Level 9),20,칼구르 스킬 젬을 9레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_9%29
+화폐,마석학 유동체 (10레벨),Thaumaturgic Flux (Level 10),20,칼구르 스킬 젬을 10레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_10%29
+화폐,마석학 유동체 (11레벨),Thaumaturgic Flux (Level 11),20,칼구르 스킬 젬을 11레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_11%29
+화폐,마석학 유동체 (12레벨),Thaumaturgic Flux (Level 12),20,칼구르 스킬 젬을 12레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_12%29
+화폐,마석학 유동체 (13레벨),Thaumaturgic Flux (Level 13),20,칼구르 스킬 젬을 13레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_13%29
+화폐,마석학 유동체 (14레벨),Thaumaturgic Flux (Level 14),20,칼구르 스킬 젬을 14레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_14%29
+화폐,마석학 유동체 (15레벨),Thaumaturgic Flux (Level 15),20,칼구르 스킬 젬을 15레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_15%29
+화폐,마석학 유동체 (16레벨),Thaumaturgic Flux (Level 16),20,칼구르 스킬 젬을 16레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_16%29
+화폐,마석학 유동체 (17레벨),Thaumaturgic Flux (Level 17),20,칼구르 스킬 젬을 17레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_17%29
+화폐,마석학 유동체 (18레벨),Thaumaturgic Flux (Level 18),20,칼구르 스킬 젬을 18레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_18%29
+화폐,마석학 유동체 (19레벨),Thaumaturgic Flux (Level 19),20,칼구르 스킬 젬을 19레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_19%29
+화폐,마석학 유동체 (20레벨),Thaumaturgic Flux (Level 20),20,칼구르 스킬 젬을 20레벨로 업그레이드,https://poe2db.tw/kr/Thaumaturgic_Flux_%28Level_20%29
+화폐,베리시움,Verisium,1000,베리시움 모루에서 장비를 변화시키는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Verisium
+화폐,특출난 베리시움,Exceptional Verisium,50,베리시움 모루에서 장비를 변화시키는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Exceptional_Verisium
+화폐,메드베드의 원 문양,Medveds Crest of the Circle,10,베리시움 모루에서 고유 아이템을 변화시키는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Medveds_Crest_of_the_Circle
+화폐,보라나의 낫 문양,Voranas Crest of the Scythe,10,베리시움 모루에서 고유 아이템을 변화시키는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Voranas_Crest_of_the_Scythe
+화폐,우트레드의 성배 문양,Uhtreds Crest of the Chalice,10,베리시움 모루에서 고유 아이템을 변화시키는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Uhtreds_Crest_of_the_Chalice
+화폐,올로스의 태양 문양,Olroths Crest of the Sun,10,베리시움 모루에서 고유 아이템을 변화시키는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Olroths_Crest_of_the_Sun
+화폐,룬 합금,Runic Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 반지: 최대 룬 수호 +(37–49) / 목걸이: 최대 룬 수호 (6–10)% 증가 / 허리띠: 룬 수호 재생 속도 (15–20)% 증가,https://poe2db.tw/kr/Runic_Alloy
+화폐,적응형 합금,Adaptive Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 지팡이: 룬 수호가 없을 때 피해의 (42–52)%를 추가 화염 피해로 획득 / 마법봉: 룬 수호가 없을 때 피해의 (21–26)%를 추가 화염 피해로 획득 / 셉터: 명령 스킬을 사용할 때마다 (30–50)%의 초과 확률로 인형사 중첩 획득 / 장갑: 룬 수호가 없는 동안 공격 속도 (10–15)% 증가,https://poe2db.tw/kr/Adaptive_Alloy
+화폐,보호의 합금,Protective Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 허리띠: 호신부 사용 시 룬 수호 (32–45)% 회복 / 무기: 최대 룬 수호 +(51–74) / 방패: 막아낼 시 룬 수호 (10–15) 회복,https://poe2db.tw/kr/Protective_Alloy
+화폐,팽창하는 합금,Expansive Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 장갑: 잔류물을 (35–50)% 더 먼 곳에서 획득 가능 / 갑옷: 접근 효과 범위 (35–50)% 증가 / 투구: 마나 소모 효율 (18–29)% 증가 / 장화: 소환한 소환수의 일시적 소환수 스킬 제한 +(1–2),https://poe2db.tw/kr/Expansive_Alloy
+화폐,재빠른 합금,Swift Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 장갑: 시전 속도 (9–12)% 증가 / 반지: 공격 속도 (7–9)% 증가 / 방패 또는 집중구: 토템 설치 속도 (30–49)% 증가,https://poe2db.tw/kr/Swift_Alloy
+화폐,회오리바람 합금,Cyclonic Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 갑옷: 디버프의 감속 효력 (30–15)% 감소 / 장화: 스킬 효과 지속시간 (15–19)% 증가 / 장갑: 적에게 적용되는 피해를 주는 상태 이상의 지속시간 (20–25)% 증가 / 투구: 집정관 버프 지속시간 (35–42)% 증가,https://poe2db.tw/kr/Cyclonic_Alloy
+화폐,분광 합금,Prismatic Alloy,10,"희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 장갑: 피해가 (9–15)%의 원소 저항 관통 / 무도 무기: 플레이어가 유발하는 상태 이상의 강도 (20–30)% 증가 / 집중구, 지팡이 또는 마법봉: 노출 효과 (40–50)% 증가 / 셉터: 소환수의 피해를 주는 상태 이상의 강도 (40–49)% 증가",https://poe2db.tw/kr/Prismatic_Alloy
+화폐,신비한 합금,Mystic Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 투구: 주문 스킬의 효과 범위 (10–15)% 증가 / 장갑: 공격 효과 범위 (10–15)% 증가 / 장화: 정신력 +(10–15) / 화살통: 투사체 공격 시 (25–35)% 확률로 연쇄 / 시전자 무기: 원소 주입 수치 최대치 +1,https://poe2db.tw/kr/Mystic_Alloy
+화폐,군왕의 합금,Sovereign Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 무기: 장착된 아이템의 효과 (20–30)% 증가 / 방어구: 룬 수호 (24–30)% 증가 / 장신구 또는 허리띠: 비고정 저항 속성 부여 규모 (20–30)% 증가,https://poe2db.tw/kr/Sovereign_Alloy
+화폐,천공의 합금,Celestial Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 지팡이 또는 마법봉: 마나 최대치 +(142–188) / 모든 주문 스킬 레벨 +1 / 무도 무기: 정확도 +(327–427) / 치명타 확률 (5–8)% 증가,https://poe2db.tw/kr/Celestial_Alloy
+화폐,초월의 합금,Transcendent Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 지팡이: 원소 피해의 (11–16)%를 추가 냉기 피해로 획득 시전 속도 (39–47)% 증가 / 집중구 또는 마법봉: 원소 피해의 (7–11)%를 추가 냉기 피해로 획득 시전 속도 (26–31)% 증가 / 무도 무기: 물리 피해 (15–20)% 증가 모든 능력치 +(7–10),https://poe2db.tw/kr/Transcendent_Alloy
+화폐,룬 결속사의 합금,The Runebinders Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 지팡이: 식물이 과성장하면 (25–50)% 확률로 자연의 집정관 획득 / 마법봉: 원소 스킬 제한 +1 / 셉터: 인형사 최대 중첩 +(3–4) / 석궁: 쇠뇌 토템 수 제한 +2 / 활: 플레이어의 징표 스킬의 효과 (40–50)% 증가,https://poe2db.tw/kr/The_Runebinders_Alloy
+화폐,룬 아버지의 합금,The Runefathers Alloy,10,희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다. / 철퇴: 스킬 사용 시 (60–75)% 확률로 영광의 40%를 유지 / 육척봉: 폭풍의 종이 추가 (4–5)회 명중 후 파괴됨 / 창: 무기 공격 범위 +(8–10) / 부적: 명중의 번개 피해가 인화성 및 점화 강도에도 반영,https://poe2db.tw/kr/The_Runefathers_Alloy
+화폐,덕망 있는 별빛 광석,Venerable Starlit Ore,,베리시움 모루에서 새로운 고유 아이템을 제련하는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Venerable_Starlit_Ore
+화폐,존경받는 별빛 광석,Revered Starlit Ore,,베리시움 모루에서 새로운 고유 아이템을 제련하는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Revered_Starlit_Ore
+화폐,진실한 별빛 광석,Veridical Starlit Ore,,베리시움 모루에서 새로운 고유 아이템을 제련하는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Veridical_Starlit_Ore
+화폐,수호하는 별빛 광석,Warding Starlit Ore,,베리시움 모루에서 새로운 고유 아이템을 제련하는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Warding_Starlit_Ore
+화폐,별빛 광석,Starlit Ore,,베리시움 모루에서 새로운 고유 아이템을 제련하는 데 사용할 수 있습니다.,https://poe2db.tw/kr/Starlit_Ore
+화폐,맹렬한 유동체,Blazing Flux,10,아이템의 무작위 냉기 또는 번개 저항 속성 1개를 그에 상당하는 화염 저항 속성으로 변화시킵니다.,https://poe2db.tw/kr/Blazing_Flux
+화폐,오싹한 유동체,Chilling Flux,10,아이템의 무작위 화염 또는 번개 저항 속성 1개를 그에 상당하는 냉기 저항 속성으로 변화시킵니다.,https://poe2db.tw/kr/Chilling_Flux
+화폐,치직대는 유동체,Crackling Flux,10,아이템의 무작위 화염 또는 냉기 저항 속성 1개를 그에 상당하는 번개 저항 속성으로 전환합니다.,https://poe2db.tw/kr/Crackling_Flux
+화폐,공허 유동체,Void Flux,10,"아이템의 무작위 화염, 냉기 또는 번개 저항 속성 1개를 그에 상당하는 카오스 저항 속성으로 변화시킵니다.",https://poe2db.tw/kr/Void_Flux
+화폐,완벽한 유동체,Perfect Flux,10,아이템의 스킬을 20레벨로 업그레이드,https://poe2db.tw/kr/Perfect_Flux
+화폐,난해한 열쇠,Cryptic Key,,"열리지 않은 금고를 열어, 1회 추가로 열리게 함",https://poe2db.tw/kr/Cryptic_Key
+화폐,진홍철,Crimson Iron,20,무기 또는 화살통에 선택한 속성 대신 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Crimson_Iron
+화폐,핏빛철,Sanguine Iron,20,무기 또는 화살통에 선택한 속성 대신 상위 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Sanguine_Iron
+화폐,군왕철,Sovereign Iron,20,무기 또는 화살통에 선택한 속성 대신 완벽한 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Sovereign_Iron
+화폐,진홍 구리,Sanguar Resin,20,무기 또는 화살통에 붙은 속성을 선택하여 업그레이드 제련의 징표를 적용합니다. 재련 작업대에서 해당 속성의 등급을 올릴 수 있게 됩니다.,https://poe2db.tw/kr/Sanguar_Resin
+화폐,다홍색 가죽,Scarlet Hide,20,방어구 또는 허리띠에 선택한 속성 대신 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Scarlet_Hide
+화폐,보존 불가능한 가죽,Incurable Hide,20,방어구 또는 허리띠에 선택한 속성 대신 상위 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Incurable_Hide
+화폐,죽지 않는 가죽,Undying Hide,20,방어구 또는 허리띠에 선택한 속성 대신 완벽한 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Undying_Hide
+화폐,진홍 가죽,Sanguar Thread,20,방어구 또는 허리띠에 붙은 속성을 선택하여 업그레이드 제련의 징표를 적용합니다. 재련 작업대에서 해당 속성의 등급을 올릴 수 있게 됩니다.,https://poe2db.tw/kr/Sanguar_Thread
+화폐,주홍빛 골드,Vermilion Gold,20,목걸이 또는 반지에 선택한 속성 대신 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Vermilion_Gold
+화폐,금빛 골드,Auric Gold,20,목걸이 또는 반지에 선택한 속성 대신 상위 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Auric_Gold
+화폐,영원의 골드,Eternal Gold,20,목걸이 또는 반지에 선택한 속성 대신 완벽한 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Eternal_Gold
+화폐,미가공 혈석,Raw Bloodstone,20,주얼에 선택한 속성 대신 제련의 징표를 적용합니다.,https://poe2db.tw/kr/Raw_Bloodstone
+화폐,코마키의 피 약병,Bloodvial of Komaki,20,무기에 선택한 접미어 속성 대신 피의 징표를 적용합니다.,https://poe2db.tw/kr/Bloodvial_of_Komaki
+화폐,엘드라의 피 약병,Bloodvial of Eldra,20,방어구 아이템에 선택한 접미어 속성 대신 피의 징표를 적용합니다.,https://poe2db.tw/kr/Bloodvial_of_Eldra
+화폐,리트바의 피 약병,Bloodvial of Rithva,20,목걸이 또는 반지에 선택한 접미어 속성 대신 피의 징표를 적용합니다.,https://poe2db.tw/kr/Bloodvial_of_Rithva
+화폐,세비라의 피 약병,Bloodvial of Sevira,20,목걸이 또는 허리띠에 선택한 접미어 속성 대신 피의 징표를 적용합니다.,https://poe2db.tw/kr/Bloodvial_of_Sevira
+화폐,세비라의 혈석,Bloodstone of Sevira,20,"해당 아이템을 우클릭한 뒤, 희귀 주얼을 좌클릭해 적용할 수 있습니다.",https://poe2db.tw/kr/Bloodstone_of_Sevira
+화폐,실라스의 징표,Mark of Silas,,성에 혈월을 적용하여 시간이 지남에 따라 주둔군의 위력을 감소시킵니다.,https://poe2db.tw/kr/Mark_of_Silas
+화폐,균열 파편,Breach Splinter,300,300개의 파편을 조합하면 드러내는 생명의 결실이 만들어집니다.,https://poe2db.tw/kr/Breach_Splinter
+화폐,복제된 영토 파편,Simulacrum Splinter,300,300개의 파편을 조합하면 복제된 영토가 만들어집니다.,https://poe2db.tw/kr/Simulacrum_Splinter
+화폐,탄원 파편,Petition Splinter,300,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Petition_Splinter
+화폐,룬 파편,Runic Splinter,300,이 아이템은 이제 사용할 수 없습니다.,https://poe2db.tw/kr/Runic_Splinter
+화폐,진홍 은,Sanguar Oil,20,목걸이 또는 반지에 붙은 속성을 선택하여 업그레이드 제련의 징표를 적용합니다. 재련 작업대에서 해당 속성의 등급을 올릴 수 있게 됩니다.,https://poe2db.tw/kr/Sanguar_Oil
+화폐,바알 착취기,Vaal Siphoner,10,타락한 희귀 장신구 아이템에 처치 한계치를 추가합니다. 한계치에 도달하면 무작위 속성 1개를 착취하고 다른 속성들의 수치를 향상시킵니다.,https://poe2db.tw/kr/Vaal_Siphoner
+징조,알두르의 영웅담,Aldurs Saga,10,이 아이템이 소지품에서 활성화되어 있을 때 다음 일지가 드러난 대탐험 지역에 특수한 속성을 추가합니다.,https://poe2db.tw/kr/Aldurs_Saga
+징조,메드베드의 영웅담,Medveds Saga,10,이 아이템이 소지품에서 활성화되어 있을 때 다음 일지가 드러난 환경에 메드베드 인카운터가 확정적으로 등장하게 합니다.,https://poe2db.tw/kr/Medveds_Saga
+징조,보라나의 영웅담,Voranas Saga,10,이 아이템이 소지품에서 활성화되어 있을 때 다음 일지가 드러난 환경에 보라나 인카운터가 확정적으로 등장하게 합니다.,https://poe2db.tw/kr/Voranas_Saga
+징조,우트레드의 영웅담,Uhtreds Saga,10,이 아이템이 소지품에서 활성화되어 있을 때 다음 일지가 드러난 환경에 우트레드 인카운터가 확정적으로 등장하게 합니다.,https://poe2db.tw/kr/Uhtreds_Saga
+징조,올로스의 영웅담,Olroths Saga,10,이 아이템이 소지품에서 활성화되어 있을 때 다음 일지가 드러난 환경에 올로스 인카운터가 확정적으로 등장하게 합니다.,https://poe2db.tw/kr/Olroths_Saga
+징조,원기 회복의 징조,Omen of Refreshment,10,이 아이템이 소지품에서 활성화되어 있으면 낮은 생명력 상태가 될 때 플라스크 및 호신부 충전을 완전히 회복합니다.,https://poe2db.tw/kr/Omen_of_Refreshment
+징조,재기의 징조,Omen of Resurgence,10,"이 아이템이 소지품에서 활성화되어 있으면 낮은 생명력 상태가 될 때 생명력, 마나, 에너지 보호막을 완전히 회복합니다.",https://poe2db.tw/kr/Omen_of_Resurgence
+징조,개량의 징조,Omen of Amelioration,10,이 아이템이 소지품에서 활성화되어 있으면 사망 시에 경험치 손실의 75%가 방지됩니다.,https://poe2db.tw/kr/Omen_of_Amelioration
+징조,절사의 징조,Omen of Whittling,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 가장 레벨이 낮은 속성이 제거됩니다.,https://poe2db.tw/kr/Omen_of_Whittling
+징조,좌측 말소의 징조,Omen of Sinistral Erasure,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 접두어 속성만 제거됩니다.,https://poe2db.tw/kr/Omen_of_Sinistral_Erasure
+징조,우측 말소의 징조,Omen of Dextral Erasure,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 접미어 속성만 제거됩니다.,https://poe2db.tw/kr/Omen_of_Dextral_Erasure
+징조,좌측 연금술의 징조,Omen of Sinistral Alchemy,10,이 아이템이 소지품에서 활성화되어 있을 때 연금술의 오브를 사용하면 접두어 속성의 수가 최대가 됩니다.,https://poe2db.tw/kr/Omen_of_Sinistral_Alchemy
+징조,우측 연금술의 징조,Omen of Dextral Alchemy,10,이 아이템이 소지품에서 활성화되어 있을 때 연금술의 오브를 사용하면 접미어 속성의 수가 최대가 됩니다.,https://poe2db.tw/kr/Omen_of_Dextral_Alchemy
+징조,좌측 대관식의 징조,Omen of Sinistral Coronation,10,이 아이템이 소지품에서 활성화되어 있을 때 제왕의 오브를 사용하면 접두어 속성만 추가됩니다.,https://poe2db.tw/kr/Omen_of_Sinistral_Coronation
+징조,우측 대관식의 징조,Omen of Dextral Coronation,10,이 아이템이 소지품에서 활성화되어 있을 때 제왕의 오브를 사용하면 접미어 속성만 추가됩니다.,https://poe2db.tw/kr/Omen_of_Dextral_Coronation
+징조,타락의 징조,Omen of Corruption,10,이 아이템이 소지품에서 활성화되어 있을 때 바알 오브를 사용하면 항상 변화가 생깁니다.,https://poe2db.tw/kr/Omen_of_Corruption
+징조,상위 찬미의 징조,Omen of Greater Exaltation,10,이 아이템이 소지품에서 활성화되어 있을 때 엑잘티드 오브를 사용하면 무작위 속성이 2개 추가됩니다.,https://poe2db.tw/kr/Omen_of_Greater_Exaltation
+징조,좌측 찬미의 징조,Omen of Sinistral Exaltation,10,이 아이템이 소지품에서 활성화되어 있을 때 엑잘티드 오브를 사용하면 접두어 속성만 추가됩니다.,https://poe2db.tw/kr/Omen_of_Sinistral_Exaltation
+징조,우측 찬미의 징조,Omen of Dextral Exaltation,10,이 아이템이 소지품에서 활성화되어 있을 때 엑잘티드 오브를 사용하면 접미어 속성만 추가됩니다.,https://poe2db.tw/kr/Omen_of_Dextral_Exaltation
+징조,상위 소멸의 징조,Omen of Greater Annulment,10,이 아이템이 소지품에서 활성화되어 있을 때 소멸의 오브를 사용하면 속성 2개가 제거됩니다.,https://poe2db.tw/kr/Omen_of_Greater_Annulment
+징조,좌측 소멸의 징조,Omen of Sinistral Annulment,10,이 아이템이 소지품에서 활성화되어 있을 때 소멸의 오브를 사용하면 접두어 속성만 제거됩니다.,https://poe2db.tw/kr/Omen_of_Sinistral_Annulment
+징조,우측 소멸의 징조,Omen of Dextral Annulment,10,이 아이템이 소지품에서 활성화되어 있을 때 소멸의 오브를 사용하면 접미어 속성만 제거됩니다.,https://poe2db.tw/kr/Omen_of_Dextral_Annulment
+징조,응답받은 기도의 징조,Omen of Answered Prayers,10,이 아이템이 소지품에서 활성화되어 있는 동안 다음에 클릭하는 성소가 추가 효과를 1개 부여합니다.,https://poe2db.tw/kr/Omen_of_Answered_Prayers
+징조,비밀 공간의 징조,Omen of Secret Compartments,10,이 아이템이 소지품에서 활성화되어 있는 동안 다음에 클릭하는 금고를 다시 열 수 있습니다.,https://poe2db.tw/kr/Omen_of_Secret_Compartments
+징조,사냥의 징조,Omen of the Hunt,10,이 아이템이 소지품에서 활성화되어 있는 동안 다음으로 처치하는 사로잡힌 몬스터가 아즈메리 혼백을 내보냅니다.,https://poe2db.tw/kr/Omen_of_the_Hunt
+징조,보강의 징조,Omen of Reinforcements,10,이 아이템이 소지품에서 활성화되어 있는 동안 다음에 조우하는 탈주 유배자가 동료를 소환합니다.,https://poe2db.tw/kr/Omen_of_Reinforcements
+징조,동질화하는 찬미의 징조,Omen of Homogenising Exaltation,10,이 아이템이 소지품에서 활성화되어 있을 때 엑잘티드 오브를 사용하면 아이템의 기존 속성 하나와 유형이 같은 속성이 추가됩니다.,https://poe2db.tw/kr/Omen_of_Homogenising_Exaltation
+징조,동질화하는 대관식의 징조,Omen of Homogenising Coronation,10,이 아이템이 소지품에서 활성화되어 있을 때 제왕의 오브를 사용하면 아이템의 기존 속성 하나와 유형이 같은 속성이 추가됩니다.,https://poe2db.tw/kr/Omen_of_Homogenising_Coronation
+징조,도박의 징조,Omen of Gambling,10,이 아이템이 소지품에서 활성화되어 있을 때 도박을 구매하면 50% 확률로 골드 비용이 들지 않고 이 징조가 소모되지 않습니다.,https://poe2db.tw/kr/Omen_of_Gambling
+징조,물물교환의 징조,Omen of Bartering,10,이 아이템이 소지품에서 활성화되어 있을 때 아이템을 판매하면 상인이 아이템의 골드 가치를 부정확하게 감정합니다.,https://poe2db.tw/kr/Omen_of_Bartering
+징조,재조합의 징조,Omen of Recombination,,,https://poe2db.tw/kr/Omen_of_Recombination
+징조,축복받은 자의 징조,Omen of the Blessed,10,이 아이템이 소지품에서 활성화되어 있을 때 신성한 오브를 사용하면 고정 속성만 무작위 변경됩니다.,https://poe2db.tw/kr/Omen_of_the_Blessed
+징조,혼란스러운 희귀도의 징조,Omen of Chaotic Rarity,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석의 모든 속성이 아이템 희귀도를 부여하지 않는 속성으로 바뀝니다.,https://poe2db.tw/kr/Omen_of_Chaotic_Rarity
+징조,혼란스러운 수량의 징조,Omen of Chaotic Quantity,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석의 모든 속성이 무리 규모를 부여하지 않는 속성으로 바뀝니다.,https://poe2db.tw/kr/Omen_of_Chaotic_Quantity
+징조,혼란스러운 괴물의 징조,Omen of Chaotic Monsters,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석의 모든 속성이 몬스터 희귀도를 부여하지 않는 속성으로 바뀝니다.,https://poe2db.tw/kr/Omen_of_Chaotic_Monsters
+징조,혼란스러운 효율의 징조,Omen of Chaotic Effectiveness,10,이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석의 모든 속성이 몬스터 효율을 부여하지 않는 속성으로 바뀝니다.,https://poe2db.tw/kr/Omen_of_Chaotic_Effectiveness
+징조,기회의 징조,Omen of Chance,10,이 아이템이 소지품에서 활성화되어 있을 때 기회의 오브를 사용하면 아이템이 파괴되지 않습니다.,https://poe2db.tw/kr/Omen_of_Chance
+징조,고대인의 징조,Omen of the Ancients,10,이 아이템이 소지품에서 활성화되어 있을 때 기회의 오브를 사용하면 아이템이 같은 아이템 종류의 무작위 고유 아이템으로 업그레이드됩니다.,https://poe2db.tw/kr/Omen_of_the_Ancients
+징조,축성의 징조,Omen of Sanctification,10,이 아이템이 소지품에서 활성화되어 있을 때 희귀 아이템에 신성한 오브를 사용하면 아이템이 축성됩니다.,https://poe2db.tw/kr/Omen_of_Sanctification
+징조,우측 결정화의 징조,Omen of Dextral Crystallisation,10,"이 아이템이 소지품에서 활성화되어 있을 때 합금, 완벽한 또는 타락한 에센스가 접미어 속성만 제거합니다.",https://poe2db.tw/kr/Omen_of_Dextral_Crystallisation
+징조,좌측 결정화의 징조,Omen of Sinistral Crystallisation,10,"이 아이템이 소지품에서 활성화되어 있을 때 합금, 완벽한 또는 타락한 에센스가 접두어 속성만 제거합니다.",https://poe2db.tw/kr/Omen_of_Sinistral_Crystallisation
+징조,촉진하는 찬미의 징조,Omen of Catalysing Exaltation,10,이 아이템이 소지품에서 활성화되어 있을 때 엑잘티드 오브를 사용하면 기폭제 퀄리티를 모두 소모하여 해당하는 유형의 속성이 나올 확률을 증가시킵니다.,https://poe2db.tw/kr/Omen_of_Catalysing_Exaltation
+징조,심연의 메아리의 징조,Omen of Abyssal Echoes,10,이 아이템이 소지품에서 활성화되어 있는 동안 다음에 드러내는 훼손된 속성들의 선택지를 한 번 무작위 변경할 수 있습니다.,https://poe2db.tw/kr/Omen_of_Abyssal_Echoes
+징조,군주의 징조,Omen of the Sovereign,10,이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손을 시도하면 무작위 울라만 속성을 확정적으로 얻을 수 있습니다.,https://poe2db.tw/kr/Omen_of_the_Sovereign
+징조,군왕의 징조,Omen of the Liege,10,이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.,https://poe2db.tw/kr/Omen_of_the_Liege
+징조,검은 피의 징조,Omen of the Blackblooded,10,이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손을 시도하면 무작위 쿠르갈 속성을 확정적으로 얻을 수 있습니다.,https://poe2db.tw/kr/Omen_of_the_Blackblooded
+징조,부패의 징조,Omen of Putrefaction,10,이 아이템이 소지품에서 활성화되어 있을 때 훼손을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락시킵니다.,https://poe2db.tw/kr/Omen_of_Putrefaction
+징조,빛의 징조,Omen of Light,10,이 아이템이 소지품에서 활성화되어 있을 때 소멸의 오브를 사용하면 훼손된 속성만 제거됩니다.,https://poe2db.tw/kr/Omen_of_Light
+징조,좌측 강령술의 징조,Omen of Sinistral Necromancy,10,이 아이템이 소지품에서 활성화되어 있을 때 훼손을 시도하면 접두어 속성만 추가됩니다.,https://poe2db.tw/kr/Omen_of_Sinistral_Necromancy
+징조,우측 강령술의 징조,Omen of Dextral Necromancy,10,이 아이템이 소지품에서 활성화되어 있을 때 훼손을 시도하면 접미어 속성만 추가됩니다.,https://poe2db.tw/kr/Omen_of_Dextral_Necromancy
+액체 감정,희석된 액체 진노,Diluted Liquid Ire,10,해당 지역 플레이어에게 나타나는 환영의 강도 7% / 마법 몬스터 20% 증폭 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 방어도 (12–18)% 증가 / 사파이어 접두어: 에너지 보호막 최대치 (12–18)% 증가 / 에메랄드 접두어: 회피 (12–18)% 증가,https://poe2db.tw/kr/Diluted_Liquid_Ire
+액체 감정,희석된 액체 죄책감,Diluted Liquid Guilt,10,해당 지역 플레이어에게 나타나는 환영의 강도 9% / 무리 규모 8% 증가 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 화염 피해 (8–12)% 증가 / 사파이어 접두어: 냉기 피해 (8–12)% 증가 / 에메랄드 접두어: 번개 피해 (8–12)% 증가,https://poe2db.tw/kr/Diluted_Liquid_Guilt
+액체 감정,희석된 액체 탐욕,Diluted Liquid Greed,10,해당 지역 플레이어에게 나타나는 환영의 강도 10% / 발견하는 아이템 희귀도 8% 증가 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 일반 물리 피해 (8–12)% 증가 / 사파이어 접두어: 카오스 피해 (8–12)% 증가 / 에메랄드 접두어: 원소 피해 (8–12)% 증가,https://poe2db.tw/kr/Diluted_Liquid_Greed
+액체 감정,액체 집착,Liquid Paranoia,10,해당 지역 플레이어에게 나타나는 환영의 강도 12% / 희귀 몬스터 15% 증가 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 공격 피해 (8–12)% 증가 / 사파이어 접미어: 시전 속도 (2–4)% 증가 / 에메랄드 접미어: 공격 속도 (2–4)% 증가,https://poe2db.tw/kr/Liquid_Paranoia
+액체 감정,액체 선망,Liquid Envy,10,해당 지역 플레이어에게 나타나는 환영의 강도 15% / 지역에서 발견하는 경로석 30% 증가 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 스킬의 마나 소모의 (4–6)%가 생명력 소모로 전환 / 사파이어 접두어: 주문 피해 (8–12)% 증가 / 에메랄드 접미어: 재사용 대기시간 회복 속도 (3–5)% 증가,https://poe2db.tw/kr/Liquid_Envy
+액체 감정,액체 혐오,Liquid Disgust,10,해당 지역 플레이어에게 나타나는 환영의 강도 18% / 지역에서 발견하는 서판 30% 증가 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 생명력 재생 속도 (6–9)% 증가 / 사파이어 접미어: 처치 시 마나의 (1–2)% 회복 / 에메랄드 접미어: 처치 시 생명력의 (1–2)% 회복,https://poe2db.tw/kr/Liquid_Disgust
+액체 감정,액체 절망,Liquid Despair,10,해당 지역 플레이어에게 나타나는 환영의 강도 20% / 지도에서 발견하는 복제된 영토 파편의 중첩 개수 30% 증가 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 근접 명중 시 격노 1 획득 / 사파이어 접미어: 스킬 효과 지속시간 (6–9)% 증가 / 에메랄드 접두어: 플레이어가 유발하는 상태 이상의 강도 (8–12)% 증가,https://poe2db.tw/kr/Liquid_Despair
+액체 감정,농축된 액체 두려움,Concentrated Liquid Fear,10,해당 지역 플레이어에게 나타나는 환영의 강도 22% / 희귀 몬스터가 25% 초과 확률로 속성 1개를 추가로 보유 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 치명타 피해 보너스 (12–18)% 증가 / 사파이어 접미어: 치명타 피해 보너스 (12–18)% 증가 / 에메랄드 접미어: 치명타 피해 보너스 (12–18)% 증가,https://poe2db.tw/kr/Concentrated_Liquid_Fear
+액체 감정,농축된 액체 고통,Concentrated Liquid Suffering,10,해당 지역 플레이어에게 나타나는 환영의 강도 25% / 지도 내 고유 몬스터가 속성 1개 추가 보유 / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 격노 최대치 +(1–2) / 사파이어 접두어: 효과 범위 (4–6)% 증가 / 에메랄드 접미어: 이동 속도 (1–2)% 증가,https://poe2db.tw/kr/Concentrated_Liquid_Suffering
+액체 감정,농축된 액체 고립,Concentrated Liquid Isolation,10,해당 지역 플레이어에게 나타나는 환영의 강도 50% / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 화염 저항 최대치 +1% / 사파이어 접미어: 냉기 저항 최대치 +1% / 에메랄드 접미어: 번개 저항 최대치 +1% / 다이아몬드 접미어: 카오스 저항 최대치 +1%,https://poe2db.tw/kr/Concentrated_Liquid_Isolation
+액체 감정,고대 희석된 액체 진노,Ancient Diluted Liquid Ire,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경 내 소형 패시브 스킬이 방어도 (2–3)% 증가도 부여 / 사파이어 접두어: 반경 내 소형 패시브 스킬이 에너지 보호막 최대치 (2–3)% 증가도 부여 / 에메랄드 접두어: 반경 내 소형 패시브 스킬이 회피 (2–3)% 증가도 부여,https://poe2db.tw/kr/Ancient_Diluted_Liquid_Ire
+액체 감정,고대 희석된 액체 죄책감,Ancient Diluted Liquid Guilt,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경 내 소형 패시브 스킬이 화염 피해 (1–2)% 증가도 부여 / 사파이어 접두어: 반경 내 소형 패시브 스킬이 냉기 피해 (1–2)% 증가도 부여 / 에메랄드 접두어: 반경 내 소형 패시브 스킬이 번개 피해 (1–2)% 증가도 부여,https://poe2db.tw/kr/Ancient_Diluted_Liquid_Guilt
+액체 감정,고대 희석된 액체 탐욕,Ancient Diluted Liquid Greed,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경 내 소형 패시브 스킬이 일반 물리 피해 (1–2)% 증가도 부여 / 사파이어 접두어: 반경 내 소형 패시브 스킬이 카오스 피해 (1–2)% 증가도 부여 / 에메랄드 접두어: 반경 내 소형 패시브 스킬이 원소 피해 (1–2)% 증가도 부여,https://poe2db.tw/kr/Ancient_Diluted_Liquid_Greed
+액체 감정,고대 액체 집착,Ancient Liquid Paranoia,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경 내 소형 패시브 스킬이 공격 피해 (1–2)% 증가도 부여 / 사파이어 접미어: 반경 내 주요 패시브 스킬이 시전 속도 (1–2)% 증가도 부여 / 에메랄드 접미어: 반경 내 주요 패시브 스킬이 공격 속도 (1–2)% 증가도 부여,https://poe2db.tw/kr/Ancient_Liquid_Paranoia
+액체 감정,고대 액체 선망,Ancient Liquid Envy,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 반경 내 주요 패시브 스킬이 스킬의 마나 소모의 (2–3)%가 생명력 소모로 전환도 부여 / 사파이어 접두어: 반경 내 소형 패시브 스킬이 주문 피해 (1–2)% 증가도 부여 / 에메랄드 접미어: 반경 내 주요 패시브 스킬이 재사용 대기시간 회복 속도 (1–3)% 증가도 부여,https://poe2db.tw/kr/Ancient_Liquid_Envy
+액체 감정,고대 액체 혐오,Ancient Liquid Disgust,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 반경 내 주요 패시브 스킬이 생명력 재생 속도 (3–5)% 증가도 부여 / 사파이어 접미어: 반경 내 주요 패시브 스킬이 처치 시 마나의 1% 회복도 부여 / 에메랄드 접미어: 반경 내 주요 패시브 스킬이 처치 시 생명력의 1% 회복도 부여,https://poe2db.tw/kr/Ancient_Liquid_Disgust
+액체 감정,고대 액체 절망,Ancient Liquid Despair,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 반경 내 주요 패시브 스킬이 근접 명중 시 격노 1 획득도 부여 / 사파이어 접미어: 반경 내 주요 패시브 스킬이 스킬 효과 지속시간 (3–5)% 증가도 부여 / 에메랄드 접두어: 반경 내 주요 패시브 스킬이 플레이어가 유발하는 상태 이상의 강도 (4–6)% 증가도 부여,https://poe2db.tw/kr/Ancient_Liquid_Despair
+액체 감정,고대 농축된 액체 두려움,Ancient Concentrated Liquid Fear,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 반경 내 주요 패시브 스킬이 치명타 피해 보너스 (6–9)% 증가도 부여 / 사파이어 접미어: 반경 내 주요 패시브 스킬이 치명타 피해 보너스 (6–9)% 증가도 부여 / 에메랄드 접미어: 반경 내 주요 패시브 스킬이 치명타 피해 보너스 (6–9)% 증가도 부여,https://poe2db.tw/kr/Ancient_Concentrated_Liquid_Fear
+액체 감정,고대 농축된 액체 고통,Ancient Concentrated Liquid Suffering,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경 내 주요 패시브 스킬이 격노 최대치 +1도 부여 / 사파이어 접두어: 반경 내 주요 패시브 스킬이 효과 범위 (2–3)% 증가도 부여 / 에메랄드 접미어: 반경 내 주요 패시브 스킬이 이동 속도 1% 증가도 부여,https://poe2db.tw/kr/Ancient_Concentrated_Liquid_Suffering
+액체 감정,고대 농축된 액체 고립,Ancient Concentrated Liquid Isolation,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경 내 냉기 및 번개 피해의 / 증가 및 감소가 변형되어 화염 피해에 적용 / 사파이어 접두어: 반경 내 화염 및 번개 피해의 / 증가 및 감소가 변형되어 냉기 피해에 적용 / 에메랄드 접두어: 반경 내 냉기 및 화염 피해의 / 증가 및 감소가 변형되어 번개 피해에 적용,https://poe2db.tw/kr/Ancient_Concentrated_Liquid_Isolation
+액체 감정,위력적인 액체 우울,Potent Liquid Melancholy,10,해당 지역 플레이어에게 나타나는 환영의 강도 50% / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 에메랄드 및 사파이어가 장착된 동안 명중 시 적 쇠잔 유발 / 사파이어 접미어: 루비 및 에메랄드가 장착된 동안 명중 시 적 원소 노출 유발 / 에메랄드 접미어: 루비 및 사파이어가 장착된 동안 명중 시 적 실명 유발,https://poe2db.tw/kr/Potent_Liquid_Melancholy
+액체 감정,위력적인 액체 흉포함,Potent Liquid Ferocity,10,해당 지역 플레이어에게 나타나는 환영의 강도 50% / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 접미어 효과 (40–60)% 증가 / 루비 접미어: 접두어 효과 (40–60)% 증가 / 사파이어 접두어: 접미어 효과 (40–60)% 증가 / 사파이어 접미어: 접두어 효과 (40–60)% 증가 / 에메랄드 접두어: 접미어 효과 (40–60)% 증가 / 에메랄드 접미어: 접두어 효과 (40–60)% 증가 / 다이아몬드 접두어: 접미어 효과 (40–60)% 증가 / 다이아몬드 접미어: 접두어 효과 (40–60)% 증가,https://poe2db.tw/kr/Potent_Liquid_Ferocity
+액체 감정,위력적인 액체 경멸,Potent Liquid Contempt,10,해당 지역 플레이어에게 나타나는 환영의 강도 50% / 희귀 기본 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 분열된 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 접미어 속성 부여의 최대 개수 +1개 / 루비 접미어: 접두어 속성 부여의 최대 개수 +1개 / 사파이어 접두어: 접미어 속성 부여의 최대 개수 +1개 / 사파이어 접미어: 접두어 속성 부여의 최대 개수 +1개 / 에메랄드 접두어: 접미어 속성 부여의 최대 개수 +1개 / 에메랄드 접미어: 접두어 속성 부여의 최대 개수 +1개 / 다이아몬드 접두어: 접미어 속성 부여의 최대 개수 +1개 / 다이아몬드 접미어: 접두어 속성 부여의 최대 개수 +1개,https://poe2db.tw/kr/Potent_Liquid_Contempt
+액체 감정,고대 위력적인 액체 우울,Ancient Potent Liquid Melancholy,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 반경이 대형으로 업그레이드 / 반경 내 소형 패시브 스킬 효과 25% 감소 / 사파이어 접두어: 반경이 대형으로 업그레이드 / 반경 내 소형 패시브 스킬 효과 25% 감소 / 에메랄드 접두어: 반경이 대형으로 업그레이드 / 반경 내 소형 패시브 스킬 효과 25% 감소 / 다이아몬드 접두어: 반경이 대형으로 업그레이드 / 반경 내 소형 패시브 스킬 효과 25% 감소,https://poe2db.tw/kr/Ancient_Potent_Liquid_Melancholy
+액체 감정,고대 위력적인 액체 흉포함,Ancient Potent Liquid Ferocity,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 제작된 속성 하나를 새로 부여합니다. / 루비 접미어: 반경 내 주요 패시브 스킬이 화염 저항 +(5–7)%도 부여 / 사파이어 접미어: 반경 내 주요 패시브 스킬이 냉기 저항 +(5–7)%도 부여 / 에메랄드 접미어: 반경 내 주요 패시브 스킬이 번개 저항 +(5–7)%도 부여 / 다이아몬드 접미어: 반경 내 주요 패시브 스킬이 카오스 저항 +(4–5)%도 부여,https://poe2db.tw/kr/Ancient_Potent_Liquid_Ferocity
+액체 감정,고대 위력적인 액체 경멸,Ancient Potent Liquid Contempt,10,희귀 오래된 주얼에서 무작위 속성 하나를 제거하고 확정적인 / 분열된 제작된 속성 하나를 새로 부여합니다. / 루비 접두어: 접미어 속성 부여의 최대 개수 +1개 / 루비 접미어: 접두어 속성 부여의 최대 개수 +1개 / 사파이어 접두어: 접미어 속성 부여의 최대 개수 +1개 / 사파이어 접미어: 접두어 속성 부여의 최대 개수 +1개 / 에메랄드 접두어: 접미어 속성 부여의 최대 개수 +1개 / 에메랄드 접미어: 접두어 속성 부여의 최대 개수 +1개 / 다이아몬드 접두어: 접미어 속성 부여의 최대 개수 +1개 / 다이아몬드 접미어: 접두어 속성 부여의 최대 개수 +1개,https://poe2db.tw/kr/Ancient_Potent_Liquid_Contempt
+액체 감정,액체 베리시움,Liquid Verisium,20,무작위 룬 명문이 있는 룬 유적 인카운터를 시작합니다.,https://poe2db.tw/kr/Liquid_Verisium
+기폭제,육체 기폭제,Flesh Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 생명력 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Flesh_Catalyst
+기폭제,신경 기폭제,Neural Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 마나 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Neural_Catalyst
+기폭제,갑각 기폭제,Carapace Catalyst,20,"퀄리티를 추가하여 반지나 목걸이에 부여된 방어도, 회피, 에너지 보호막 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.",https://poe2db.tw/kr/Carapace_Catalyst
+기폭제,울네톨의 기폭제,Uul-Netols Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 물리 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Uul-Netols_Catalyst
+기폭제,조프의 기폭제,Xophs Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 화염 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Xophs_Catalyst
+기폭제,툴의 기폭제,Tuls Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 냉기 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Tuls_Catalyst
+기폭제,에쉬의 기폭제,Eshs Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 번개 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Eshs_Catalyst
+기폭제,차율라의 기폭제,Chayulas Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 카오스 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Chayulas_Catalyst
+기폭제,강탈자 기폭제,Reaver Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 공격 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Reaver_Catalyst
+기폭제,쇳소리 기폭제,Sibilant Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 시전 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Sibilant_Catalyst
+기폭제,달리는 기폭제,Skittering Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 속도 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Skittering_Catalyst
+기폭제,적응형 기폭제,Adaptive Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 능력치 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Adaptive_Catalyst
+기폭제,괴사의 기폭제,Necrotic Catalyst,20,퀄리티를 추가하여 반지나 목걸이에 부여된 소환수 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Necrotic_Catalyst
+기폭제,제련된 육체 기폭제,Refined Flesh Catalyst,20,퀄리티를 추가하여 주얼에 부여된 생명력 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Flesh_Catalyst
+기폭제,제련된 신경 기폭제,Refined Neural Catalyst,20,퀄리티를 추가하여 주얼에 부여된 마나 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Neural_Catalyst
+기폭제,제련된 갑각 기폭제,Refined Carapace Catalyst,20,"퀄리티를 추가하여 주얼에 부여된 방어도, 회피, 에너지 보호막 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.",https://poe2db.tw/kr/Refined_Carapace_Catalyst
+기폭제,제련된 울네톨의 기폭제,Refined Uul-Netols Catalyst,20,퀄리티를 추가하여 주얼에 부여된 물리 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Uul-Netols_Catalyst
+기폭제,제련된 조프의 기폭제,Refined Xophs Catalyst,20,퀄리티를 추가하여 주얼에 부여된 화염 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Xophs_Catalyst
+기폭제,제련된 툴의 기폭제,Refined Tuls Catalyst,20,퀄리티를 추가하여 주얼에 부여된 냉기 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Tuls_Catalyst
+기폭제,제련된 에쉬의 기폭제,Refined Eshs Catalyst,20,퀄리티를 추가하여 주얼에 부여된 번개 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Eshs_Catalyst
+기폭제,제련된 차율라의 기폭제,Refined Chayulas Catalyst,20,퀄리티를 추가하여 주얼에 부여된 카오스 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Chayulas_Catalyst
+기폭제,제련된 강탈자 기폭제,Refined Reaver Catalyst,20,퀄리티를 추가하여 주얼에 부여된 공격 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Reaver_Catalyst
+기폭제,제련된 쇳소리 기폭제,Refined Sibilant Catalyst,20,퀄리티를 추가하여 주얼에 부여된 시전 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Sibilant_Catalyst
+기폭제,제련된 달리는 기폭제,Refined Skittering Catalyst,20,퀄리티를 추가하여 주얼에 부여된 속도 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Skittering_Catalyst
+기폭제,제련된 적응형 기폭제,Refined Adaptive Catalyst,20,퀄리티를 추가하여 주얼에 부여된 능력치 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Adaptive_Catalyst
+기폭제,제련된 괴사의 기폭제,Refined Necrotic Catalyst,20,퀄리티를 추가하여 주얼에 부여된 소환수 속성을 향상합니다. / 기존 퀄리티 유형을 대체합니다.,https://poe2db.tw/kr/Refined_Necrotic_Catalyst
+지도 조각·열쇠,왕의 머리,Head of the King,,이 승리의 증거를 캐어 타르스에 있는 이퍼에게 가져가십시오.,https://poe2db.tw/kr/Head_of_the_King
+지도 조각·열쇠,균열 군주 낭,Breachlord Sac,,이것을 수호자들의 수도원에 있는 몽상가에게 가져가십시오.,https://poe2db.tw/kr/Breachlord_Sac
+지도 조각·열쇠,왕 알현,An Audience with the King,,아틀라스에서 허무의 핵심을 드러내는 데 필요합니다.,https://poe2db.tw/kr/An_Audience_with_the_King
+지도 조각·열쇠,쿨레막의 초대,Kulemaks Invitation,,우물 속에서 무언가가 당신을 기다립니다.,https://poe2db.tw/kr/Kulemaks_Invitation
+지도 조각·열쇠,큰까마귀의 투영,Ravens Reflection,,이것을 시든 버드나무에 있는 거울로 가져가십시오.,https://poe2db.tw/kr/Ravens_Reflection
+지도 조각·열쇠,재련된 트리스켈리온,The Triskelion Reforged,,별똥별에서 사용할 수 있습니다. 별똥별로 가려면 킹스마치 유적으로 이동해 마코루와 대화하십시오.,https://poe2db.tw/kr/The_Triskelion_Reforged
+지도 조각·열쇠,에스타준티의 우상,Idol of Estazunti,10,아틀라스에서 봉인된 금고실에 들어갈 수 있습니다.,https://poe2db.tw/kr/Idol_of_Estazunti
+지도 조각·열쇠,비겁한 운명,Cowardly Fate,,혼돈의 시련 끝에 있는 문에 놓아 시련의 대가에게 도전할 수 있습니다.,https://poe2db.tw/kr/Cowardly_Fate
+지도 조각·열쇠,치명적인 운명,Deadly Fate,,혼돈의 시련 끝에 있는 문에 놓아 시련의 대가에게 도전할 수 있습니다.,https://poe2db.tw/kr/Deadly_Fate
+지도 조각·열쇠,승리의 운명,Victorious Fate,,혼돈의 시련 끝에 있는 문에 놓아 시련의 대가에게 도전할 수 있습니다.,https://poe2db.tw/kr/Victorious_Fate
+지도 조각·열쇠,복제된 영토,Simulacrum,,지도에 복제된 영토를 추가합니다.,https://poe2db.tw/kr/Simulacrum
+지도 조각·열쇠,신성한 꽃,Sacred Bloom,,지도와 그 지도에 연결된 모든 지도에 취록의 야생림을 추가합니다.,https://poe2db.tw/kr/Sacred_Bloom
+지도 조각·열쇠,고대 위기 조각,Ancient Crisis Fragment,,,https://poe2db.tw/kr/Ancient_Crisis_Fragment
+지도 조각·열쇠,빛바랜 위기 조각,Faded Crisis Fragment,,,https://poe2db.tw/kr/Faded_Crisis_Fragment
+지도 조각·열쇠,풍화된 위기 조각,Weathered Crisis Fragment,,,https://poe2db.tw/kr/Weathered_Crisis_Fragment
+지도 조각·열쇠,1차 대재난 조각,Primary Calamity Fragment,,,https://poe2db.tw/kr/Primary_Calamity_Fragment
+지도 조각·열쇠,2차 대재난 조각,Secondary Calamity Fragment,,,https://poe2db.tw/kr/Secondary_Calamity_Fragment
+지도 조각·열쇠,3차 대재난 조각,Tertiary Calamity Fragment,,,https://poe2db.tw/kr/Tertiary_Calamity_Fragment
+지도 조각·열쇠,기원 요람,Origin Cradle,,기원의 탑 안에서 기원 전기불꽃과 결합할 수 있습니다.,https://poe2db.tw/kr/Origin_Cradle
+지도 조각·열쇠,기원 전기불꽃,Origin Spark,,기원의 탑 안에서 기원 요람과 결합할 수 있습니다.,https://poe2db.tw/kr/Origin_Spark
+지도 조각·열쇠,기원 핵,Origin Core,,기원의 탑의 정상으로 가져가십시오.,https://poe2db.tw/kr/Origin_Core
+지도 조각·열쇠,그림자의 부름,Call of the Shadows,5,캐어 타르스에서 제웅에 이 아이템을 5개 부착하면 이름 없는 자의 의례를 거행할 수 있습니다.,https://poe2db.tw/kr/Call_of_the_Shadows
+지도 조각·열쇠,세비라의 첫 번째 인장,Seviras First Signet,,퀘스트 아이템,https://poe2db.tw/kr/Seviras_First_Signet
+지도 조각·열쇠,세비라의 두 번째 인장,Seviras Second Signet,,퀘스트 아이템,https://poe2db.tw/kr/Seviras_Second_Signet
+지도 조각·열쇠,세비라의 세 번째 인장,Seviras Third Signet,,퀘스트 아이템,https://poe2db.tw/kr/Seviras_Third_Signet
+지도 조각·열쇠,진 바리야,Djinn Barya,,이 아이템을 우클릭하면 시련 진행 내용을 자세히 살펴볼 수 있습니다. 이 아이템을 세케마의 시련에 있는 유물 제단으로 가져가십시오.,https://poe2db.tw/kr/Djinn_Barya
+지도 조각·열쇠,힘의 시험 바리야,Test of Strength Barya,,이 아이템을 우클릭하면 시련 진행 내용을 자세히 살펴볼 수 있습니다. 이 아이템을 세케마의 시련에 있는 유물 제단으로 가져가십시오.,https://poe2db.tw/kr/Test_of_Strength_Barya
+지도 조각·열쇠,의지의 시험 바리야,Test of Will Barya,,이 아이템을 우클릭하면 시련 진행 내용을 자세히 살펴볼 수 있습니다. 이 아이템을 세케마의 시련에 있는 유물 제단으로 가져가십시오.,https://poe2db.tw/kr/Test_of_Will_Barya
+지도 조각·열쇠,지혜의 시험 바리야,Test of Cunning Barya,,이 아이템을 우클릭하면 시련 진행 내용을 자세히 살펴볼 수 있습니다. 이 아이템을 세케마의 시련에 있는 유물 제단으로 가져가십시오.,https://poe2db.tw/kr/Test_of_Cunning_Barya
+지도 조각·열쇠,시간의 시험 바리야,Test of Time Barya,,이 아이템을 우클릭하면 시련 진행 내용을 자세히 살펴볼 수 있습니다. 이 아이템을 세케마의 시련에 있는 유물 제단으로 가져가십시오.,https://poe2db.tw/kr/Test_of_Time_Barya
+지도 조각·열쇠,새겨진 결전,Inscribed Ultimatum,,이 아이템을 혼돈의 사원으로 가져가서 혼돈의 시련에 참여하십시오.,https://poe2db.tw/kr/Inscribed_Ultimatum
+지도 조각·열쇠,고대의 성유물 보관실 열쇠,Ancient Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Ancient_Reliquary_Key
+지도 조각·열쇠,오래된 성유물 보관실 열쇠,Timeworn Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Timeworn_Reliquary_Key
+지도 조각·열쇠,바알 성유물 보관실 열쇠,Vaal Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Vaal_Reliquary_Key
+지도 조각·열쇠,잊혀진 성유물 보관실 열쇠,Forgotten Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Forgotten_Reliquary_Key
+지도 조각·열쇠,본능적인 성유물 보관실 열쇠,Visceral Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Visceral_Reliquary_Key
+지도 조각·열쇠,반짝이는 성유물 보관실 열쇠,Shiny Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Shiny_Reliquary_Key
+지도 조각·열쇠,서고 성유물 보관실 열쇠,Archive Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Archive_Reliquary_Key
+지도 조각·열쇠,지하 감옥 성유물 보관실 열쇠,Oubliette Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Oubliette_Reliquary_Key
+지도 조각·열쇠,우주의 성유물 보관실 열쇠,Cosmic Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Cosmic_Reliquary_Key
+지도 조각·열쇠,부패하는 성유물 보관실 열쇠,Decaying Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Decaying_Reliquary_Key
+지도 조각·열쇠,공허의 시초 성유물 보관실 열쇠,Voidborn Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Voidborn_Reliquary_Key
+지도 조각·열쇠,황혼 성유물 보관실 열쇠,Twilight Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Twilight_Reliquary_Key
+지도 조각·열쇠,제쉬트의 성유물 보관실 열쇠,Xeshts Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Xeshts_Reliquary_Key
+지도 조각·열쇠,시련의 대가의 성유물 보관실 열쇠,The Trialmasters Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/The_Trialmasters_Reliquary_Key
+지도 조각·열쇠,의식의 성유물 보관실 열쇠,Ritualistic Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Ritualistic_Reliquary_Key
+지도 조각·열쇠,탕마주의 성유물 보관실 열쇠,Tangmazus Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Tangmazus_Reliquary_Key
+지도 조각·열쇠,올로스의 성유물 보관실 열쇠,Olroths Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Olroths_Reliquary_Key
+지도 조각·열쇠,중재자의 성유물 보관실 열쇠,The Arbiters Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/The_Arbiters_Reliquary_Key
+지도 조각·열쇠,자로크의 성유물 보관실 열쇠,Zarokhs Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Zarokhs_Reliquary_Key
+지도 조각·열쇠,자로크의 성유물 보관실 열쇠: 어둠 저항,Zarokhs Reliquary Key: Against the Darkness,,상자에서 어둠 저항이 떨어짐,https://poe2db.tw/kr/Zarokhs_Reliquary_Key%3A_Against_the_Darkness
+지도 조각·열쇠,자로크의 성유물 보관실 열쇠: 모래 폭풍의 얼굴,Zarokhs Reliquary Key: Sandstorm Visage,,상자에서 모래 폭풍의 얼굴이 떨어짐,https://poe2db.tw/kr/Zarokhs_Reliquary_Key%3A_Sandstorm_Visage
+지도 조각·열쇠,자로크의 성유물 보관실 열쇠: 축복받은 유대,Zarokhs Reliquary Key: Blessed Bonds,,상자에서 축복받은 유대가 떨어짐,https://poe2db.tw/kr/Zarokhs_Reliquary_Key%3A_Blessed_Bonds
+지도 조각·열쇠,자로크의 성유물 보관실 열쇠: 세케마의 결의,Zarokhs Reliquary Key: Sekhemas Resolve,,상자에서 세케마의 결의가 떨어짐,https://poe2db.tw/kr/Zarokhs_Reliquary_Key%3A_Sekhemas_Resolve
+지도 조각·열쇠,자로크의 성유물 보관실 열쇠: 템포랄리스,Zarokhs Reliquary Key: Temporalis,,상자에서 템포랄리스가 떨어짐,https://poe2db.tw/kr/Zarokhs_Reliquary_Key%3A_Temporalis
+지도 조각·열쇠,아즈메리 성유물 보관실 열쇠,Azmeri Reliquary Key,,성유물 보관실 금고에서 해당 아이템을 사용해 성유물 보관실 포탈을 열 수 있습니다. 한 번만 사용할 수 있습니다.,https://poe2db.tw/kr/Azmeri_Reliquary_Key
+지도 조각·열쇠,탐험 일지,Expedition Logbook,10,아틀라스에서 해양 환경을 드러냅니다.,https://poe2db.tw/kr/Expedition_Logbook
