@@ -93,6 +93,15 @@
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap1.webp" height="48" loading="lazy" alt=""> | [경로석](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EA%B2%BD%EB%A1%9C%EC%84%9D.md) | 16 | 0 | 97 |
 | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach.webp" height="48" loading="lazy" alt=""> | [서판](문서/%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/%EC%84%9C%ED%8C%90.md) | 8 | 9 | 86 |
 
+## 이름 색
+
+| 색 | 희귀도 |
+|---|---|
+| $`\color{#af6025}{\textsf{주황색}}`$ | 고유 아이템 |
+| $`\color{#8a8a8a}{\textsf{회색}}`$ | 일반 등급 (기본 장비) |
+
+장비 문서에서 그림을 누르면 PoE2DB의 해당 아이템 페이지가 열립니다.
+
 ## 읽을 때 주의할 점
 
 - **티어**와 **물리 DPS**는 사이트 값이 아니라 계산값입니다. 티어는 같은 효과 중 필요 아이템 레벨이 가장 높은 것이 1티어입니다. 물리 DPS는 평균 물리 피해에 초당 공격 횟수를 곱한 값입니다.
